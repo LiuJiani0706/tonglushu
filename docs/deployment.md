@@ -1,6 +1,6 @@
 # 同路书本机部署与评委体验指南
 
-从项目仓库根目录执行以下命令。浏览器和服务端在同一台电脑运行，模型只访问本机 Ollama。安装依赖和首次获取模型需要网络。演示无需注册同路书账号、购买 API 调用额度或配置微信。
+可直接[在线体验](https://tonglushu-review-live-lialab-d6gxgtcsud40c9392.webapps.tcloudbase.com/)。以下步骤用于复现本机验收版，从项目仓库根目录执行。浏览器和服务端在同一台电脑运行，模型只访问本机 Ollama。安装依赖和首次获取模型需要网络。演示无需注册同路书账号、购买 API 调用额度或配置微信。
 
 ## 1. 准备环境
 
@@ -65,7 +65,7 @@ npm ci
 npm run check
 export TLS_CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 check="$(mktemp -d)"
-.venv/bin/python -B -m pytest -q tests
+JIUWENSWARM_DATA_DIR="$check/platform" JIUWENSWARM_CONFIG_URL=off OTEL_ENABLED=false .venv/bin/python -B -m pytest -q tests
 .venv/bin/python -B scripts/check_trip_changes_browser.py "$check/booking"
 .venv/bin/python -B scripts/check_target_browser.py "$check/target"
 .venv/bin/python -B scripts/check_route_browser.py "$check/routes"
