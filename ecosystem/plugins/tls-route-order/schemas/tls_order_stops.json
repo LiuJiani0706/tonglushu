@@ -1,0 +1,128 @@
+{
+  "type": "object",
+  "description": "单日路径比较",
+  "properties": {
+    "stops": {
+      "type": "array",
+      "description": "给出原始顺序",
+      "minItems": 2,
+      "maxItems": 7,
+      "items": {
+        "type": "string",
+        "description": "站点编号",
+        "minLength": 1,
+        "maxLength": 48,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$"
+      }
+    },
+    "edges": {
+      "type": "array",
+      "description": "只提供已知路段，方向不同须分列",
+      "minItems": 0,
+      "maxItems": 84,
+      "items": {
+        "type": "object",
+        "description": "单条有向记录",
+        "properties": {
+          "origin": {
+            "type": "string",
+            "description": "起点",
+            "minLength": 1,
+            "maxLength": 48,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$"
+          },
+          "destination": {
+            "type": "string",
+            "description": "终点",
+            "minLength": 1,
+            "maxLength": 48,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$"
+          },
+          "mode": {
+            "type": "string",
+            "description": "交通方式",
+            "enum": [
+              "foot",
+              "car"
+            ]
+          },
+          "minutes": {
+            "type": "integer",
+            "description": "向上取整后的预计分钟",
+            "minimum": 1,
+            "maximum": 1440
+          },
+          "meters": {
+            "type": "integer",
+            "description": "路网米数",
+            "minimum": 1,
+            "maximum": 5000000
+          }
+        },
+        "required": [
+          "origin",
+          "destination",
+          "mode",
+          "minutes",
+          "meters"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "first": {
+      "type": "string",
+      "description": "强制首站",
+      "minLength": 1,
+      "maxLength": 48,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$"
+    },
+    "last": {
+      "type": "string",
+      "description": "强制末站",
+      "minLength": 1,
+      "maxLength": 48,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$"
+    },
+    "pinned": {
+      "type": "array",
+      "description": "固定在原序号的站点",
+      "minItems": 0,
+      "maxItems": 7,
+      "items": {
+        "type": "string",
+        "description": "站点编号",
+        "minLength": 1,
+        "maxLength": 48,
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$"
+      }
+    },
+    "mode": {
+      "type": "string",
+      "description": "指定交通方式，或按路段规则自动选择",
+      "enum": [
+        "foot",
+        "car",
+        "auto"
+      ]
+    },
+    "low_walk": {
+      "type": "boolean",
+      "description": "自动模式下减少步行"
+    },
+    "priority": {
+      "type": "string",
+      "description": "排序目标",
+      "enum": [
+        "time",
+        "distance"
+      ]
+    }
+  },
+  "required": [
+    "stops",
+    "edges",
+    "mode",
+    "priority"
+  ],
+  "additionalProperties": false
+}

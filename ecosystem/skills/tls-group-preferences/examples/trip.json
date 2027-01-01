@@ -1,0 +1,41 @@
+{
+  "start": "2027-03-20",
+  "end": "2027-03-21",
+  "members": [
+    {
+      "id": "A",
+      "preferences": {
+        "earliest_start": "10:00",
+        "max_stops": 1,
+        "wish": "展馆",
+        "interests": "摄影、夜游",
+        "diet": "素食",
+        "budget": "200",
+        "budget_scope": "个人日均"
+      }
+    },
+    {
+      "id": "B",
+      "preferences": {
+        "avoid": "夜游",
+        "diet": "烤鸭",
+        "budget": "1000",
+        "budget_scope": "全队总额"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "stop1",
+      "place": "展馆",
+      "day": 1,
+      "time": "09:00"
+    },
+    {
+      "id": "stop2",
+      "place": "夜景平台",
+      "day": 1,
+      "time": "19:00"
+    }
+  ]
+}

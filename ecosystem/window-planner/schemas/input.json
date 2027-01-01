@@ -1,0 +1,31 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "type":"object","additionalProperties":false,
+  "required":["item_id","goal","arrival","duration_minutes","candidates","participants","locked_items","constraints","tools"],
+  "properties":{
+    "item_id":{"$ref":"#/$defs/id"},
+    "goal":{"enum":["earliest","latest"]},
+    "arrival":{"$ref":"#/$defs/time"},
+    "duration_minutes":{"type":"integer","minimum":1,"maximum":1440},
+    "candidates":{"type":"array","uniqueItems":true,"maxItems":32,"items":{"$ref":"#/$defs/time"}},
+    "participants":{"type":"array","minItems":1,"maxItems":32,"items":{
+      "type":"object","additionalProperties":false,"required":["id","unavailable"],
+      "properties":{"id":{"$ref":"#/$defs/id"},"prefer_after":{"$ref":"#/$defs/time"},
+        "unavailable":{"type":"array","maxItems":32,"items":{"$ref":"#/$defs/interval"}}}}},
+    "locked_items":{"type":"array","maxItems":32,"items":{"type":"object","additionalProperties":false,"required":["id","start","end"],
+      "properties":{"id":{"$ref":"#/$defs/id"},"start":{"$ref":"#/$defs/time"},"end":{"$ref":"#/$defs/time"}}}},
+    "constraints":{"type":"object","additionalProperties":false,"required":["booking_date","buffer_minutes","evidence"],
+      "properties":{"booking_date":{"type":"string","pattern":"^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "buffer_minutes":{"type":"integer","minimum":0,"maximum":1440},
+        "evidence":{"type":"array","maxItems":32,"items":{"type":"object","additionalProperties":false,
+          "required":["id","valid","cutoff"],"properties":{"id":{"$ref":"#/$defs/id"},"valid":{"type":"boolean"},
+            "cutoff":{"anyOf":[{"$ref":"#/$defs/time"},{"type":"null"}]}}}}}},
+    "tools":{"const":["check_window"]}
+  },
+  "$defs":{
+    "id":{"type":"string","pattern":"^[A-Za-z0-9_-]{1,48}$"},
+    "time":{"type":"string","pattern":"^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-2][0-9]:[0-5][0-9](Z|[+-]([01][0-9]|2[0-3]):[0-5][0-9])$"},
+    "interval":{"type":"object","additionalProperties":false,"required":["start","end"],
+      "properties":{"start":{"$ref":"#/$defs/time"},"end":{"$ref":"#/$defs/time"}}}
+  }
+}

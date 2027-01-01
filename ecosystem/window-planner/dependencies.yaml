@@ -1,0 +1,5 @@
+skills: []
+tools:
+  - name: check_window
+    required: true
+    purpose: 由随包宿主注册的只读工具。以 slot=0 检查输入原时刻、截止证据、缓冲、忙时和锁定项。

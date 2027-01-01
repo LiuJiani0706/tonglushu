@@ -1,0 +1,261 @@
+[
+  {
+    "case": "晚到且缺缓冲",
+    "inputs": {
+      "arrival": "2027-03-20T16:25+08:00",
+      "evidence": [
+        {
+          "id": "venue",
+          "valid": true,
+          "cutoff": "2027-03-20T16:00+08:00"
+        }
+      ],
+      "buffer_minutes": 10
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "verdict": "conflict",
+        "margin_minutes": -25,
+        "safe_margin_minutes": -35,
+        "latest_safe_arrival": "2027-03-20T15:50+08:00"
+      }
+    }
+  },
+  {
+    "case": "恰好满足",
+    "inputs": {
+      "arrival": "2027-03-20T07:50Z",
+      "evidence": [
+        {
+          "id": "venue",
+          "valid": true,
+          "cutoff": "2027-03-20T16:00+08:00"
+        }
+      ],
+      "buffer_minutes": 10
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "verdict": "ok",
+        "safe_margin_minutes": 0
+      }
+    }
+  },
+  {
+    "case": "仅缓冲不足",
+    "inputs": {
+      "arrival": "2027-03-20T15:53+08:00",
+      "evidence": [
+        {
+          "id": "venue",
+          "valid": true,
+          "cutoff": "2027-03-20T16:00+08:00"
+        }
+      ],
+      "buffer_minutes": 10
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "rule_code": "buffer",
+        "safe_margin_minutes": -3
+      }
+    }
+  },
+  {
+    "case": "公告冲突",
+    "inputs": {
+      "arrival": "2027-03-20T16:25+08:00",
+      "evidence": [
+        {
+          "id": "venue",
+          "valid": true,
+          "cutoff": "2027-03-20T16:00+08:00"
+        },
+        {
+          "id": "second",
+          "valid": true,
+          "cutoff": "2027-03-20T16:10+08:00"
+        }
+      ],
+      "buffer_minutes": 10
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "verdict": "unknown",
+        "rule_code": "disagreement"
+      }
+    }
+  },
+  {
+    "case": "撤回",
+    "inputs": {
+      "arrival": "2027-03-20T16:25+08:00",
+      "evidence": [
+        {
+          "id": "venue",
+          "valid": false,
+          "cutoff": "2027-03-20T16:00+08:00"
+        }
+      ],
+      "buffer_minutes": 10
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "verdict": "unknown"
+      }
+    }
+  },
+  {
+    "case": "空依据",
+    "inputs": {
+      "arrival": "2027-03-20T16:25+08:00",
+      "evidence": [],
+      "buffer_minutes": 10
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "verdict": "unknown"
+      }
+    }
+  },
+  {
+    "case": "未定到达",
+    "inputs": {
+      "evidence": [
+        {
+          "id": "venue",
+          "valid": true,
+          "cutoff": "2027-03-20T16:00+08:00"
+        }
+      ],
+      "buffer_minutes": 0
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "rule_code": "missing_arrival"
+      }
+    }
+  },
+  {
+    "case": "错日",
+    "inputs": {
+      "arrival": "2027-03-20T16:25+08:00",
+      "evidence": [
+        {
+          "id": "venue",
+          "valid": true,
+          "cutoff": "2027-03-20T16:00+08:00"
+        }
+      ],
+      "buffer_minutes": 10,
+      "booking_date": "2027-03-21"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "rule_code": "wrong_date"
+      }
+    }
+  },
+  {
+    "case": "跨午夜会议",
+    "inputs": {
+      "arrival": "2027-03-19T15:50Z",
+      "buffer_minutes": 15,
+      "evidence": [
+        {
+          "id": "venue",
+          "valid": true,
+          "cutoff": "2027-03-20T00:05+08:00"
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "verdict": "ok",
+        "safe_margin_minutes": 0
+      }
+    }
+  },
+  {
+    "case": "负缓冲",
+    "inputs": {
+      "arrival": "2027-03-20T16:25+08:00",
+      "evidence": [
+        {
+          "id": "venue",
+          "valid": true,
+          "cutoff": "2027-03-20T16:00+08:00"
+        }
+      ],
+      "buffer_minutes": -1
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "重复来源",
+    "inputs": {
+      "arrival": "2027-03-20T16:25+08:00",
+      "evidence": [
+        {
+          "id": "venue",
+          "valid": true,
+          "cutoff": "2027-03-20T16:00+08:00"
+        },
+        {
+          "id": "venue",
+          "valid": true,
+          "cutoff": "2027-03-20T16:00+08:00"
+        }
+      ],
+      "buffer_minutes": 10
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "偏移无效",
+    "inputs": {
+      "arrival": "2027-03-20T15:53+08:66",
+      "evidence": [
+        {
+          "id": "venue",
+          "valid": true,
+          "cutoff": "2027-03-20T16:00+08:00"
+        }
+      ],
+      "buffer_minutes": 10
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "缺失时区",
+    "inputs": {
+      "arrival": "2027-03-20T15:53",
+      "evidence": [
+        {
+          "id": "venue",
+          "valid": true,
+          "cutoff": "2027-03-20T16:00+08:00"
+        }
+      ],
+      "buffer_minutes": 10
+    },
+    "expect": {
+      "success": false
+    }
+  }
+]

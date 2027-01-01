@@ -1,0 +1,65 @@
+{
+  "type": "object",
+  "description": "同日局部顺延",
+  "properties": {
+    "date": {
+      "type": "string",
+      "description": "当地日期",
+      "minLength": 1,
+      "maxLength": 10,
+      "pattern": "^\\d{4}-\\d\\d-\\d\\d$"
+    },
+    "events": {
+      "type": "array",
+      "description": "从已确认的新起点开始，按原访问顺序列出后续站点",
+      "minItems": 2,
+      "maxItems": 32,
+      "items": {
+        "type": "object",
+        "description": "单日顺序中的一站",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "站点编号",
+            "minLength": 1,
+            "maxLength": 48,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$"
+          },
+          "locked": {
+            "type": "boolean",
+            "description": "已订、完成或要求保留时填真"
+          },
+          "time": {
+            "type": "string",
+            "description": "现有开始时刻，首项必须填写",
+            "minLength": 1,
+            "maxLength": 5,
+            "pattern": "^(?:[01]\\d|2[0-3]):[0-5]\\d$"
+          },
+          "stay": {
+            "type": "integer",
+            "description": "确认停留时间，分钟",
+            "minimum": 1,
+            "maximum": 1440
+          },
+          "from_previous": {
+            "type": "integer",
+            "description": "从上一站抵达所需分钟，未知则省略",
+            "minimum": 1,
+            "maximum": 1440
+          }
+        },
+        "required": [
+          "id",
+          "locked"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "date",
+    "events"
+  ],
+  "additionalProperties": false
+}

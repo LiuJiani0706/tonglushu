@@ -1,0 +1,20 @@
+{
+  "name": "tonglushu-demo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test:e2e": "node scripts/e2e.mjs",
+    "test:questions": "node scripts/question-flow-check.mjs",
+    "test:mobile": "node scripts/mobile-check.mjs",
+    "test:visual": "node scripts/visual-check.mjs",
+    "test:loading": "node scripts/loading-check.mjs",
+    "test:core-flow": "node scripts/core-flow-check.mjs",
+    "test:collaboration": "node scripts/check_collaboration.mjs",
+    "check": "node --check web/app.js && node --check web/question-flow.js && node --check web/id.js && node --check web/setup-state.js && node --check web/collaboration.js && node --check scripts/check_collaboration.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1",
+    "prettier": "^3.6.2"
+  }
+}

@@ -1,0 +1,876 @@
+[
+  {
+    "case": "时刻",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "park",
+          "place": "景山公园",
+          "day": 1
+        }
+      ],
+      "text": "第二天下午三点半去景山公园"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "parsed",
+        "assignments": {
+          "park": {
+            "time": "15:30",
+            "day": 2,
+            "date": "2027-03-21"
+          }
+        }
+      }
+    }
+  },
+  {
+    "case": "只给时段",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "park",
+          "place": "景山公园",
+          "day": 1
+        }
+      ],
+      "text": "第二天下午去景山公园"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "assignments": {
+          "park": {
+            "time": null,
+            "period": "下午"
+          }
+        }
+      }
+    }
+  },
+  {
+    "case": "线号",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "park",
+          "place": "景山公园",
+          "day": 1
+        }
+      ],
+      "text": "第二天坐地铁2号线去景山公园"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "assignments": {
+          "park": {
+            "time": null,
+            "day": 2
+          }
+        }
+      }
+    }
+  },
+  {
+    "case": "季度刻",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "park",
+          "place": "景山公园",
+          "day": 1
+        }
+      ],
+      "text": "最后一天上午十点一刻去景山公园"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "assignments": {
+          "park": {
+            "time": "10:15"
+          }
+        }
+      }
+    }
+  },
+  {
+    "case": "全角",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "park",
+          "place": "景山公园",
+          "day": 1
+        }
+      ],
+      "text": "第 ２ 天，下午 ３ 点半去景山公园"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "assignments": {
+          "park": {
+            "time": "15:30"
+          }
+        }
+      }
+    }
+  },
+  {
+    "case": "全中文日期",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "park",
+          "place": "景山公园",
+          "day": 1
+        }
+      ],
+      "text": "二〇二七年三月二十一日下午三点半去景山公园"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "assignments": {
+          "park": {
+            "time": "15:30"
+          }
+        }
+      }
+    }
+  },
+  {
+    "case": "按时间排序",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "b",
+          "day": 2,
+          "time": "14:00",
+          "place": "午茶"
+        },
+        {
+          "id": "a",
+          "day": 2,
+          "time": "09:00",
+          "place": "会议"
+        }
+      ],
+      "text": "取消第二站",
+      "selected": "b"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "proposal",
+        "action": "remove",
+        "id": "b"
+      }
+    }
+  },
+  {
+    "case": "误选站点",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "b",
+          "day": 2,
+          "time": "14:00",
+          "place": "午茶"
+        },
+        {
+          "id": "a",
+          "day": 2,
+          "time": "09:00",
+          "place": "会议"
+        }
+      ],
+      "text": "取消第一站",
+      "selected": "b"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "clarify"
+      }
+    }
+  },
+  {
+    "case": "提前",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "b",
+          "day": 2,
+          "time": "14:00",
+          "place": "午茶"
+        },
+        {
+          "id": "a",
+          "day": 2,
+          "time": "09:00",
+          "place": "会议"
+        }
+      ],
+      "text": "提前30分钟",
+      "selected": "b"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "time": "13:30"
+      }
+    }
+  },
+  {
+    "case": "越界",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "b",
+          "day": 2,
+          "time": "14:00",
+          "place": "午茶"
+        },
+        {
+          "id": "a",
+          "day": 2,
+          "time": "09:00",
+          "place": "会议"
+        }
+      ],
+      "text": "推迟800分钟",
+      "selected": "b"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "clarify"
+      }
+    }
+  },
+  {
+    "case": "改时",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "b",
+          "day": 2,
+          "time": "14:00",
+          "place": "午茶"
+        },
+        {
+          "id": "a",
+          "day": 2,
+          "time": "09:00",
+          "place": "会议"
+        }
+      ],
+      "text": "午茶改到下午三点",
+      "selected": "b"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "time": "15:00"
+      }
+    }
+  },
+  {
+    "case": "否定",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "b",
+          "day": 2,
+          "time": "14:00",
+          "place": "午茶"
+        },
+        {
+          "id": "a",
+          "day": 2,
+          "time": "09:00",
+          "place": "会议"
+        }
+      ],
+      "text": "不要取消第二站",
+      "selected": "b"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "clarify"
+      }
+    }
+  },
+  {
+    "case": "对已订项目提案",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "b",
+          "day": 2,
+          "time": "14:00",
+          "place": "午茶",
+          "locked": true
+        }
+      ],
+      "text": "提前10分钟",
+      "selected": "b"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "locked"
+      }
+    }
+  },
+  {
+    "case": "伪造目标",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "b",
+          "day": 2,
+          "time": "14:00",
+          "place": "午茶"
+        },
+        {
+          "id": "a",
+          "day": 2,
+          "time": "09:00",
+          "place": "会议"
+        }
+      ],
+      "text": "取消第一站",
+      "selected": "ghost"
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "错误日期",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-02-29",
+      "items": [
+        {
+          "id": "park",
+          "place": "景山公园",
+          "day": 1
+        }
+      ],
+      "text": "第二天"
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "重复编号",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "park",
+          "place": "景山公园",
+          "day": 1
+        },
+        {
+          "id": "park",
+          "place": "景山公园",
+          "day": 1
+        }
+      ],
+      "text": "第二天"
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "明天下午去景山公园",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "park",
+          "place": "景山公园",
+          "day": 1
+        }
+      ],
+      "text": "明天下午去景山公园"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "clarify"
+      }
+    }
+  },
+  {
+    "case": "第二天三点去景山公园",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "park",
+          "place": "景山公园",
+          "day": 1
+        }
+      ],
+      "text": "第二天三点去景山公园"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "clarify"
+      }
+    }
+  },
+  {
+    "case": "第二天上午或下午去景山公园",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "park",
+          "place": "景山公园",
+          "day": 1
+        }
+      ],
+      "text": "第二天上午或下午去景山公园"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "clarify"
+      }
+    }
+  },
+  {
+    "case": "第二天三点到五点去景山公园",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "park",
+          "place": "景山公园",
+          "day": 1
+        }
+      ],
+      "text": "第二天三点到五点去景山公园"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "clarify"
+      }
+    }
+  },
+  {
+    "case": "第二天下午去北海公园",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "park",
+          "place": "景山公园",
+          "day": 1
+        }
+      ],
+      "text": "第二天下午去北海公园"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "clarify"
+      }
+    }
+  },
+  {
+    "case": "第二天晚上十二点去景山公园",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "park",
+          "place": "景山公园",
+          "day": 1
+        }
+      ],
+      "text": "第二天晚上十二点去景山公园"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "clarify"
+      }
+    }
+  },
+  {
+    "case": "3月22日下午去景山公园",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "park",
+          "place": "景山公园",
+          "day": 1
+        }
+      ],
+      "text": "3月22日下午去景山公园"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "clarify"
+      }
+    }
+  },
+  {
+    "case": "第二天下午三点左右去景山公园",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "park",
+          "place": "景山公园",
+          "day": 1
+        }
+      ],
+      "text": "第二天下午三点左右去景山公园"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "clarify"
+      }
+    }
+  },
+  {
+    "case": "不要提前30分钟",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "b",
+          "day": 2,
+          "time": "14:00",
+          "place": "午茶"
+        },
+        {
+          "id": "a",
+          "day": 2,
+          "time": "09:00",
+          "place": "会议"
+        }
+      ],
+      "text": "不要提前30分钟",
+      "selected": "b"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "clarify"
+      }
+    }
+  },
+  {
+    "case": "别改到下午三点",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "b",
+          "day": 2,
+          "time": "14:00",
+          "place": "午茶"
+        },
+        {
+          "id": "a",
+          "day": 2,
+          "time": "09:00",
+          "place": "会议"
+        }
+      ],
+      "text": "别改到下午三点",
+      "selected": "b"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "clarify"
+      }
+    }
+  },
+  {
+    "case": "推迟10分钟再取消",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "b",
+          "day": 2,
+          "time": "14:00",
+          "place": "午茶"
+        },
+        {
+          "id": "a",
+          "day": 2,
+          "time": "09:00",
+          "place": "会议"
+        }
+      ],
+      "text": "推迟10分钟再取消",
+      "selected": "b"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "clarify"
+      }
+    }
+  },
+  {
+    "case": "提前20分钟后面也顺延",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "b",
+          "day": 2,
+          "time": "14:00",
+          "place": "午茶"
+        },
+        {
+          "id": "a",
+          "day": 2,
+          "time": "09:00",
+          "place": "会议"
+        }
+      ],
+      "text": "提前20分钟后面也顺延",
+      "selected": "b"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "clarify"
+      }
+    }
+  },
+  {
+    "case": "往后10分钟改到下午三点",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "b",
+          "day": 2,
+          "time": "14:00",
+          "place": "午茶"
+        },
+        {
+          "id": "a",
+          "day": 2,
+          "time": "09:00",
+          "place": "会议"
+        }
+      ],
+      "text": "往后10分钟改到下午三点",
+      "selected": "b"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "clarify"
+      }
+    }
+  },
+  {
+    "case": "取消午茶可以吗",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "b",
+          "day": 2,
+          "time": "14:00",
+          "place": "午茶"
+        },
+        {
+          "id": "a",
+          "day": 2,
+          "time": "09:00",
+          "place": "会议"
+        }
+      ],
+      "text": "取消午茶可以吗",
+      "selected": "b"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "clarify"
+      }
+    }
+  },
+  {
+    "case": "否定的出游意图",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "park",
+          "place": "景山公园",
+          "day": 1
+        }
+      ],
+      "text": "第二天下午不要去景山公园"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "clarify"
+      }
+    }
+  },
+  {
+    "case": "往后推半小时",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "b",
+          "day": 2,
+          "time": "14:00",
+          "place": "午茶"
+        },
+        {
+          "id": "a",
+          "day": 2,
+          "time": "09:00",
+          "place": "会议"
+        }
+      ],
+      "text": "把午茶往后推半小时",
+      "selected": "b"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "proposal",
+        "time": "14:30"
+      }
+    }
+  },
+  {
+    "case": "提前半小时",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "b",
+          "day": 2,
+          "time": "14:00",
+          "place": "午茶"
+        },
+        {
+          "id": "a",
+          "day": 2,
+          "time": "09:00",
+          "place": "会议"
+        }
+      ],
+      "text": "提前半小时",
+      "selected": "b"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "proposal",
+        "time": "13:30"
+      }
+    }
+  },
+  {
+    "case": "不改约",
+    "inputs": {
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "items": [
+        {
+          "id": "b",
+          "day": 2,
+          "time": "14:00",
+          "place": "午茶"
+        },
+        {
+          "id": "a",
+          "day": 2,
+          "time": "09:00",
+          "place": "会议"
+        }
+      ],
+      "text": "别往后推半小时",
+      "selected": "b"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "clarify"
+      }
+    }
+  }
+]

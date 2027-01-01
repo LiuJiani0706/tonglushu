@@ -1,0 +1,67 @@
+{
+  "type": "object",
+  "description": "到场核验",
+  "properties": {
+    "arrival": {
+      "type": "string",
+      "description": "计划抵达，使用 ISO 8601，含偏移",
+      "minLength": 1,
+      "maxLength": 25,
+      "pattern": "^\\d{4}-\\d\\d-\\d\\dT(?:[01]\\d|2[0-3]):[0-5]\\d(?::00)?(?:Z|[+-](?:(?:0\\d|1[0-3]):[0-5]\\d|14:00))$"
+    },
+    "evidence": {
+      "type": "array",
+      "description": "互相独立的依据",
+      "minItems": 0,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "description": "截止依据",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "来源编号",
+            "minLength": 1,
+            "maxLength": 48,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$"
+          },
+          "valid": {
+            "type": "boolean",
+            "description": "该条是否有效"
+          },
+          "cutoff": {
+            "type": "string",
+            "description": "含偏移的截止时刻",
+            "minLength": 1,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d\\d-\\d\\dT(?:[01]\\d|2[0-3]):[0-5]\\d(?::00)?(?:Z|[+-](?:(?:0\\d|1[0-3]):[0-5]\\d|14:00))$"
+          }
+        },
+        "required": [
+          "id",
+          "valid",
+          "cutoff"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "buffer_minutes": {
+      "type": "integer",
+      "description": "需要预留的分钟数",
+      "minimum": 0,
+      "maximum": 1440
+    },
+    "booking_date": {
+      "type": "string",
+      "description": "截止地预约日，可省略",
+      "minLength": 1,
+      "maxLength": 10,
+      "pattern": "^\\d{4}-\\d\\d-\\d\\d$"
+    }
+  },
+  "required": [
+    "evidence",
+    "buffer_minutes"
+  ],
+  "additionalProperties": false
+}

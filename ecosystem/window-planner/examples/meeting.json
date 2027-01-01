@@ -1,0 +1,12 @@
+{
+  "item_id":"talk",
+  "goal":"earliest",
+  "arrival":"2026-12-26T09:30Z",
+  "duration_minutes":30,
+  "candidates":["2026-12-26T09:45Z","2026-12-26T10:00Z","2026-12-26T10:30Z"],
+  "participants":[{"id":"speaker","unavailable":[{"start":"2026-12-26T09:00Z","end":"2026-12-26T10:00Z"}]},
+                  {"id":"chair","unavailable":[],"prefer_after":"2026-12-26T10:30Z"}],
+  "locked_items":[{"id":"panel","start":"2026-12-26T11:00Z","end":"2026-12-26T12:00Z"}],
+  "constraints":{"booking_date":"2026-12-26","buffer_minutes":0,"evidence":[{"id":"calendar","valid":true,"cutoff":"2026-12-26T11:00Z"}]},
+  "tools":["check_window"]
+}

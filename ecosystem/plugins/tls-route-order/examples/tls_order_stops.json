@@ -1,0 +1,870 @@
+[
+  {
+    "case": "方向决定次序",
+    "inputs": {
+      "stops": [
+        "B",
+        "A",
+        "C"
+      ],
+      "edges": [
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 3,
+          "meters": 200
+        },
+        {
+          "origin": "B",
+          "destination": "A",
+          "mode": "foot",
+          "minutes": 15,
+          "meters": 1100
+        },
+        {
+          "origin": "A",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 13,
+          "meters": 900
+        },
+        {
+          "origin": "C",
+          "destination": "A",
+          "mode": "foot",
+          "minutes": 26,
+          "meters": 1800
+        },
+        {
+          "origin": "C",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 17,
+          "meters": 1200
+        },
+        {
+          "origin": "B",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 5,
+          "meters": 300
+        }
+      ],
+      "mode": "foot",
+      "priority": "distance"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "complete",
+        "order": [
+          "A",
+          "B",
+          "C"
+        ],
+        "meters": 500,
+        "minutes": 8,
+        "compared_orders": 6
+      }
+    }
+  },
+  {
+    "case": "锁定第二站",
+    "inputs": {
+      "stops": [
+        "B",
+        "A",
+        "C"
+      ],
+      "edges": [
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 3,
+          "meters": 200
+        },
+        {
+          "origin": "B",
+          "destination": "A",
+          "mode": "foot",
+          "minutes": 15,
+          "meters": 1100
+        },
+        {
+          "origin": "A",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 13,
+          "meters": 900
+        },
+        {
+          "origin": "C",
+          "destination": "A",
+          "mode": "foot",
+          "minutes": 26,
+          "meters": 1800
+        },
+        {
+          "origin": "C",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 17,
+          "meters": 1200
+        },
+        {
+          "origin": "B",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 5,
+          "meters": 300
+        }
+      ],
+      "mode": "foot",
+      "priority": "distance",
+      "pinned": [
+        "A"
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "order": [
+          "B",
+          "A",
+          "C"
+        ],
+        "minutes": 28
+      }
+    }
+  },
+  {
+    "case": "两端固定",
+    "inputs": {
+      "stops": [
+        "B",
+        "A",
+        "C"
+      ],
+      "edges": [
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 3,
+          "meters": 200
+        },
+        {
+          "origin": "B",
+          "destination": "A",
+          "mode": "foot",
+          "minutes": 15,
+          "meters": 1100
+        },
+        {
+          "origin": "A",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 13,
+          "meters": 900
+        },
+        {
+          "origin": "C",
+          "destination": "A",
+          "mode": "foot",
+          "minutes": 26,
+          "meters": 1800
+        },
+        {
+          "origin": "C",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 17,
+          "meters": 1200
+        },
+        {
+          "origin": "B",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 5,
+          "meters": 300
+        }
+      ],
+      "mode": "foot",
+      "priority": "distance",
+      "first": "C",
+      "last": "B"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "order": [
+          "C",
+          "A",
+          "B"
+        ]
+      }
+    }
+  },
+  {
+    "case": "固定条件冲突",
+    "inputs": {
+      "stops": [
+        "B",
+        "A",
+        "C"
+      ],
+      "edges": [
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 3,
+          "meters": 200
+        },
+        {
+          "origin": "B",
+          "destination": "A",
+          "mode": "foot",
+          "minutes": 15,
+          "meters": 1100
+        },
+        {
+          "origin": "A",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 13,
+          "meters": 900
+        },
+        {
+          "origin": "C",
+          "destination": "A",
+          "mode": "foot",
+          "minutes": 26,
+          "meters": 1800
+        },
+        {
+          "origin": "C",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 17,
+          "meters": 1200
+        },
+        {
+          "origin": "B",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 5,
+          "meters": 300
+        }
+      ],
+      "mode": "foot",
+      "priority": "distance",
+      "first": "A",
+      "pinned": [
+        "B"
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "constraint_conflict",
+        "order": null
+      }
+    }
+  },
+  {
+    "case": "无反向数据",
+    "inputs": {
+      "stops": [
+        "A",
+        "B"
+      ],
+      "first": "B",
+      "edges": [
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 12,
+          "meters": 700
+        },
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "car",
+          "minutes": 4,
+          "meters": 1200
+        }
+      ],
+      "mode": "auto",
+      "priority": "time"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "unknown",
+        "minutes": null
+      }
+    }
+  },
+  {
+    "case": "只比较已知路径",
+    "inputs": {
+      "stops": [
+        "B",
+        "A",
+        "C"
+      ],
+      "edges": [
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 3,
+          "meters": 200
+        },
+        {
+          "origin": "B",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 5,
+          "meters": 300
+        }
+      ],
+      "mode": "foot",
+      "priority": "distance"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "partial",
+        "compared_orders": 1,
+        "meters": 500
+      }
+    }
+  },
+  {
+    "case": "自动短距步行",
+    "inputs": {
+      "stops": [
+        "A",
+        "B"
+      ],
+      "first": "A",
+      "edges": [
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 12,
+          "meters": 700
+        },
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "car",
+          "minutes": 4,
+          "meters": 1200
+        }
+      ],
+      "mode": "auto",
+      "priority": "time"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "minutes": 12,
+        "ranking_penalty_minutes": 0
+      }
+    }
+  },
+  {
+    "case": "少走路",
+    "inputs": {
+      "stops": [
+        "A",
+        "B"
+      ],
+      "first": "A",
+      "edges": [
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 12,
+          "meters": 700
+        },
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "car",
+          "minutes": 4,
+          "meters": 1200
+        }
+      ],
+      "mode": "auto",
+      "priority": "time",
+      "low_walk": true
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "minutes": 4,
+        "ranking_penalty_minutes": 8
+      }
+    }
+  },
+  {
+    "case": "指定用车",
+    "inputs": {
+      "stops": [
+        "A",
+        "B"
+      ],
+      "first": "A",
+      "edges": [
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 12,
+          "meters": 700
+        },
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "car",
+          "minutes": 4,
+          "meters": 1200
+        }
+      ],
+      "mode": "car",
+      "priority": "time"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "minutes": 4,
+        "ranking_penalty_minutes": 0
+      }
+    }
+  },
+  {
+    "case": "缺车程不换步行",
+    "inputs": {
+      "stops": [
+        "B",
+        "A",
+        "C"
+      ],
+      "edges": [
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 3,
+          "meters": 200
+        },
+        {
+          "origin": "B",
+          "destination": "A",
+          "mode": "foot",
+          "minutes": 15,
+          "meters": 1100
+        },
+        {
+          "origin": "A",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 13,
+          "meters": 900
+        },
+        {
+          "origin": "C",
+          "destination": "A",
+          "mode": "foot",
+          "minutes": 26,
+          "meters": 1800
+        },
+        {
+          "origin": "C",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 17,
+          "meters": 1200
+        },
+        {
+          "origin": "B",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 5,
+          "meters": 300
+        }
+      ],
+      "mode": "car",
+      "priority": "distance"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "unknown"
+      }
+    }
+  },
+  {
+    "case": "无已知段",
+    "inputs": {
+      "stops": [
+        "B",
+        "A",
+        "C"
+      ],
+      "edges": [],
+      "mode": "foot",
+      "priority": "distance"
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "unknown"
+      }
+    }
+  },
+  {
+    "case": "重复路段",
+    "inputs": {
+      "stops": [
+        "B",
+        "A",
+        "C"
+      ],
+      "edges": [
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 3,
+          "meters": 200
+        },
+        {
+          "origin": "B",
+          "destination": "A",
+          "mode": "foot",
+          "minutes": 15,
+          "meters": 1100
+        },
+        {
+          "origin": "A",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 13,
+          "meters": 900
+        },
+        {
+          "origin": "C",
+          "destination": "A",
+          "mode": "foot",
+          "minutes": 26,
+          "meters": 1800
+        },
+        {
+          "origin": "C",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 17,
+          "meters": 1200
+        },
+        {
+          "origin": "B",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 5,
+          "meters": 300
+        },
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 3,
+          "meters": 200
+        }
+      ],
+      "mode": "foot",
+      "priority": "distance"
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "不存在的固定站",
+    "inputs": {
+      "stops": [
+        "B",
+        "A",
+        "C"
+      ],
+      "edges": [
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 3,
+          "meters": 200
+        },
+        {
+          "origin": "B",
+          "destination": "A",
+          "mode": "foot",
+          "minutes": 15,
+          "meters": 1100
+        },
+        {
+          "origin": "A",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 13,
+          "meters": 900
+        },
+        {
+          "origin": "C",
+          "destination": "A",
+          "mode": "foot",
+          "minutes": 26,
+          "meters": 1800
+        },
+        {
+          "origin": "C",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 17,
+          "meters": 1200
+        },
+        {
+          "origin": "B",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 5,
+          "meters": 300
+        }
+      ],
+      "mode": "foot",
+      "priority": "distance",
+      "pinned": [
+        "D"
+      ]
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "负路程",
+    "inputs": {
+      "stops": [
+        "B",
+        "A",
+        "C"
+      ],
+      "edges": [
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 3,
+          "meters": -2
+        }
+      ],
+      "mode": "foot",
+      "priority": "distance"
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "过多地点",
+    "inputs": {
+      "stops": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "edges": [
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 3,
+          "meters": 200
+        },
+        {
+          "origin": "B",
+          "destination": "A",
+          "mode": "foot",
+          "minutes": 15,
+          "meters": 1100
+        },
+        {
+          "origin": "A",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 13,
+          "meters": 900
+        },
+        {
+          "origin": "C",
+          "destination": "A",
+          "mode": "foot",
+          "minutes": 26,
+          "meters": 1800
+        },
+        {
+          "origin": "C",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 17,
+          "meters": 1200
+        },
+        {
+          "origin": "B",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 5,
+          "meters": 300
+        }
+      ],
+      "mode": "foot",
+      "priority": "distance"
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "重复地点",
+    "inputs": {
+      "stops": [
+        "A",
+        "A"
+      ],
+      "edges": [
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 3,
+          "meters": 200
+        },
+        {
+          "origin": "B",
+          "destination": "A",
+          "mode": "foot",
+          "minutes": 15,
+          "meters": 1100
+        },
+        {
+          "origin": "A",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 13,
+          "meters": 900
+        },
+        {
+          "origin": "C",
+          "destination": "A",
+          "mode": "foot",
+          "minutes": 26,
+          "meters": 1800
+        },
+        {
+          "origin": "C",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 17,
+          "meters": 1200
+        },
+        {
+          "origin": "B",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 5,
+          "meters": 300
+        }
+      ],
+      "mode": "foot",
+      "priority": "distance"
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "首末重复",
+    "inputs": {
+      "stops": [
+        "B",
+        "A",
+        "C"
+      ],
+      "edges": [
+        {
+          "origin": "A",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 3,
+          "meters": 200
+        },
+        {
+          "origin": "B",
+          "destination": "A",
+          "mode": "foot",
+          "minutes": 15,
+          "meters": 1100
+        },
+        {
+          "origin": "A",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 13,
+          "meters": 900
+        },
+        {
+          "origin": "C",
+          "destination": "A",
+          "mode": "foot",
+          "minutes": 26,
+          "meters": 1800
+        },
+        {
+          "origin": "C",
+          "destination": "B",
+          "mode": "foot",
+          "minutes": 17,
+          "meters": 1200
+        },
+        {
+          "origin": "B",
+          "destination": "C",
+          "mode": "foot",
+          "minutes": 5,
+          "meters": 300
+        }
+      ],
+      "mode": "foot",
+      "priority": "distance",
+      "first": "B",
+      "last": "B"
+    },
+    "expect": {
+      "success": false
+    }
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "version": "1.0.0",
+  "package_type": "plugin",
+  "id": "tls-revision-guard",
+  "name": "预约保护与行程顺延",
+  "description": "检查单项调整有没有误动预约。改约已确认时，按停留和路程顺延后续站点，遇到固定项或信息缺口就停下。",
+  "display_name": {
+    "zh": "预约保护与行程顺延",
+    "en": "Scoped revision guard"
+  },
+  "display_description": {
+    "zh": "检查单项调整有没有误动预约。改约已确认时，按停留和路程顺延后续站点，遇到固定项或信息缺口就停下。",
+    "en": "Review one scoped edit or preview later stops after a confirmed change."
+  },
+  "category": "Life",
+  "source": "local",
+  "avatar": "",
+  "default_init_input": {
+    "zh": "请看新草稿有没有动我的预约",
+    "en": "Check booking protection"
+  },
+  "quick_inputs": [
+    {
+      "zh": "请看新草稿有没有动我的预约",
+      "en": "Check booking protection"
+    },
+    {
+      "zh": "我只改了午茶，其他项有变化吗？",
+      "en": "Check the scope of my edit"
+    },
+    {
+      "zh": "故宫改到十点，后面怎么顺延？",
+      "en": "Preview the impact of a later booking"
+    }
+  ],
+  "tags": [
+    {
+      "zh": "预约",
+      "en": "Bookings"
+    },
+    {
+      "zh": "版本",
+      "en": "Version"
+    },
+    {
+      "zh": "复核",
+      "en": "Review"
+    }
+  ],
+  "tools": [
+    {
+      "file": "tools/tls_check_revision_tool.py",
+      "display_name": {
+        "zh": "局部变更核对",
+        "en": "Scoped edit review"
+      },
+      "display_description": {
+        "zh": "对比原计划和整份新草稿，检查是否只发生指定的同日改时或移除，保护已预订和已完成事项。",
+        "en": "Check one time edit or removal against locked data and a base version."
+      },
+      "class": "TlsCheckRevisionTool"
+    },
+    {
+      "file": "tools/tls_preview_reflow_tool.py",
+      "display_name": {
+        "zh": "改约后顺延预演",
+        "en": "Bounded same-day reflow"
+      },
+      "display_description": {
+        "zh": "从已确认的新时刻开始，按相邻停留和路程预演同日顺延。保护固定预约，标出信息缺口，发生冲突时撤回改动建议。",
+        "en": "Preview same-day delays from a verified anchor, stopping at locked items or unknowns."
+      },
+      "class": "TlsPreviewReflowTool"
+    }
+  ]
+}

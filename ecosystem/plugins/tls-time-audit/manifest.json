@@ -1,0 +1,76 @@
+{
+  "version": "1.0.0",
+  "package_type": "plugin",
+  "id": "tls-time-audit",
+  "name": "到场与日程衔接核查",
+  "description": "核对多份截止依据和预约日期，算出最晚到场时间，再检查相邻交通与跨日活动重叠，标出资料缺口。",
+  "display_name": {
+    "zh": "到场与日程衔接核查",
+    "en": "Arrival and transfer audit"
+  },
+  "display_description": {
+    "zh": "核对多份截止依据和预约日期，算出最晚到场时间，再检查相邻交通与跨日活动重叠，标出资料缺口。",
+    "en": "Check deadlines, buffers, overlap and transfers across time zones."
+  },
+  "category": "Life",
+  "source": "local",
+  "avatar": "",
+  "default_init_input": {
+    "zh": "请算出最晚入场时间",
+    "en": "Find the latest arrival"
+  },
+  "quick_inputs": [
+    {
+      "zh": "请算出最晚入场时间",
+      "en": "Find the latest arrival"
+    },
+    {
+      "zh": "两份公告不一致，是否要复核？",
+      "en": "Compare conflicting notices"
+    },
+    {
+      "zh": "请检查两场会议之间能否赶到",
+      "en": "Check a meeting transfer"
+    }
+  ],
+  "tags": [
+    {
+      "zh": "预约",
+      "en": "Bookings"
+    },
+    {
+      "zh": "日程",
+      "en": "Schedules"
+    },
+    {
+      "zh": "冲突",
+      "en": "Conflicts"
+    }
+  ],
+  "tools": [
+    {
+      "file": "tools/tls_check_arrival_tool.py",
+      "display_name": {
+        "zh": "到场截止核查",
+        "en": "Arrival deadline"
+      },
+      "display_description": {
+        "zh": "有明确截止依据时检查错日、缓冲不足、来源分歧及最晚可到时间。缺少到达时刻或可信依据时保留未知。",
+        "en": "Check a deadline, local date, time buffer and conflicting evidence."
+      },
+      "class": "TlsCheckArrivalTool"
+    },
+    {
+      "file": "tools/tls_audit_transfers_tool.py",
+      "display_name": {
+        "zh": "活动与交通衔接",
+        "en": "Schedule handoffs"
+      },
+      "display_description": {
+        "zh": "按开始时间顺序核查活动重叠、相邻交通余量及缺失信息。返回每对事项的已知最小缺口，重叠与交通缺口不能累加。",
+        "en": "Find overlap and transfer deficits, preserving missing durations."
+      },
+      "class": "TlsAuditTransfersTool"
+    }
+  ]
+}

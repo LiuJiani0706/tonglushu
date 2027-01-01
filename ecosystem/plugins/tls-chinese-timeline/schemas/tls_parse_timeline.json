@@ -1,0 +1,90 @@
+{
+  "type": "object",
+  "description": "解析中文指令",
+  "properties": {
+    "start": {
+      "type": "string",
+      "description": "首日",
+      "minLength": 1,
+      "maxLength": 10,
+      "pattern": "^\\d{4}-\\d\\d-\\d\\d$"
+    },
+    "end": {
+      "type": "string",
+      "description": "末日",
+      "minLength": 1,
+      "maxLength": 10,
+      "pattern": "^\\d{4}-\\d\\d-\\d\\d$"
+    },
+    "text": {
+      "type": "string",
+      "description": "中文原话",
+      "minLength": 1,
+      "maxLength": 350,
+      "pattern": "\\S"
+    },
+    "items": {
+      "type": "array",
+      "description": "已有事项，候选事项可省略时间",
+      "minItems": 1,
+      "maxItems": 32,
+      "items": {
+        "type": "object",
+        "description": "原始时间线中的一项",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "事项编号",
+            "minLength": 1,
+            "maxLength": 48,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$"
+          },
+          "place": {
+            "type": "string",
+            "description": "地点或任务全称",
+            "minLength": 1,
+            "maxLength": 80,
+            "pattern": "\\S"
+          },
+          "day": {
+            "type": "integer",
+            "description": "日程第几天",
+            "minimum": 1,
+            "maximum": 366
+          },
+          "time": {
+            "type": "string",
+            "description": "现有时间，可省略",
+            "minLength": 1,
+            "maxLength": 5,
+            "pattern": "^(?:[01]\\d|2[0-3]):[0-5]\\d$"
+          },
+          "locked": {
+            "type": "boolean",
+            "description": "已确认或不可修改"
+          }
+        },
+        "required": [
+          "id",
+          "place",
+          "day"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "selected": {
+      "type": "string",
+      "description": "只在单项调整时传入目标编号",
+      "minLength": 1,
+      "maxLength": 48,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$"
+    }
+  },
+  "required": [
+    "start",
+    "end",
+    "text",
+    "items"
+  ],
+  "additionalProperties": false
+}

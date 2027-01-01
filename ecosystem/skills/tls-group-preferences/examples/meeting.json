@@ -1,0 +1,31 @@
+{
+  "start": "2027-03-20",
+  "end": "2027-03-20",
+  "members": [
+    {
+      "id": "M",
+      "preferences": {
+        "earliest_start": "09:30"
+      }
+    },
+    {
+      "id": "N",
+      "preferences": {
+        "wish": "圆桌"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "brief",
+      "place": "开场",
+      "day": 1,
+      "time": "09:00"
+    },
+    {
+      "id": "panel",
+      "place": "圆桌",
+      "day": 1
+    }
+  ]
+}

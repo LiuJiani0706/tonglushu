@@ -1,0 +1,460 @@
+{
+  "snapshot": "2027-01-01",
+  "status": "待审核",
+  "places": [
+    {
+      "id": "P01",
+      "place": "故宫博物院",
+      "area": "中轴线",
+      "estimate": "3–5 小时",
+      "tags": [
+        "历史",
+        "建筑",
+        "博物馆"
+      ],
+      "aliases": [
+        "故宫",
+        "紫禁城"
+      ],
+      "sources": [
+        "https://www.dpm.org.cn/subject_booking/index.html",
+        "https://english.beijing.gov.cn/specials/ticketing/",
+        "https://gygl.beijing.gov.cn/whgy/whgy_wsgc/201912/t20191206_885562.html"
+      ],
+      "summary_only": [
+        true,
+        true,
+        false
+      ],
+      "check": "购票成功记录、当天公告、入口管制。故宫订票页本次仅获取检索摘要。",
+      "advice": "先锁定票面时段，留出安检时间。若从东华门离开，重新计算到景山的步行距离。",
+      "usual_closure_iso_weekday": 1,
+      "titles": [
+        "在线订票 - 故宫博物院",
+        "北京市政府英文网 · 故宫参观指南",
+        "北京市公园管理中心-景山上的万春亭：南北中轴线上最佳观景点"
+      ]
+    },
+    {
+      "id": "P02",
+      "place": "景山公园",
+      "area": "中轴线",
+      "estimate": "45–90 分钟",
+      "tags": [
+        "摄影",
+        "登高",
+        "日落"
+      ],
+      "aliases": [
+        "景山"
+      ],
+      "sources": [
+        "https://gygl.beijing.gov.cn/whgy/whgy_wsgc/201912/t20191206_885562.html"
+      ],
+      "summary_only": [
+        false
+      ],
+      "check": "当日入园截止时间及登山步道情况。",
+      "advice": "从南门入园。同行人不想爬坡时改走园内平路，减少登高安排。",
+      "titles": [
+        "北京市公园管理中心-景山上的万春亭：南北中轴线上最佳观景点"
+      ]
+    },
+    {
+      "id": "P03",
+      "place": "北海公园",
+      "area": "中轴线",
+      "estimate": "1.5–3 小时",
+      "tags": [
+        "园林",
+        "湖景",
+        "散步"
+      ],
+      "aliases": [
+        "北海"
+      ],
+      "sources": [
+        "https://yllhj.beijing.gov.cn/ggfw/bjsggml/lsmy/202206/t20220613_2738290.shtml",
+        "https://gygl.beijing.gov.cn/whgy/whgy_wsgc/201912/t20191206_885562.html"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "check": "园中景点开放时间，游船是否运营。",
+      "advice": "接景山时从东岸开始，只选一个主要片区，避免默认环湖一圈。",
+      "titles": [
+        "北海公园-历史名园-北京市园林绿化局（首都绿化委员会办公室）",
+        "北京市公园管理中心-景山上的万春亭：南北中轴线上最佳观景点"
+      ]
+    },
+    {
+      "id": "P04",
+      "place": "中国国家博物馆",
+      "area": "中轴线",
+      "estimate": "3–4 小时",
+      "tags": [
+        "历史",
+        "博物馆",
+        "室内"
+      ],
+      "aliases": [
+        "国博",
+        "国家博物馆"
+      ],
+      "sources": [
+        "https://www.chnmuseum.cn/cg/"
+      ],
+      "summary_only": [
+        false
+      ],
+      "check": "预约是否成功、特展票务、广场周边通行安排。",
+      "advice": "先选展览再定时段。按预约窗口到达，不用全天停止入馆时间替代票面时间。",
+      "usual_closure_iso_weekday": 1,
+      "titles": [
+        "中国国家博物馆 · 参观服务"
+      ]
+    },
+    {
+      "id": "P05",
+      "place": "天坛公园",
+      "area": "城南",
+      "estimate": "2–3 小时",
+      "tags": [
+        "历史",
+        "建筑",
+        "园林"
+      ],
+      "aliases": [
+        "天坛"
+      ],
+      "sources": [
+        "https://gygl.beijing.gov.cn/mlgy/mlgy_lsmy/201911/t20191129_733103.html"
+      ],
+      "summary_only": [
+        false
+      ],
+      "check": "公园大门与内坛景点分别核对开放时间、票种。",
+      "advice": "以祈年殿与圜丘为主线，按下一站选择离园方向。",
+      "titles": [
+        "北京市公园管理中心-天坛公园"
+      ]
+    },
+    {
+      "id": "P06",
+      "place": "什刹海·银锭桥",
+      "area": "什刹海",
+      "estimate": "30–60 分钟",
+      "tags": [
+        "湖景",
+        "摄影",
+        "散步",
+        "街区"
+      ],
+      "aliases": [
+        "银锭桥",
+        "什刹海"
+      ],
+      "sources": [
+        "https://tyj.beijing.gov.cn/bjsports/ztzl/tywhxxlyyzlxtj/tblx/10902463/index.html",
+        "https://www.beijing.gov.cn/ywdt/zwzt/gjxxfxcs/yhq/mbbj/index.html"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "check": "现场客流与临时绕行。",
+      "advice": "用桥做步行定位点。若已选什刹海漫步路线，合并这段停留。",
+      "titles": [
+        "京城“海边”徒步路线- 北京市体育局网站",
+        "“漫步北京”老城精品文化探访线"
+      ]
+    },
+    {
+      "id": "P07",
+      "place": "烟袋斜街",
+      "area": "什刹海",
+      "estimate": "30–45 分钟",
+      "tags": [
+        "街区",
+        "胡同",
+        "手艺"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://www.beijing.gov.cn/renwen/rwzyd/xltj/202602/t20260222_4532496.html",
+        "https://www.beijing.gov.cn/ywdt/zwzt/gjxxfxcs/yhq/mbbj/index.html"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "check": "具体摊位是否出摊，有无可参与的活动。",
+      "advice": "对传统手艺感兴趣可多留时间，赶行程时只作经过点。",
+      "titles": [
+        "西城「市井烟火」主题线路上线，从市井小吃到宫廷饽饽，再到胡同逛吃，吃透京味精华",
+        "“漫步北京”老城精品文化探访线"
+      ]
+    },
+    {
+      "id": "P08",
+      "place": "恭王府博物馆",
+      "area": "什刹海",
+      "estimate": "1.5–2.5 小时",
+      "tags": [
+        "历史",
+        "建筑",
+        "博物馆"
+      ],
+      "aliases": [
+        "恭王府"
+      ],
+      "sources": [
+        "https://www.pgm.org.cn/pgm/daolan/daolan.shtml"
+      ],
+      "summary_only": [
+        false
+      ],
+      "check": "票面时段、临时延时或闭馆通知。",
+      "advice": "若下午较晚才到周边，优先把参观移至另一天，避免只剩几十分钟。",
+      "usual_closure_iso_weekday": 1,
+      "titles": [
+        "导览-恭王府"
+      ]
+    },
+    {
+      "id": "P09",
+      "place": "梅兰芳纪念馆",
+      "area": "护国寺",
+      "estimate": "45–90 分钟",
+      "tags": [
+        "戏曲",
+        "室内",
+        "历史"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://wwj.beijing.gov.cn/bjww/362771/hxqbaqzckfbwg/11037945/11038133/index.html",
+        "https://www.beijing.gov.cn/ywdt/zwzt/gjxxfxcs/yhq/mbbj/index.html"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "check": "备案信息不保证当天开放，另查布展、修缮和预约要求。",
+      "advice": "与护国寺街小吃结合。若闭馆，只保留街区散步和点心。",
+      "titles": [
+        "北京市文物局-梅兰芳纪念馆",
+        "“漫步北京”老城精品文化探访线"
+      ]
+    },
+    {
+      "id": "P10",
+      "place": "前门大街与大栅栏",
+      "area": "城南",
+      "estimate": "1–2 小时",
+      "tags": [
+        "街区",
+        "老字号",
+        "胡同"
+      ],
+      "aliases": [
+        "前门大街",
+        "大栅栏",
+        "前门"
+      ],
+      "sources": [
+        "https://tyj.beijing.gov.cn/bjsports/ztzl/tywhxxlyyzlxtj/tblx/10902466/index.html"
+      ],
+      "summary_only": [
+        false
+      ],
+      "check": "具体老字号分店和当日营业状态。",
+      "advice": "两处作为一个街区段计时，进店用餐另算。",
+      "titles": [
+        "京城文化徒步路线- 北京市体育局网站"
+      ]
+    },
+    {
+      "id": "P11",
+      "place": "颐和园",
+      "area": "海淀",
+      "estimate": "3–5 小时",
+      "tags": [
+        "园林",
+        "建筑",
+        "长距离"
+      ],
+      "aliases": [],
+      "sources": [
+        "https://yllhj.beijing.gov.cn/ggfw/bjsggml/lsmy/lsmy2/202206/t20220620_2746555.shtml"
+      ],
+      "summary_only": [
+        false
+      ],
+      "check": "园中园开放情况、船运季节与末班时间。",
+      "advice": "预留半天。先确定出入园门，再按同行人步行能力选择湖岸段。",
+      "titles": [
+        "颐和园-历史名园-北京市园林绿化局（首都绿化委员会办公室）"
+      ]
+    },
+    {
+      "id": "P12",
+      "place": "八达岭长城",
+      "area": "延庆",
+      "estimate": "6–9 小时",
+      "tags": [
+        "历史",
+        "登高",
+        "长距离"
+      ],
+      "aliases": [
+        "八达岭",
+        "长城"
+      ],
+      "sources": [
+        "https://www.beijing.gov.cn/renwen/rwzyd/lyjq/5A/bdlcc/202210/t20221018_2838198.html",
+        "https://www.badaling.cn/website/pc/index.html"
+      ],
+      "summary_only": [
+        true,
+        true
+      ],
+      "check": "班次、天气、开放段、缆车运行和余票。官网为动态页面，购票规则需复查。",
+      "advice": "先确定返程班次，再决定折返点。按北京城区出发粗估，不与市内限时预约连排。",
+      "titles": [
+        "首都之窗 · 八达岭长城",
+        "八达岭"
+      ]
+    },
+    {
+      "id": "F01",
+      "place": "都一处烧麦",
+      "area": "城南",
+      "estimate": "40–60 分钟",
+      "tags": [
+        "美食",
+        "小吃",
+        "烧麦"
+      ],
+      "aliases": [
+        "都一处"
+      ],
+      "sources": [
+        "https://www.beijing.gov.cn/ywdt/gqrd/202307/t20230717_3163930.html"
+      ],
+      "summary_only": [
+        false
+      ],
+      "check": "2023 年资料，复核门牌、营业时间和排队情况。",
+      "advice": "作为前门散步的简餐选择。多人可先问馅料再点。",
+      "titles": [
+        "收藏这条城市漫步宝藏线路！一起穿越东城之夏"
+      ]
+    },
+    {
+      "id": "F02",
+      "place": "全聚德前门店",
+      "area": "城南",
+      "estimate": "75–120 分钟",
+      "tags": [
+        "美食",
+        "烤鸭",
+        "正餐"
+      ],
+      "aliases": [
+        "全聚德"
+      ],
+      "sources": [
+        "https://www.beijing.gov.cn/renwen/zt/gpxd/sjgpz/202404/t20240412_3616717.html"
+      ],
+      "summary_only": [
+        false
+      ],
+      "check": "精确入口、订位、烤鸭供应和菜单价格。",
+      "advice": "按前门店全名定位，先确认预算与订位，再安排后续活动。",
+      "titles": [
+        "全聚德前门店"
+      ]
+    },
+    {
+      "id": "F03",
+      "place": "护国寺小吃店（护国寺街店）",
+      "area": "护国寺",
+      "estimate": "25–45 分钟",
+      "tags": [
+        "美食",
+        "小吃",
+        "早点"
+      ],
+      "aliases": [
+        "护国寺小吃"
+      ],
+      "sources": [
+        "https://www.beijing.gov.cn/renwen/rwzyd/xltj/202602/t20260222_4532496.html",
+        "https://www.beijing.gov.cn/renwen/sy/whkb/201804/t20180404_1863382.html"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "check": "当日供应、营业时间和配料。",
+      "advice": "适合少量多样地试吃。品类介绍不能保证当天有售。",
+      "titles": [
+        "西城「市井烟火」主题线路上线，从市井小吃到宫廷饽饽，再到胡同逛吃，吃透京味精华",
+        "北京传统小吃之护国寺小吃"
+      ]
+    },
+    {
+      "id": "F04",
+      "place": "富华斋饽饽铺（护国新天地店）",
+      "area": "护国寺",
+      "estimate": "15–30 分钟",
+      "tags": [
+        "美食",
+        "甜品",
+        "糕点"
+      ],
+      "aliases": [
+        "富华斋"
+      ],
+      "sources": [
+        "https://www.beijing.gov.cn/renwen/rwzyd/xltj/202602/t20260222_4532496.html"
+      ],
+      "summary_only": [
+        false
+      ],
+      "check": "在售口味、门店位置与营业时间。",
+      "advice": "接在小吃店之后，以外带为主，不再占用一顿正餐。",
+      "titles": [
+        "西城「市井烟火」主题线路上线，从市井小吃到宫廷饽饽，再到胡同逛吃，吃透京味精华"
+      ]
+    },
+    {
+      "id": "F05",
+      "place": "烤肉季（什刹海总店）",
+      "area": "什刹海",
+      "estimate": "60–90 分钟",
+      "tags": [
+        "美食",
+        "烤肉",
+        "羊肉",
+        "正餐"
+      ],
+      "aliases": [
+        "烤肉季"
+      ],
+      "sources": [
+        "https://www.beijing.gov.cn/renwen/zt/2021sdwhd/bjdyh/yw/202110/t20211015_2513653.html"
+      ],
+      "summary_only": [
+        false
+      ],
+      "check": "地址来自 2021 年线路，须复核门店现址及营业情况。",
+      "advice": "适合愿意吃羊肉的同行人。先确认饮食偏好与订座。",
+      "titles": [
+        "一起来看运河主题精品旅游线路"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1421 @@
+[
+  {
+    "case": "只移动午茶时间",
+    "inputs": {
+      "current": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "proposed": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:30",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "version": 4,
+      "base_version": 4,
+      "booked_sources": [
+        "ticket"
+      ],
+      "request": {
+        "target": "B",
+        "action": "move",
+        "time": "14:30"
+      }
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "review",
+        "changed": [
+          "B"
+        ],
+        "protected": [
+          "A",
+          "C"
+        ],
+        "reasons": [],
+        "published": false
+      }
+    }
+  },
+  {
+    "case": "只删除午茶",
+    "inputs": {
+      "current": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "proposed": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "version": 4,
+      "base_version": 4,
+      "booked_sources": [
+        "ticket"
+      ],
+      "request": {
+        "target": "B",
+        "action": "remove"
+      }
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "review",
+        "changed": [
+          "B"
+        ]
+      }
+    }
+  },
+  {
+    "case": "版本已过期",
+    "inputs": {
+      "current": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "proposed": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:30",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "version": 5,
+      "base_version": 4,
+      "booked_sources": [
+        "ticket"
+      ],
+      "request": {
+        "target": "B",
+        "action": "move",
+        "time": "14:30"
+      }
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "stale_version"
+        ]
+      }
+    }
+  },
+  {
+    "case": "已预订来源优先于表面状态",
+    "inputs": {
+      "current": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "proposed": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "14:30",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "version": 4,
+      "base_version": 4,
+      "booked_sources": [
+        "ticket"
+      ],
+      "request": {
+        "target": "A",
+        "action": "move",
+        "time": "14:30"
+      }
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "protected"
+        ]
+      }
+    }
+  },
+  {
+    "case": "删除预约",
+    "inputs": {
+      "current": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "proposed": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        }
+      ],
+      "version": 4,
+      "base_version": 4,
+      "booked_sources": [
+        "ticket"
+      ],
+      "request": {
+        "target": "C",
+        "action": "remove"
+      }
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "protected"
+        ]
+      }
+    }
+  },
+  {
+    "case": "已完成事项",
+    "inputs": {
+      "current": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "done",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "proposed": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "version": 4,
+      "base_version": 4,
+      "booked_sources": [
+        "ticket"
+      ],
+      "request": {
+        "target": "B",
+        "action": "remove"
+      }
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "blocked"
+      }
+    }
+  },
+  {
+    "case": "未选中事项被改",
+    "inputs": {
+      "current": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "proposed": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:30",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "临时厅",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "version": 4,
+      "base_version": 4,
+      "booked_sources": [
+        "ticket"
+      ],
+      "request": {
+        "target": "B",
+        "action": "move",
+        "time": "14:30"
+      }
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "blocked",
+        "changed": [
+          "B",
+          "C"
+        ]
+      }
+    }
+  },
+  {
+    "case": "改时夹带改日",
+    "inputs": {
+      "current": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "proposed": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-21",
+          "time": "14:30",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "version": 4,
+      "base_version": 4,
+      "booked_sources": [
+        "ticket"
+      ],
+      "request": {
+        "target": "B",
+        "action": "move",
+        "time": "14:30"
+      }
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "request_mismatch"
+        ]
+      }
+    }
+  },
+  {
+    "case": "伪造依据",
+    "inputs": {
+      "current": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "proposed": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:30",
+          "state": "planned",
+          "sources": [
+            "other"
+          ]
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "version": 4,
+      "base_version": 4,
+      "booked_sources": [
+        "ticket"
+      ],
+      "request": {
+        "target": "B",
+        "action": "move",
+        "time": "14:30"
+      }
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "blocked"
+      }
+    }
+  },
+  {
+    "case": "不允许重排",
+    "inputs": {
+      "current": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "proposed": [
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:30",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "version": 4,
+      "base_version": 4,
+      "booked_sources": [
+        "ticket"
+      ],
+      "request": {
+        "target": "B",
+        "action": "move",
+        "time": "14:30"
+      }
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "blocked"
+      }
+    }
+  },
+  {
+    "case": "凭空新增",
+    "inputs": {
+      "current": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "proposed": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:30",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        },
+        {
+          "id": "D",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        }
+      ],
+      "version": 4,
+      "base_version": 4,
+      "booked_sources": [
+        "ticket"
+      ],
+      "request": {
+        "target": "B",
+        "action": "move",
+        "time": "14:30"
+      }
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "blocked"
+      }
+    }
+  },
+  {
+    "case": "丢失目标",
+    "inputs": {
+      "current": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "proposed": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:30",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "version": 4,
+      "base_version": 4,
+      "booked_sources": [
+        "ticket"
+      ],
+      "request": {
+        "target": "D",
+        "action": "move",
+        "time": "14:30"
+      }
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "blocked"
+      }
+    }
+  },
+  {
+    "case": "不可清空唯一一项",
+    "inputs": {
+      "current": [
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        }
+      ],
+      "proposed": [],
+      "version": 4,
+      "base_version": 4,
+      "booked_sources": [
+        "ticket"
+      ],
+      "request": {
+        "target": "B",
+        "action": "remove"
+      }
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "empty_plan"
+        ]
+      }
+    }
+  },
+  {
+    "case": "无实质改动",
+    "inputs": {
+      "current": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "proposed": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "version": 4,
+      "base_version": 4,
+      "booked_sources": [
+        "ticket"
+      ],
+      "request": {
+        "target": "B",
+        "action": "move",
+        "time": "14:00"
+      }
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "blocked",
+        "reasons": [
+          "no_change"
+        ]
+      }
+    }
+  },
+  {
+    "case": "重复编号",
+    "inputs": {
+      "current": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "proposed": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        }
+      ],
+      "version": 4,
+      "base_version": 4,
+      "booked_sources": [
+        "ticket"
+      ],
+      "request": {
+        "target": "B",
+        "action": "move",
+        "time": "14:30"
+      }
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "无效日期",
+    "inputs": {
+      "current": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-02-29",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "proposed": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:30",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "version": 4,
+      "base_version": 4,
+      "booked_sources": [
+        "ticket"
+      ],
+      "request": {
+        "target": "B",
+        "action": "move",
+        "time": "14:30"
+      }
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "改时缺少时刻",
+    "inputs": {
+      "current": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "proposed": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:30",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "version": 4,
+      "base_version": 4,
+      "booked_sources": [
+        "ticket"
+      ],
+      "request": {
+        "target": "B",
+        "action": "move"
+      }
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "删除夹带时间",
+    "inputs": {
+      "current": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "proposed": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:30",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "version": 4,
+      "base_version": 4,
+      "booked_sources": [
+        "ticket"
+      ],
+      "request": {
+        "target": "B",
+        "action": "remove",
+        "time": "14:30"
+      }
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "额外字段",
+    "inputs": {
+      "current": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:00",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "proposed": [
+        {
+          "id": "A",
+          "place": "展馆",
+          "date": "2027-03-20",
+          "time": "09:00",
+          "state": "planned",
+          "sources": [
+            "ticket"
+          ]
+        },
+        {
+          "id": "B",
+          "place": "午茶",
+          "date": "2027-03-20",
+          "time": "14:30",
+          "state": "planned",
+          "sources": []
+        },
+        {
+          "id": "C",
+          "place": "讲座",
+          "date": "2027-03-20",
+          "time": "16:00",
+          "state": "booked",
+          "sources": []
+        }
+      ],
+      "version": 4,
+      "base_version": 4,
+      "booked_sources": [
+        "ticket"
+      ],
+      "request": {
+        "target": "B",
+        "action": "move",
+        "time": "14:30"
+      },
+      "force": true
+    },
+    "expect": {
+      "success": false
+    }
+  }
+]

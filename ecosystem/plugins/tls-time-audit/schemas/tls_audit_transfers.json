@@ -1,0 +1,53 @@
+{
+  "type": "object",
+  "description": "有序安排",
+  "properties": {
+    "events": {
+      "type": "array",
+      "description": "按开始时间升序，含时区",
+      "minItems": 2,
+      "maxItems": 32,
+      "items": {
+        "type": "object",
+        "description": "有序事项",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "事项编号",
+            "minLength": 1,
+            "maxLength": 48,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$"
+          },
+          "start": {
+            "type": "string",
+            "description": "含时区的开始时刻",
+            "minLength": 1,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d\\d-\\d\\dT(?:[01]\\d|2[0-3]):[0-5]\\d(?::00)?(?:Z|[+-](?:(?:0\\d|1[0-3]):[0-5]\\d|14:00))$"
+          },
+          "stay": {
+            "type": "integer",
+            "description": "停留分钟数",
+            "minimum": 1,
+            "maximum": 2880
+          },
+          "from_previous": {
+            "type": "integer",
+            "description": "从上一站抵达所需分钟。仅确认不需移动时可填零",
+            "minimum": 0,
+            "maximum": 1440
+          }
+        },
+        "required": [
+          "id",
+          "start"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "events"
+  ],
+  "additionalProperties": false
+}

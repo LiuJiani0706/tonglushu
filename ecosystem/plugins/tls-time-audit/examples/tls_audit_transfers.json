@@ -1,0 +1,207 @@
+[
+  {
+    "case": "停留与步行时间不足",
+    "inputs": {
+      "events": [
+        {
+          "id": "museum",
+          "start": "2027-03-20T09:00+08:00",
+          "stay": 180
+        },
+        {
+          "id": "park",
+          "start": "2027-03-20T10:00+08:00",
+          "from_previous": 4
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "verdict": "conflict",
+        "conflicts": [
+          {
+            "from": "museum",
+            "to": "park",
+            "reason": "overlap",
+            "shortfall": 120
+          },
+          {
+            "from": "museum",
+            "to": "park",
+            "reason": "transfer",
+            "shortfall": 124
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case": "恰好赶上",
+    "inputs": {
+      "events": [
+        {
+          "id": "museum",
+          "start": "2027-03-20T09:00+08:00",
+          "stay": 180
+        },
+        {
+          "id": "park",
+          "start": "2027-03-20T12:04+08:00",
+          "from_previous": 4
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "verdict": "ok"
+      }
+    }
+  },
+  {
+    "case": "缺车程",
+    "inputs": {
+      "events": [
+        {
+          "id": "museum",
+          "start": "2027-03-20T09:00+08:00",
+          "stay": 5
+        },
+        {
+          "id": "park",
+          "start": "2027-03-20T10:00+08:00"
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "verdict": "unknown"
+      }
+    }
+  },
+  {
+    "case": "交通本身已超时",
+    "inputs": {
+      "events": [
+        {
+          "id": "airport",
+          "start": "2027-03-20T09:00+08:00"
+        },
+        {
+          "id": "park",
+          "start": "2027-03-20T10:00+08:00",
+          "from_previous": 65
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "verdict": "conflict"
+      }
+    }
+  },
+  {
+    "case": "前一晚会议",
+    "inputs": {
+      "events": [
+        {
+          "id": "museum",
+          "start": "2027-03-19T23:50+08:00",
+          "stay": 10
+        },
+        {
+          "id": "park",
+          "start": "2027-03-20T00:04+08:00",
+          "from_previous": 4
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "verdict": "ok"
+      }
+    }
+  },
+  {
+    "case": "非相邻重叠",
+    "inputs": {
+      "events": [
+        {
+          "id": "museum",
+          "start": "2027-03-20T09:00+08:00",
+          "stay": 180
+        },
+        {
+          "id": "park",
+          "start": "2027-03-20T10:00+08:00",
+          "from_previous": 0,
+          "stay": 10
+        },
+        {
+          "id": "lunch",
+          "start": "2027-03-20T11:00+08:00",
+          "from_previous": 4
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "conflict_count": 2
+      }
+    }
+  },
+  {
+    "case": "逆序",
+    "inputs": {
+      "events": [
+        {
+          "id": "park",
+          "start": "2027-03-20T10:00+08:00",
+          "from_previous": 4
+        },
+        {
+          "id": "museum",
+          "start": "2027-03-20T09:00+08:00",
+          "stay": 180
+        }
+      ]
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "重复事项",
+    "inputs": {
+      "events": [
+        {
+          "id": "museum",
+          "start": "2027-03-20T09:00+08:00",
+          "stay": 180
+        },
+        {
+          "id": "museum",
+          "start": "2027-03-20T09:00+08:00",
+          "stay": 180
+        }
+      ]
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "空表",
+    "inputs": {
+      "events": []
+    },
+    "expect": {
+      "success": false
+    }
+  }
+]

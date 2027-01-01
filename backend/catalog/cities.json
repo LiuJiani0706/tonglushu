@@ -1,0 +1,3440 @@
+{
+  "checked_on": "2027-01-01",
+  "scope": "公开资料候选。时长与组合顺序为规划建议。summary_only 与 sources 按索引对应，true 表示本次仅取得检索摘要。food_hint 和 route 不能作为地点写入。",
+  "places": [
+    {
+      "id": "BJ-P01",
+      "city": "北京",
+      "place": "故宫博物院",
+      "area": "中轴线",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "3–5 小时",
+      "brief": "午门进，接景山选神武门出",
+      "fact": "常规周一闭馆，法定节假日除外。最早可于参观前第 7 日 20:00 订票。参观方向由南向北，可从神武门或东华门离开。",
+      "advice": "先锁定票面时段，留出安检时间。若从东华门离开，重新计算到景山的步行距离。",
+      "check": "购票成功记录、当天公告、入口管制。故宫订票页本次仅获取检索摘要。",
+      "sources": [
+        "https://www.dpm.org.cn/subject_booking/index.html",
+        "https://english.beijing.gov.cn/specials/ticketing/",
+        "https://gygl.beijing.gov.cn/whgy/whgy_wsgc/201912/t20191206_885562.html"
+      ],
+      "titles": [
+        "在线订票 - 故宫博物院",
+        "北京市政府英文网 · 故宫参观指南",
+        "北京市公园管理中心-景山上的万春亭：南北中轴线上最佳观景点"
+      ],
+      "summary_only": [
+        true,
+        true,
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "中轴线",
+        "文博"
+      ],
+      "usual_closure_iso_weekday": 1
+    },
+    {
+      "id": "BJ-P02",
+      "city": "北京",
+      "place": "景山公园",
+      "area": "中轴线",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "45–90 分钟",
+      "brief": "登万春亭看中轴线",
+      "fact": "景山南门与故宫北门隔路相对，西门靠近北海东门。万春亭可俯瞰中轴线。",
+      "advice": "从南门入园。同行人不想爬坡时改走园内平路，减少登高安排。",
+      "check": "当日入园截止时间及登山步道情况。",
+      "sources": [
+        "https://gygl.beijing.gov.cn/whgy/whgy_wsgc/201912/t20191206_885562.html"
+      ],
+      "titles": [
+        "北京市公园管理中心-景山上的万春亭：南北中轴线上最佳观景点"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "中轴线"
+      ]
+    },
+    {
+      "id": "BJ-P03",
+      "city": "北京",
+      "place": "北海公园",
+      "area": "中轴线",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "1.5–3 小时",
+      "brief": "琼华岛与湖岸可分段游览",
+      "fact": "园区包括琼华岛、东岸、北岸和西岸。北海东门可衔接景山西门。",
+      "advice": "接景山时从东岸开始，只选一个主要片区，避免默认环湖一圈。",
+      "check": "园中景点开放时间，游船是否运营。",
+      "sources": [
+        "https://yllhj.beijing.gov.cn/ggfw/bjsggml/lsmy/202206/t20220613_2738290.shtml",
+        "https://gygl.beijing.gov.cn/whgy/whgy_wsgc/201912/t20191206_885562.html"
+      ],
+      "titles": [
+        "北海公园-历史名园-北京市园林绿化局（首都绿化委员会办公室）",
+        "北京市公园管理中心-景山上的万春亭：南北中轴线上最佳观景点"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "中轴线"
+      ]
+    },
+    {
+      "id": "BJ-P04",
+      "city": "北京",
+      "place": "中国国家博物馆",
+      "area": "中轴线",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "3–4 小时",
+      "brief": "分时预约，常规周一闭馆",
+      "fact": "实名免费预约，提前 7 日内可约，每日 17:00 放票。常规 9:00–17:00，16:00 停止入馆。6 月 1 日至 10 月 31 日延至 17:30，16:30 停止入馆。法定节假日除外，周一闭馆。",
+      "advice": "先选展览再定时段。按预约窗口到达，不用全天停止入馆时间替代票面时间。",
+      "check": "预约是否成功、特展票务、广场周边通行安排。",
+      "sources": [
+        "https://www.chnmuseum.cn/cg/"
+      ],
+      "titles": [
+        "中国国家博物馆 · 参观服务"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "中轴线",
+        "文博"
+      ],
+      "usual_closure_iso_weekday": 1
+    },
+    {
+      "id": "BJ-P05",
+      "city": "北京",
+      "place": "天坛公园",
+      "area": "城南",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "2–3 小时",
+      "brief": "沿丹陛桥看祭天建筑",
+      "fact": "祈年殿、圜丘等建筑集中在内坛，丹陛桥连接南北两坛。",
+      "advice": "以祈年殿与圜丘为主线，按下一站选择离园方向。",
+      "check": "公园大门与内坛景点分别核对开放时间、票种。",
+      "sources": [
+        "https://gygl.beijing.gov.cn/mlgy/mlgy_lsmy/201911/t20191129_733103.html"
+      ],
+      "titles": [
+        "北京市公园管理中心-天坛公园"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "城南"
+      ]
+    },
+    {
+      "id": "BJ-P06",
+      "city": "北京",
+      "place": "什刹海·银锭桥",
+      "area": "什刹海",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "30–60 分钟",
+      "brief": "前海与后海的连接处",
+      "fact": "银锭桥连接前海与后海，也是什刹海文化探访线路的节点。",
+      "advice": "用桥做步行定位点。若已选什刹海漫步路线，合并这段停留。",
+      "check": "现场客流与临时绕行。",
+      "sources": [
+        "https://tyj.beijing.gov.cn/bjsports/ztzl/tywhxxlyyzlxtj/tblx/10902463/index.html",
+        "https://www.beijing.gov.cn/ywdt/zwzt/gjxxfxcs/yhq/mbbj/index.html"
+      ],
+      "titles": [
+        "京城“海边”徒步路线- 北京市体育局网站",
+        "“漫步北京”老城精品文化探访线"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "什刹海"
+      ]
+    },
+    {
+      "id": "BJ-P07",
+      "city": "北京",
+      "place": "烟袋斜街",
+      "area": "什刹海",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "30–45 分钟",
+      "brief": "沿街看手艺，步行接银锭桥",
+      "fact": "西城主题线路介绍了街上的剪纸、糖人和面人。老城文化探访线将烟袋斜街与银锭桥相连。",
+      "advice": "对传统手艺感兴趣可多留时间，赶行程时只作经过点。",
+      "check": "具体摊位是否出摊，有无可参与的活动。",
+      "sources": [
+        "https://www.beijing.gov.cn/renwen/rwzyd/xltj/202602/t20260222_4532496.html",
+        "https://www.beijing.gov.cn/ywdt/zwzt/gjxxfxcs/yhq/mbbj/index.html"
+      ],
+      "titles": [
+        "西城「市井烟火」主题线路上线，从市井小吃到宫廷饽饽，再到胡同逛吃，吃透京味精华",
+        "“漫步北京”老城精品文化探访线"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "什刹海"
+      ]
+    },
+    {
+      "id": "BJ-P08",
+      "city": "北京",
+      "place": "恭王府博物馆",
+      "area": "什刹海",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "1.5–2.5 小时",
+      "brief": "16:10 停止入馆，早于闭馆",
+      "fact": "常规 8:30 开馆，16:00 停止售票，16:10 停止入馆，17:00 闭馆。周一闭馆，法定节假日除外。地铁 6 号线北海北站 B 口可步行至一号门。",
+      "advice": "若下午较晚才到周边，优先把参观移至另一天，避免只剩几十分钟。",
+      "check": "票面时段、临时延时或闭馆通知。",
+      "sources": [
+        "https://www.pgm.org.cn/pgm/daolan/daolan.shtml"
+      ],
+      "titles": [
+        "导览-恭王府"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "什刹海",
+        "文博"
+      ],
+      "usual_closure_iso_weekday": 1
+    },
+    {
+      "id": "BJ-P09",
+      "city": "北京",
+      "place": "梅兰芳纪念馆",
+      "area": "护国寺",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "45–90 分钟",
+      "brief": "护国寺街 9 号，适合戏曲爱好者",
+      "fact": "北京市文物局登记地址为西城区护国寺街 9 号。什刹海文化探访线路中有一条从这里出发。",
+      "advice": "与护国寺街小吃结合。若闭馆，只保留街区散步和点心。",
+      "check": "备案信息不保证当天开放，另查布展、修缮和预约要求。",
+      "sources": [
+        "https://wwj.beijing.gov.cn/bjww/362771/hxqbaqzckfbwg/11037945/11038133/index.html",
+        "https://www.beijing.gov.cn/ywdt/zwzt/gjxxfxcs/yhq/mbbj/index.html"
+      ],
+      "titles": [
+        "北京市文物局-梅兰芳纪念馆",
+        "“漫步北京”老城精品文化探访线"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "护国寺",
+        "文博"
+      ]
+    },
+    {
+      "id": "BJ-P10",
+      "city": "北京",
+      "place": "前门大街与大栅栏",
+      "area": "城南",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "1–2 小时",
+      "brief": "从正阳门向南逛老字号",
+      "fact": "市体育局徒步线路由正阳门经前门大街、大栅栏至三里河公园。大栅栏保留传统街巷格局。",
+      "advice": "两处作为一个街区段计时，进店用餐另算。",
+      "check": "具体老字号分店和当日营业状态。",
+      "sources": [
+        "https://tyj.beijing.gov.cn/bjsports/ztzl/tywhxxlyyzlxtj/tblx/10902466/index.html"
+      ],
+      "titles": [
+        "京城文化徒步路线- 北京市体育局网站"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "城南"
+      ]
+    },
+    {
+      "id": "BJ-P11",
+      "city": "北京",
+      "place": "颐和园",
+      "area": "海淀",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "3–5 小时",
+      "brief": "皇家园林，按体力选游览范围",
+      "fact": "园区约 300.9 公顷，水域约占四分之三，1998 年列入世界遗产名录。",
+      "advice": "预留半天。先确定出入园门，再按同行人步行能力选择湖岸段。",
+      "check": "园中园开放情况、船运季节与末班时间。",
+      "sources": [
+        "https://yllhj.beijing.gov.cn/ggfw/bjsggml/lsmy/lsmy2/202206/t20220620_2746555.shtml"
+      ],
+      "titles": [
+        "颐和园-历史名园-北京市园林绿化局（首都绿化委员会办公室）"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "海淀"
+      ]
+    },
+    {
+      "id": "BJ-P12",
+      "city": "北京",
+      "place": "八达岭长城",
+      "area": "延庆",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "6–9 小时",
+      "brief": "含市区往返，单独留一天",
+      "fact": "景区位于延庆区八达岭镇。景区官网检索信息列有实名预约购票与现场购票方式。",
+      "advice": "先确定返程班次，再决定折返点。按北京城区出发粗估，不与市内限时预约连排。",
+      "check": "班次、天气、开放段、缆车运行和余票。官网为动态页面，购票规则需复查。",
+      "sources": [
+        "https://www.beijing.gov.cn/renwen/rwzyd/lyjq/5A/bdlcc/202210/t20221018_2838198.html",
+        "https://www.badaling.cn/website/pc/index.html"
+      ],
+      "titles": [
+        "首都之窗 · 八达岭长城",
+        "八达岭"
+      ],
+      "summary_only": [
+        true,
+        true
+      ],
+      "tags": [
+        "景点与街区",
+        "延庆"
+      ]
+    },
+    {
+      "id": "BJ-F01",
+      "city": "北京",
+      "place": "都一处烧麦",
+      "area": "城南",
+      "category": "特色餐饮",
+      "kind": "restaurant",
+      "duration_estimate": "40–60 分钟",
+      "brief": "前门大街 38 号",
+      "fact": "东城区城市漫步资料介绍了这家店的烧麦与褶花工艺，列出前门大街 38 号。",
+      "advice": "作为前门散步的简餐选择。多人可先问馅料再点。",
+      "check": "2023 年资料，复核门牌、营业时间和排队情况。",
+      "sources": [
+        "https://www.beijing.gov.cn/ywdt/gqrd/202307/t20230717_3163930.html"
+      ],
+      "titles": [
+        "收藏这条城市漫步宝藏线路！一起穿越东城之夏"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "城南"
+      ]
+    },
+    {
+      "id": "BJ-F02",
+      "city": "北京",
+      "place": "全聚德前门店",
+      "area": "城南",
+      "category": "特色餐饮",
+      "kind": "restaurant",
+      "duration_estimate": "75–120 分钟",
+      "brief": "传统挂炉烤鸭，适合多人正餐",
+      "fact": "前门店始于 1864 年，是全聚德品牌起源店，特色为北京挂炉烤鸭。",
+      "advice": "按前门店全名定位，先确认预算与订位，再安排后续活动。",
+      "check": "精确入口、订位、烤鸭供应和菜单价格。",
+      "sources": [
+        "https://www.beijing.gov.cn/renwen/zt/gpxd/sjgpz/202404/t20240412_3616717.html"
+      ],
+      "titles": [
+        "全聚德前门店"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "城南"
+      ]
+    },
+    {
+      "id": "BJ-F03",
+      "city": "北京",
+      "place": "护国寺小吃店（护国寺街店）",
+      "area": "护国寺",
+      "category": "特色餐饮",
+      "kind": "restaurant",
+      "duration_estimate": "25–45 分钟",
+      "brief": "护国寺大街 68 号",
+      "fact": "西城线路标注该店在护国寺大街 68 号。护国寺小吃传统品类有豌豆黄、艾窝窝、面茶等。",
+      "advice": "适合少量多样地试吃。品类介绍不能保证当天有售。",
+      "check": "当日供应、营业时间和配料。",
+      "sources": [
+        "https://www.beijing.gov.cn/renwen/rwzyd/xltj/202602/t20260222_4532496.html",
+        "https://www.beijing.gov.cn/renwen/sy/whkb/201804/t20180404_1863382.html"
+      ],
+      "titles": [
+        "西城「市井烟火」主题线路上线，从市井小吃到宫廷饽饽，再到胡同逛吃，吃透京味精华",
+        "北京传统小吃之护国寺小吃"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "护国寺"
+      ]
+    },
+    {
+      "id": "BJ-F04",
+      "city": "北京",
+      "place": "富华斋饽饽铺（护国新天地店）",
+      "area": "护国寺",
+      "category": "特色餐饮",
+      "kind": "restaurant",
+      "duration_estimate": "15–30 分钟",
+      "brief": "护国寺街 85 号，京味糕点",
+      "fact": "西城线路标注门店在新天地商场一层底商，介绍了玫瑰豆蓉酥、宫廷牛舌饼等。",
+      "advice": "接在小吃店之后，以外带为主，不再占用一顿正餐。",
+      "check": "在售口味、门店位置与营业时间。",
+      "sources": [
+        "https://www.beijing.gov.cn/renwen/rwzyd/xltj/202602/t20260222_4532496.html"
+      ],
+      "titles": [
+        "西城「市井烟火」主题线路上线，从市井小吃到宫廷饽饽，再到胡同逛吃，吃透京味精华"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "护国寺"
+      ]
+    },
+    {
+      "id": "BJ-F05",
+      "city": "北京",
+      "place": "烤肉季（什刹海总店）",
+      "area": "什刹海",
+      "category": "特色餐饮",
+      "kind": "restaurant",
+      "duration_estimate": "60–90 分钟",
+      "brief": "前海东沿 14 号，烤羊肉",
+      "fact": "北京市运河主题线路介绍了聚德华天烤肉季什刹海总店，列出烤羊肉和前海东沿 14 号地址。",
+      "advice": "适合愿意吃羊肉的同行人。先确认饮食偏好与订座。",
+      "check": "地址来自 2021 年线路，须复核门店现址及营业情况。",
+      "sources": [
+        "https://www.beijing.gov.cn/renwen/zt/2021sdwhd/bjdyh/yw/202110/t20211015_2513653.html"
+      ],
+      "titles": [
+        "一起来看运河主题精品旅游线路"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "什刹海"
+      ]
+    },
+    {
+      "id": "BJ-R01",
+      "city": "北京",
+      "place": "故宫 → 景山",
+      "area": "中轴线",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "4–6.5 小时",
+      "brief": "午门 → 神武门 → 景山南门 → 万春亭",
+      "fact": "故宫实行单向参观。公园管理中心指出，故宫北门与景山南门隔路相对。",
+      "advice": "以故宫预约为起点。体力不足就取消登亭，若改从东华门出则重新导航。",
+      "check": "当日过街路线与景山入园时间。故宫订票页仅获取检索摘要。",
+      "sources": [
+        "https://www.dpm.org.cn/subject_booking/index.html",
+        "https://gygl.beijing.gov.cn/whgy/whgy_wsgc/201912/t20191206_885562.html"
+      ],
+      "titles": [
+        "在线订票 - 故宫博物院",
+        "北京市公园管理中心-景山上的万春亭：南北中轴线上最佳观景点"
+      ],
+      "summary_only": [
+        true,
+        false
+      ],
+      "tags": [
+        "组合路线",
+        "中轴线"
+      ]
+    },
+    {
+      "id": "BJ-R02",
+      "city": "北京",
+      "place": "烟袋斜街 → 银锭桥 → 恭王府",
+      "area": "什刹海",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "3–4.5 小时",
+      "brief": "沿什刹海散步，再看王府",
+      "fact": "市政府发布的探访线依次经过烟袋斜街、银锭桥、德胜桥和恭王府。本条截取其中一段。",
+      "advice": "上午出发更宽松。下午若时间紧，先按预约参观王府，再反向走街区。",
+      "check": "王府入馆时段、沿湖实际步行时间。",
+      "sources": [
+        "https://www.beijing.gov.cn/ywdt/zwzt/gjxxfxcs/yhq/mbbj/index.html",
+        "https://www.pgm.org.cn/pgm/daolan/daolan.shtml"
+      ],
+      "titles": [
+        "“漫步北京”老城精品文化探访线",
+        "导览-恭王府"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "组合路线",
+        "什刹海"
+      ]
+    },
+    {
+      "id": "BJ-R03",
+      "city": "北京",
+      "place": "护国寺小吃 → 富华斋",
+      "area": "护国寺",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "45–90 分钟",
+      "brief": "从 68 号到 85 号，短途尝鲜",
+      "fact": "西城“市井烟火”主题线路将这两家门店列为第一、二站。",
+      "advice": "先坐下尝小吃，再买点心。想加纪念馆时，另算参观时间。",
+      "check": "两店当天营业情况和排队时长。",
+      "sources": [
+        "https://www.beijing.gov.cn/renwen/rwzyd/xltj/202602/t20260222_4532496.html"
+      ],
+      "titles": [
+        "西城「市井烟火」主题线路上线，从市井小吃到宫廷饽饽，再到胡同逛吃，吃透京味精华"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "组合路线",
+        "护国寺"
+      ]
+    },
+    {
+      "id": "BJ-R04",
+      "city": "北京",
+      "place": "正阳门 → 前门大街 → 大栅栏 → 三里河公园",
+      "area": "城南",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "2.5–4 小时",
+      "brief": "约 6 公里，老字号与水岸街巷",
+      "fact": "北京市体育局公布的京城文化徒步路线约 6 公里，按此顺序串联四处地点。",
+      "advice": "长辈同行可在大栅栏结束。想吃烤鸭另加正餐时间。",
+      "check": "路线已归档，需按当日管制调整，未核定实时步行距离。",
+      "sources": [
+        "https://tyj.beijing.gov.cn/bjsports/ztzl/tywhxxlyyzlxtj/tblx/10902466/index.html"
+      ],
+      "titles": [
+        "京城文化徒步路线- 北京市体育局网站"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "组合路线",
+        "城南"
+      ]
+    },
+    {
+      "id": "SH-P01",
+      "city": "上海",
+      "place": "南京路步行街",
+      "area": "黄浦",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "60 分钟",
+      "brief": "从街区向江边走，购物另留时间",
+      "fact": "市级线路将步行街和外滩排在同一天",
+      "advice": "从街区向江边走，购物另留时间",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://www.shanghai.gov.cn/nw31406/20250123/15f458f237484349b2e886647d55b0ce.html"
+      ],
+      "titles": [
+        "过年来串门！28条精选线路邀您逛上海"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "黄浦"
+      ]
+    },
+    {
+      "id": "SH-P02",
+      "city": "上海",
+      "place": "外滩",
+      "area": "黄浦",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "60 分钟",
+      "brief": "优先按江景偏好安排，节假日查临时交通管制",
+      "fact": "经典上海线路串联外滩、南京路和豫园",
+      "advice": "优先按江景偏好安排，节假日查临时交通管制",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://www.shanghai.gov.cn/nw31406/20250123/15f458f237484349b2e886647d55b0ce.html"
+      ],
+      "titles": [
+        "过年来串门！28条精选线路邀您逛上海"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "黄浦"
+      ]
+    },
+    {
+      "id": "SH-P03",
+      "city": "上海",
+      "place": "豫园",
+      "area": "黄浦",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "90 分钟",
+      "brief": "先核实园林入园时间，再逛周边商业区",
+      "fact": "豫园是上海市推荐的经典游览节点",
+      "advice": "先核实园林入园时间，再逛周边商业区",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://www.shanghai.gov.cn/nw31406/20250123/15f458f237484349b2e886647d55b0ce.html"
+      ],
+      "titles": [
+        "过年来串门！28条精选线路邀您逛上海"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "黄浦"
+      ]
+    },
+    {
+      "id": "SH-P04",
+      "city": "上海",
+      "place": "上海博物馆东馆",
+      "area": "浦东",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "180 分钟",
+      "brief": "亲子团先确认专项预约",
+      "fact": "常规10:00–18:00，17:00后停止入场，周二闭馆，国定节假日除外。探索宫、数字馆另约",
+      "advice": "亲子团先确认专项预约",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://reservation.shanghaimuseum.net/"
+      ],
+      "titles": [
+        "上海博物馆参观公告"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "浦东",
+        "文博"
+      ],
+      "usual_closure_iso_weekday": 2
+    },
+    {
+      "id": "SH-P05",
+      "city": "上海",
+      "place": "上海博物馆人民广场馆",
+      "area": "黄浦",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "150 分钟",
+      "brief": "仅对有效期内行程提示购票，先确认想看的展在此馆",
+      "fact": "2026-07-09至2027-11-14美洲古代文明大展期间全员购票，仅展此展",
+      "advice": "仅对有效期内行程提示购票，先确认想看的展在此馆",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://reservation.shanghaimuseum.net/"
+      ],
+      "titles": [
+        "上海博物馆参观公告"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "黄浦",
+        "文博"
+      ],
+      "valid_from": "2026-07-09",
+      "valid_to": "2027-11-14"
+    },
+    {
+      "id": "SH-P06",
+      "city": "上海",
+      "place": "武康大楼",
+      "area": "徐汇",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "20 分钟",
+      "brief": "只作外观停留，不进入居民区",
+      "fact": "大楼是武康路风貌街区的地标",
+      "advice": "只作外观停留，不进入居民区",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://www.shanghai.gov.cn/nw17239/20250305/a125f3a0756441e480063a9185693e93.html",
+        "https://www.shanghai.gov.cn/citywalk/20260625/3492b1b945c146fc96c4585d7b04f00d.html"
+      ],
+      "titles": [
+        "花开有期！出发，来徐汇的风貌街区“郁”见春日浪漫",
+        "武康路-安福路街区"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "徐汇"
+      ]
+    },
+    {
+      "id": "SH-P07",
+      "city": "上海",
+      "place": "武康路与安福路街区",
+      "area": "徐汇",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "90 分钟",
+      "brief": "结合建筑阅读慢走，已含大楼外观",
+      "fact": "街区处于衡复历史文化风貌区，全长约1.5公里",
+      "advice": "结合建筑阅读慢走，已含大楼外观",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://www.shanghai.gov.cn/citywalk/20260625/3492b1b945c146fc96c4585d7b04f00d.html"
+      ],
+      "titles": [
+        "武康路-安福路街区"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "徐汇"
+      ]
+    },
+    {
+      "id": "SH-P08",
+      "city": "上海",
+      "place": "朱家角古镇",
+      "area": "青浦",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "180 分钟",
+      "brief": "单独留半天，另算出城时间",
+      "fact": "市级线路将古镇与上海大观园组合",
+      "advice": "单独留半天，另算出城时间",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://www.shanghai.gov.cn/nw31406/20250123/15f458f237484349b2e886647d55b0ce.html"
+      ],
+      "titles": [
+        "过年来串门！28条精选线路邀您逛上海"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "青浦"
+      ]
+    },
+    {
+      "id": "SH-P09",
+      "city": "上海",
+      "place": "上海大观园",
+      "area": "青浦",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "120 分钟",
+      "brief": "查好返程再决定是否与古镇同游",
+      "fact": "列入上海水乡风情线路",
+      "advice": "查好返程再决定是否与古镇同游",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://www.shanghai.gov.cn/nw31406/20250123/15f458f237484349b2e886647d55b0ce.html"
+      ],
+      "titles": [
+        "过年来串门！28条精选线路邀您逛上海"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "青浦"
+      ]
+    },
+    {
+      "id": "SH-P10",
+      "city": "上海",
+      "place": "枫泾古镇",
+      "area": "金山",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "150 分钟",
+      "brief": "单列郊游，不与青浦古镇挤在半日",
+      "fact": "枫泾是中国历史文化名镇",
+      "advice": "单列郊游，不与青浦古镇挤在半日",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://www.shanghai.gov.cn/nw31406/20250123/15f458f237484349b2e886647d55b0ce.html"
+      ],
+      "titles": [
+        "过年来串门！28条精选线路邀您逛上海"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "金山"
+      ]
+    },
+    {
+      "id": "SH-P11",
+      "city": "上海",
+      "place": "金山嘴渔村",
+      "area": "金山",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "90 分钟",
+      "brief": "以渔村散步为主，另查海边天气",
+      "fact": "上海市推荐线路介绍了当地沿海渔村风貌",
+      "advice": "以渔村散步为主，另查海边天气",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://www.shanghai.gov.cn/nw31406/20250123/15f458f237484349b2e886647d55b0ce.html"
+      ],
+      "titles": [
+        "过年来串门！28条精选线路邀您逛上海"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "金山"
+      ]
+    },
+    {
+      "id": "SH-P12",
+      "city": "上海",
+      "place": "东方明珠广播电视塔",
+      "area": "浦东",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "120 分钟",
+      "brief": "登塔前看能见度和票种",
+      "fact": "地铁2号线、14号线可至陆家嘴站",
+      "advice": "登塔前看能见度和票种",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://english.shanghai.gov.cn/en-ScenicSpots/20231205/19a5f5184eca45728fd57a4d4c8efc61.html"
+      ],
+      "titles": [
+        "Oriental Pearl Tower"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "浦东"
+      ]
+    },
+    {
+      "id": "SH-F01",
+      "city": "上海",
+      "place": "南翔馒头店·鲜肉小笼",
+      "area": "品牌",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "40 分钟",
+      "brief": "优先找行程附近分店",
+      "fact": "黄浦老字号介绍将鲜肉小笼列为招牌",
+      "advice": "优先找行程附近分店",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://www.shanghai.gov.cn/nw17239/20251111/597437260dd74c11801700b0b5d46b92.html"
+      ],
+      "titles": [
+        "真香警告！黄浦区进博会饭点时分“最香”的地方，黄浦老字号当仁不让"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "品牌"
+      ]
+    },
+    {
+      "id": "SH-F02",
+      "city": "上海",
+      "place": "大壶春·生煎",
+      "area": "品牌",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "30 分钟",
+      "brief": "与小笼二选一可减少重复",
+      "fact": "市政府餐饮资料推荐大壶春生煎",
+      "advice": "与小笼二选一可减少重复",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://www.shanghai.gov.cn/nw17239/20250122/9034b046c1434707bfd052b1595ba193.html",
+        "https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260430/c012ba9f05414f3184be86244a03e950.html"
+      ],
+      "titles": [
+        "漫步普陀街头，带你买年货！品年俗！",
+        "Pan-fried pork buns"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "品牌"
+      ]
+    },
+    {
+      "id": "SH-F03",
+      "city": "上海",
+      "place": "鲜得来·排骨年糕",
+      "area": "品牌",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "35 分钟",
+      "brief": "勿直接使用旧攻略的门牌",
+      "fact": "排骨年糕为老字号特色，云南路曾发布搬迁信息",
+      "advice": "勿直接使用旧攻略的门牌",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://www.shanghai.gov.cn/nw17239/20250122/9034b046c1434707bfd052b1595ba193.html",
+        "https://www.shanghai.gov.cn/nw4411/20260110/95991622159b4f28a35790929f09e08f.html"
+      ],
+      "titles": [
+        "漫步普陀街头，带你买年货！品年俗！",
+        "老字号搬迁至南京东路支马路“过渡经营” 云南路美食街踏上再升级之路"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "品牌"
+      ]
+    },
+    {
+      "id": "SH-F04",
+      "city": "上海",
+      "place": "沈大成·糕团",
+      "area": "品牌",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "15 分钟",
+      "brief": "可外带作为途中点心",
+      "fact": "普陀区年货介绍列有沈大成糕团",
+      "advice": "可外带作为途中点心",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://www.shanghai.gov.cn/nw17239/20250122/9034b046c1434707bfd052b1595ba193.html"
+      ],
+      "titles": [
+        "漫步普陀街头，带你买年货！品年俗！"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "品牌"
+      ]
+    },
+    {
+      "id": "SH-F05",
+      "city": "上海",
+      "place": "功德林·素食",
+      "area": "品牌",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "60 分钟",
+      "brief": "严格素食者另问配料",
+      "fact": "上海市年俗资料介绍了功德林素食",
+      "advice": "严格素食者另问配料",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://www.shanghai.gov.cn/nw17239/20250122/9034b046c1434707bfd052b1595ba193.html"
+      ],
+      "titles": [
+        "漫步普陀街头，带你买年货！品年俗！"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "品牌"
+      ]
+    },
+    {
+      "id": "SH-R01",
+      "city": "上海",
+      "place": "南京路步行街 → 外滩 → 豫园",
+      "area": "黄浦",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "300 分钟",
+      "brief": "若豫园临近停止入园，反向游览",
+      "fact": "市级线路将三处列为同日节点",
+      "advice": "若豫园临近停止入园，反向游览",
+      "check": "核对各站开放、交通及实际步行时间，组合路线不与单点重复计时。",
+      "sources": [
+        "https://www.shanghai.gov.cn/nw31406/20250123/15f458f237484349b2e886647d55b0ce.html"
+      ],
+      "titles": [
+        "过年来串门！28条精选线路邀您逛上海"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "组合路线",
+        "黄浦"
+      ]
+    },
+    {
+      "id": "SH-R02",
+      "city": "上海",
+      "place": "武康大楼 → 武康路 → 安福路",
+      "area": "徐汇",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "100 分钟",
+      "brief": "建筑外观与街区合并计时",
+      "fact": "大楼和两条街同在风貌街区",
+      "advice": "建筑外观与街区合并计时",
+      "check": "核对各站开放、交通及实际步行时间，组合路线不与单点重复计时。",
+      "sources": [
+        "https://www.shanghai.gov.cn/nw17239/20250305/a125f3a0756441e480063a9185693e93.html",
+        "https://www.shanghai.gov.cn/citywalk/20260625/3492b1b945c146fc96c4585d7b04f00d.html"
+      ],
+      "titles": [
+        "花开有期！出发，来徐汇的风貌街区“郁”见春日浪漫",
+        "武康路-安福路街区"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "组合路线",
+        "徐汇"
+      ]
+    },
+    {
+      "id": "SH-R03",
+      "city": "上海",
+      "place": "朱家角古镇 → 上海大观园",
+      "area": "青浦",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "390 分钟",
+      "brief": "需另核两地间车程及返城交通",
+      "fact": "上海市线路将两处安排在首日",
+      "advice": "需另核两地间车程及返城交通",
+      "check": "核对各站开放、交通及实际步行时间，组合路线不与单点重复计时。",
+      "sources": [
+        "https://www.shanghai.gov.cn/nw31406/20250123/15f458f237484349b2e886647d55b0ce.html"
+      ],
+      "titles": [
+        "过年来串门！28条精选线路邀您逛上海"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "组合路线",
+        "青浦"
+      ]
+    },
+    {
+      "id": "SH-R04",
+      "city": "上海",
+      "place": "枫泾古镇 → 金山嘴渔村",
+      "area": "金山",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "360 分钟",
+      "brief": "适合有车辆的同行人，交通不便只选其一",
+      "fact": "两地出现在金山郊游推荐中",
+      "advice": "适合有车辆的同行人，交通不便只选其一",
+      "check": "核对各站开放、交通及实际步行时间，组合路线不与单点重复计时。",
+      "sources": [
+        "https://www.shanghai.gov.cn/nw31406/20250123/15f458f237484349b2e886647d55b0ce.html"
+      ],
+      "titles": [
+        "过年来串门！28条精选线路邀您逛上海"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "组合路线",
+        "金山"
+      ]
+    },
+    {
+      "id": "CD-P01",
+      "city": "成都",
+      "place": "成都大熊猫繁育研究基地",
+      "area": "成华",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "210 分钟",
+      "brief": "以票面时段为准，免预约资格单查",
+      "fact": "11月至次年2月上午票8:00–12:00、下午票12:00–16:30入园。3至10月分别为7:30–12:00、12:00–17:00",
+      "advice": "以票面时段为准，免预约资格单查",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://www.panda.org.cn/cn/service/opentime/",
+        "https://m.panda.org.cn/yd/service/"
+      ],
+      "titles": [
+        "开放时间 - 成都大熊猫繁育研究基地",
+        "票务信息 - 成都大熊猫繁育研究基地"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "成华",
+        "亲子",
+        "动物"
+      ]
+    },
+    {
+      "id": "CD-P02",
+      "city": "成都",
+      "place": "成都博物馆",
+      "area": "天府广场",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "150 分钟",
+      "brief": "查当日公告，尽量错峰",
+      "fact": "馆方列出10:00–12:00和14:00–16:00为观展高峰",
+      "advice": "查当日公告，尽量错峰",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://www.cdmuseum.com/zhinan/"
+      ],
+      "titles": [
+        "参观指南 - 成都博物馆"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "天府广场",
+        "文博"
+      ]
+    },
+    {
+      "id": "CD-P03",
+      "city": "成都",
+      "place": "成都武侯祠博物馆",
+      "area": "武侯",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "120 分钟",
+      "brief": "先按文物区入场时间规划",
+      "fact": "博物馆与锦里毗邻，官网列有武侯祠（锦里）站到馆指引",
+      "advice": "先按文物区入场时间规划",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://wuhouci.net.cn/about-events/655678359333769216",
+        "https://www.wuhouci.net.cn/jtzy"
+      ],
+      "titles": [
+        "导览及展览-导览-武侯祠简介",
+        "导览及展览-导览-交通指引"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "武侯",
+        "文博"
+      ]
+    },
+    {
+      "id": "CD-P04",
+      "city": "成都",
+      "place": "锦里古街",
+      "area": "武侯",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "75 分钟",
+      "brief": "适合接在武侯祠之后",
+      "fact": "街区在武侯祠东侧，包含川西民俗和特色餐饮",
+      "advice": "适合接在武侯祠之后",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://wuhouci.net.cn/about-events/655678359333769216",
+        "https://wuhouci.net.cn/bwggg-detail/742023750924386304"
+      ],
+      "titles": [
+        "导览及展览-导览-武侯祠简介",
+        "博物馆动态-博物馆信息-博物馆公告"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "武侯"
+      ]
+    },
+    {
+      "id": "CD-P05",
+      "city": "成都",
+      "place": "宽窄巷子",
+      "area": "青羊",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "90 分钟",
+      "brief": "同类街区偏好低时二选一",
+      "fact": "文旅部成都主题线路由宽窄巷子起步，再到锦里",
+      "advice": "同类街区偏好低时二选一",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://zhuanti.mct.gov.cn/rxhmxjgn2022/sichuan/detail/2899.html"
+      ],
+      "titles": [
+        "成都“年味市集 瑞雪丰年”之旅"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "青羊"
+      ]
+    },
+    {
+      "id": "CD-P06",
+      "city": "成都",
+      "place": "杜甫草堂博物馆",
+      "area": "青羊",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "120 分钟",
+      "brief": "喜欢诗歌的同行人多留讲解时间",
+      "fact": "杜甫曾在浣花溪畔居住，馆内现有茅屋为后建",
+      "advice": "喜欢诗歌的同行人多留讲解时间",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://www.news.cn/local/2023-12/22/c_1130040793.htm",
+        "https://sc.people.com.cn/n2/2024/0815/c379469-40945574.html"
+      ],
+      "titles": [
+        "杜甫草堂岁修让“茅屋不再为寒风所破”-新华网",
+        "成都青羊区发布4条入境游线路"
+      ],
+      "summary_only": [
+        false,
+        true
+      ],
+      "tags": [
+        "景点与街区",
+        "青羊",
+        "文博"
+      ]
+    },
+    {
+      "id": "CD-P07",
+      "city": "成都",
+      "place": "浣花溪公园",
+      "area": "青羊",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "60 分钟",
+      "brief": "两馆之间安排休息",
+      "fact": "公园北邻杜甫草堂，东邻四川博物院",
+      "advice": "两馆之间安排休息",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://sc.people.com.cn/BIG5/n2/2020/1211/c345167-34467750.html"
+      ],
+      "titles": [
+        "勾連歷史 老橋深處有詩意"
+      ],
+      "summary_only": [
+        true
+      ],
+      "tags": [
+        "景点与街区",
+        "青羊"
+      ]
+    },
+    {
+      "id": "CD-P08",
+      "city": "成都",
+      "place": "四川博物院",
+      "area": "青羊",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "150 分钟",
+      "brief": "与成都博物馆分开检索票务",
+      "fact": "在浣花溪公园东侧，列入城西文化线路",
+      "advice": "与成都博物馆分开检索票务",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://sc.people.com.cn/BIG5/n2/2020/1211/c345167-34467750.html",
+        "https://sc.people.com.cn/BIG5/n2/2025/0923/c379471-41360410.html"
+      ],
+      "titles": [
+        "勾連歷史 老橋深處有詩意",
+        "國慶中秋來成都 8大類主題場景線路等你游"
+      ],
+      "summary_only": [
+        true,
+        true
+      ],
+      "tags": [
+        "景点与街区",
+        "青羊",
+        "文博"
+      ]
+    },
+    {
+      "id": "CD-P09",
+      "city": "成都",
+      "place": "青羊宫",
+      "area": "青羊",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "60 分钟",
+      "brief": "查开放区域，尊重现场参观要求",
+      "fact": "青羊区文化寻根线路将此处排在杜甫草堂之后",
+      "advice": "查开放区域，尊重现场参观要求",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://sc.people.com.cn/n2/2024/0815/c379469-40945574.html"
+      ],
+      "titles": [
+        "成都青羊区发布4条入境游线路"
+      ],
+      "summary_only": [
+        true
+      ],
+      "tags": [
+        "景点与街区",
+        "青羊"
+      ]
+    },
+    {
+      "id": "CD-P10",
+      "city": "成都",
+      "place": "文殊坊",
+      "area": "青羊",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "75 分钟",
+      "brief": "有演出需求再查当日剧场场次",
+      "fact": "文殊坊是青羊区文化寻根线路的节点",
+      "advice": "有演出需求再查当日剧场场次",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://sc.people.com.cn/n2/2024/0815/c379469-40945574.html"
+      ],
+      "titles": [
+        "成都青羊区发布4条入境游线路"
+      ],
+      "summary_only": [
+        true
+      ],
+      "tags": [
+        "景点与街区",
+        "青羊"
+      ]
+    },
+    {
+      "id": "CD-P11",
+      "city": "成都",
+      "place": "春熙路商圈",
+      "area": "锦江",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "60 分钟",
+      "brief": "适合饭后闲逛",
+      "fact": "与太古里购物街区相接",
+      "advice": "适合饭后闲逛",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://www.jinan.gov.cn/col73670/art/2021/art_73670_4886841.html"
+      ],
+      "titles": [
+        "成都远洋太古里：老街二次开发的楷模"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "锦江"
+      ]
+    },
+    {
+      "id": "CD-P12",
+      "city": "成都",
+      "place": "成都太古里",
+      "area": "锦江",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "75 分钟",
+      "brief": "与春熙路合并游览",
+      "fact": "开放街区包含广场、庭院、茶馆和商铺",
+      "advice": "与春熙路合并游览",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://www.jinan.gov.cn/col73670/art/2021/art_73670_4886841.html"
+      ],
+      "titles": [
+        "成都远洋太古里：老街二次开发的楷模"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "锦江"
+      ]
+    },
+    {
+      "id": "CD-F01",
+      "city": "成都",
+      "place": "龙抄手",
+      "area": "品牌",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "30 分钟",
+      "brief": "先问汤底及辣度",
+      "fact": "老字号资料记载创始于1941年，以薄皮和汤汁见长",
+      "advice": "先问汤底及辣度",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/8236b3b91b554e27b8120caa19bd4f47"
+      ],
+      "titles": [
+        "龙-老字号数字博物馆"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "品牌"
+      ]
+    },
+    {
+      "id": "CD-F02",
+      "city": "成都",
+      "place": "陈麻婆豆腐",
+      "area": "品牌",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "60 分钟",
+      "brief": "同行人怕辣时增加清淡菜",
+      "fact": "品牌源于成都万福桥旁饭铺，以麻辣豆腐闻名",
+      "advice": "同行人怕辣时增加清淡菜",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/f7ab3a6e7ea0426d8fd104fc7c93df79"
+      ],
+      "titles": [
+        "陈麻婆-老字号数字博物馆"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "品牌"
+      ]
+    },
+    {
+      "id": "CD-F03",
+      "city": "成都",
+      "place": "钟水饺",
+      "area": "品牌",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "30 分钟",
+      "brief": "忌口者先确认馅料",
+      "fact": "传统品种有红油和清汤，资料记载使用猪肉馅",
+      "advice": "忌口者先确认馅料",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/8cf137a439d24c3a8ed22112e6243665"
+      ],
+      "titles": [
+        "钟-老字号数字博物馆"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "品牌"
+      ]
+    },
+    {
+      "id": "CD-F04",
+      "city": "成都",
+      "place": "赖汤圆",
+      "area": "品牌",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "20 分钟",
+      "brief": "适合作为餐后甜点",
+      "fact": "成都老字号，特色为糯皮甜汤圆",
+      "advice": "适合作为餐后甜点",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/648dff99528f48218638ae94583ba474"
+      ],
+      "titles": [
+        "赖-老字号数字博物馆"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "品牌"
+      ]
+    },
+    {
+      "id": "CD-F05",
+      "city": "成都",
+      "place": "夫妻肺片",
+      "area": "品牌",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "40 分钟",
+      "brief": "先确认食材接受度，可多人分食",
+      "fact": "老字号名录收录了以夫妻肺片为主的成都餐饮品牌",
+      "advice": "先确认食材接受度，可多人分食",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/1553530d391340e09fadfa0996eb523b"
+      ],
+      "titles": [
+        "夫妻-老字号数字博物馆"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "品牌"
+      ]
+    },
+    {
+      "id": "CD-R01",
+      "city": "成都",
+      "place": "武侯祠 → 锦里",
+      "area": "武侯",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "210 分钟",
+      "brief": "先看文物再逛街",
+      "fact": "锦里紧邻博物馆东侧",
+      "advice": "先看文物再逛街",
+      "check": "核对各站开放、交通及实际步行时间，组合路线不与单点重复计时。",
+      "sources": [
+        "https://wuhouci.net.cn/about-events/655678359333769216",
+        "https://wuhouci.net.cn/bwggg-detail/742023750924386304"
+      ],
+      "titles": [
+        "导览及展览-导览-武侯祠简介",
+        "博物馆动态-博物馆信息-博物馆公告"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "组合路线",
+        "武侯"
+      ]
+    },
+    {
+      "id": "CD-R02",
+      "city": "成都",
+      "place": "四川博物院 → 浣花溪 → 杜甫草堂",
+      "area": "青羊",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "390 分钟",
+      "brief": "两馆均有票时采用，轻松游只选一馆",
+      "fact": "公园与两馆相邻",
+      "advice": "两馆均有票时采用，轻松游只选一馆",
+      "check": "核对各站开放、交通及实际步行时间，组合路线不与单点重复计时。",
+      "sources": [
+        "https://sc.people.com.cn/BIG5/n2/2020/1211/c345167-34467750.html",
+        "https://sc.people.com.cn/BIG5/n2/2025/0923/c379471-41360410.html"
+      ],
+      "titles": [
+        "勾連歷史 老橋深處有詩意",
+        "國慶中秋來成都 8大類主題場景線路等你游"
+      ],
+      "summary_only": [
+        true,
+        true
+      ],
+      "tags": [
+        "组合路线",
+        "青羊",
+        "文博"
+      ]
+    },
+    {
+      "id": "CD-R03",
+      "city": "成都",
+      "place": "春熙路 → 太古里",
+      "area": "锦江",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "135 分钟",
+      "brief": "集中购物，不再重复计时",
+      "fact": "两处相接，属于同一商业片区",
+      "advice": "集中购物，不再重复计时",
+      "check": "核对各站开放、交通及实际步行时间，组合路线不与单点重复计时。",
+      "sources": [
+        "https://www.jinan.gov.cn/col73670/art/2021/art_73670_4886841.html"
+      ],
+      "titles": [
+        "成都远洋太古里：老街二次开发的楷模"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "组合路线",
+        "锦江"
+      ]
+    },
+    {
+      "id": "CD-R04",
+      "city": "成都",
+      "place": "杜甫草堂 → 青羊宫 → 文殊坊",
+      "area": "青羊",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "360 分钟",
+      "brief": "跨街区段查交通，时间紧删末站",
+      "fact": "从青羊区文化寻根路线选取三站",
+      "advice": "跨街区段查交通，时间紧删末站",
+      "check": "核对各站开放、交通及实际步行时间，组合路线不与单点重复计时。",
+      "sources": [
+        "https://sc.people.com.cn/n2/2024/0815/c379469-40945574.html"
+      ],
+      "titles": [
+        "成都青羊区发布4条入境游线路"
+      ],
+      "summary_only": [
+        true
+      ],
+      "tags": [
+        "组合路线",
+        "青羊"
+      ]
+    },
+    {
+      "id": "HZ-P01",
+      "city": "杭州",
+      "place": "断桥",
+      "area": "西湖北线",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "20 分钟",
+      "brief": "人多时缩短拍照时间",
+      "fact": "杭州文旅线路从断桥开启西湖文化游",
+      "advice": "人多时缩短拍照时间",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf#page=1"
+      ],
+      "titles": [
+        "杭州市文旅局 · 10 条文化旅游精品线路"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "西湖北线"
+      ]
+    },
+    {
+      "id": "HZ-P02",
+      "city": "杭州",
+      "place": "白堤",
+      "area": "西湖北线",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "40 分钟",
+      "brief": "与断桥共用步行段",
+      "fact": "从断桥可接白堤",
+      "advice": "与断桥共用步行段",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf#page=1"
+      ],
+      "titles": [
+        "杭州市文旅局 · 10 条文化旅游精品线路"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "西湖北线"
+      ]
+    },
+    {
+      "id": "HZ-P03",
+      "city": "杭州",
+      "place": "孤山中山公园",
+      "area": "西湖北线",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "40 分钟",
+      "brief": "作为孤山散步中途站",
+      "fact": "市文旅资料介绍此处与康熙南巡行宫的关系",
+      "advice": "作为孤山散步中途站",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf#page=1"
+      ],
+      "titles": [
+        "杭州市文旅局 · 10 条文化旅游精品线路"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "西湖北线"
+      ]
+    },
+    {
+      "id": "HZ-P04",
+      "city": "杭州",
+      "place": "西泠印社孤山社址",
+      "area": "西湖北线",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "60 分钟",
+      "brief": "体验刻章需另核时间和预约",
+      "fact": "孤山本部可观摩崖石刻，了解篆刻",
+      "advice": "体验刻章需另核时间和预约",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf#page=1"
+      ],
+      "titles": [
+        "杭州市文旅局 · 10 条文化旅游精品线路"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "西湖北线"
+      ]
+    },
+    {
+      "id": "HZ-P05",
+      "city": "杭州",
+      "place": "三潭印月",
+      "area": "湖中",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "100 分钟",
+      "brief": "要登岛先确认船票、上下船码头和末班时间",
+      "fact": "列入杭州文旅游湖线路",
+      "advice": "要登岛先确认船票、上下船码头和末班时间",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf#page=1"
+      ],
+      "titles": [
+        "杭州市文旅局 · 10 条文化旅游精品线路"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "湖中"
+      ]
+    },
+    {
+      "id": "HZ-P06",
+      "city": "杭州",
+      "place": "西溪湿地",
+      "area": "西溪",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "210 分钟",
+      "brief": "天气不佳先查游船，预留返程",
+      "fact": "西溪游览有步行和乘船选择",
+      "advice": "天气不佳先查游船，预留返程",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf#page=1",
+        "https://eng.hangzhou.gov.cn/art/2023/3/6/art_811217_58875995.html"
+      ],
+      "titles": [
+        "杭州市文旅局 · 10 条文化旅游精品线路",
+        "Plum Blossoms Are in the Prime at Xixi Wetlands"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "西溪"
+      ]
+    },
+    {
+      "id": "HZ-P07",
+      "city": "杭州",
+      "place": "河坊街",
+      "area": "上城",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "70 分钟",
+      "brief": "逛街餐饮另计，避免与相邻街区重复",
+      "fact": "市文旅线路从河坊街一带探访南宋遗迹",
+      "advice": "逛街餐饮另计，避免与相邻街区重复",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf#page=1"
+      ],
+      "titles": [
+        "杭州市文旅局 · 10 条文化旅游精品线路"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "上城"
+      ]
+    },
+    {
+      "id": "HZ-P08",
+      "city": "杭州",
+      "place": "杭州鼓楼",
+      "area": "上城",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "25 分钟",
+      "brief": "以街区外观为主，登楼另查",
+      "fact": "南宋遗踪线路从河坊街接鼓楼",
+      "advice": "以街区外观为主，登楼另查",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf#page=1"
+      ],
+      "titles": [
+        "杭州市文旅局 · 10 条文化旅游精品线路"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "上城"
+      ]
+    },
+    {
+      "id": "HZ-P09",
+      "city": "杭州",
+      "place": "灵隐飞来峰景区",
+      "area": "灵隐",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "150 分钟",
+      "brief": "先查当期预约窗口和实名规则",
+      "fact": "官方资料列有杭州灵隐飞来峰小程序预约入口",
+      "advice": "先查当期预约窗口和实名规则",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://eng.hangzhou.gov.cn/col/col811217/art/2025/art_48b59aa35725408784c05a4e02588f98.html",
+        "https://credit.hangzhou.gov.cn/col/col1229634862/art/2026/art_06ae9a789be74a728c4d3ab85495d57d.html"
+      ],
+      "titles": [
+        "Lingyin’s New Digital Keepsake Is Born",
+        "灵隐飞来峰推出首个景区“信用预约”模式"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "灵隐"
+      ]
+    },
+    {
+      "id": "HZ-P10",
+      "city": "杭州",
+      "place": "拱宸桥",
+      "area": "运河",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "30 分钟",
+      "brief": "留出桥上步行和看河景时间",
+      "fact": "运河文化路线节点，可接桥西街区",
+      "advice": "留出桥上步行和看河景时间",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf#page=2",
+        "https://hzmm.hangzhou.gov.cn/col/col1229702311/art/2026/art_4ddfc838731643a580dd8eeeba23c2d0.html"
+      ],
+      "titles": [
+        "杭州市文旅局 · 10 条文化旅游精品线路",
+        "运河文脉里的“流动课堂”：百名女盟员寻迹溯源践悟初心"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "运河"
+      ]
+    },
+    {
+      "id": "HZ-P11",
+      "city": "杭州",
+      "place": "桥西直街",
+      "area": "运河",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "60 分钟",
+      "brief": "与拱宸桥合并为一次街区游",
+      "fact": "文旅局推荐在桥西直街逛小店",
+      "advice": "与拱宸桥合并为一次街区游",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf#page=2"
+      ],
+      "titles": [
+        "杭州市文旅局 · 10 条文化旅游精品线路"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "运河"
+      ]
+    },
+    {
+      "id": "HZ-P12",
+      "city": "杭州",
+      "place": "小河公园",
+      "area": "运河",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "60 分钟",
+      "brief": "适合对工业遗存感兴趣的人",
+      "fact": "前身为小河油库，运河步行活动曾经过此处",
+      "advice": "适合对工业遗存感兴趣的人",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://hzmm.hangzhou.gov.cn/col/col1229702311/art/2026/art_4ddfc838731643a580dd8eeeba23c2d0.html"
+      ],
+      "titles": [
+        "运河文脉里的“流动课堂”：百名女盟员寻迹溯源践悟初心"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "运河"
+      ]
+    },
+    {
+      "id": "HZ-F01",
+      "city": "杭州",
+      "place": "楼外楼·杭帮菜",
+      "area": "品牌",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "75 分钟",
+      "brief": "孤山段就餐，确认具体门店",
+      "fact": "西湖文化游资料介绍楼外楼与杭帮菜",
+      "advice": "孤山段就餐，确认具体门店",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf#page=1"
+      ],
+      "titles": [
+        "杭州市文旅局 · 10 条文化旅游精品线路"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "品牌"
+      ]
+    },
+    {
+      "id": "HZ-F02",
+      "city": "杭州",
+      "place": "奎元馆·虾爆鳝面",
+      "area": "品牌",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "40 分钟",
+      "brief": "先问想吃的面是否供应",
+      "fact": "报道列出虾爆鳝面和片儿川等面食",
+      "advice": "先问想吃的面是否供应",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://jrsh.hangzhou.com.cn/content/2024-08/26/content_8778676.html"
+      ],
+      "titles": [
+        "招牌面有，小笼包也有，杭州百年面馆奎元馆早餐回归，冲吗？-今日生活-杭州网"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "品牌"
+      ]
+    },
+    {
+      "id": "HZ-F03",
+      "city": "杭州",
+      "place": "片儿川",
+      "area": "菜品",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "30 分钟",
+      "brief": "已吃奎元馆时可合并",
+      "fact": "常见配料为雪菜、笋片和肉片",
+      "advice": "已吃奎元馆时可合并",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://hznews.hangzhou.com.cn/wghz/content/2024-10/11/content_8798872.htm"
+      ],
+      "titles": [
+        "乐味杭州：“片儿川”藏着怎样的杭州味"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "菜品"
+      ]
+    },
+    {
+      "id": "HZ-F04",
+      "city": "杭州",
+      "place": "葱包桧",
+      "area": "菜品",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "15 分钟",
+      "brief": "只作为沿途尝鲜，摊位另查",
+      "fact": "杭州媒体记录中山南路的街头小吃葱包桧",
+      "advice": "只作为沿途尝鲜，摊位另查",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://hzdaily.hangzhou.com.cn/dskb/2026/07/09/article_detail_2_20260709A051.html"
+      ],
+      "titles": [
+        "中山南路孙奶奶和吴阿姨葱包桧“大战”"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "菜品"
+      ]
+    },
+    {
+      "id": "HZ-F05",
+      "city": "杭州",
+      "place": "知味观·定胜糕",
+      "area": "品牌",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "15 分钟",
+      "brief": "按普通糕点查库存，不默认有限定款",
+      "fact": "报道列举了推出定胜糕产品的知味观",
+      "advice": "按普通糕点查库存，不默认有限定款",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://jrsh.hangzhou.com.cn/content/2026-02/26/content_9182715.html"
+      ],
+      "titles": [
+        "热播剧 《太平年》带火杭城定胜糕 老字号门店供不应求-今日生活-杭州网"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "品牌"
+      ]
+    },
+    {
+      "id": "HZ-R01",
+      "city": "杭州",
+      "place": "断桥 → 白堤 → 孤山 → 西泠印社",
+      "area": "西湖北线",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "180 分钟",
+      "brief": "后半程按社址开放时间调整",
+      "fact": "取自西湖文化游北线",
+      "advice": "后半程按社址开放时间调整",
+      "check": "核对各站开放、交通及实际步行时间，组合路线不与单点重复计时。",
+      "sources": [
+        "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf#page=1"
+      ],
+      "titles": [
+        "杭州市文旅局 · 10 条文化旅游精品线路"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "组合路线",
+        "西湖北线"
+      ]
+    },
+    {
+      "id": "HZ-R02",
+      "city": "杭州",
+      "place": "河坊街 → 鼓楼 → 太庙遗址",
+      "area": "上城",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "150 分钟",
+      "brief": "以历史街巷为主，查遗址开放范围",
+      "fact": "南宋遗踪线路的前段",
+      "advice": "以历史街巷为主，查遗址开放范围",
+      "check": "核对各站开放、交通及实际步行时间，组合路线不与单点重复计时。",
+      "sources": [
+        "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf#page=1"
+      ],
+      "titles": [
+        "杭州市文旅局 · 10 条文化旅游精品线路"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "组合路线",
+        "上城"
+      ]
+    },
+    {
+      "id": "HZ-R03",
+      "city": "杭州",
+      "place": "小河公园 → 拱宸桥 → 桥西直街",
+      "area": "运河",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "180 分钟",
+      "brief": "体力有限从拱宸桥起步",
+      "fact": "结合运河步行活动和市文旅桥西推荐",
+      "advice": "体力有限从拱宸桥起步",
+      "check": "核对各站开放、交通及实际步行时间，组合路线不与单点重复计时。",
+      "sources": [
+        "https://hzmm.hangzhou.gov.cn/col/col1229702311/art/2026/art_4ddfc838731643a580dd8eeeba23c2d0.html",
+        "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf#page=2"
+      ],
+      "titles": [
+        "运河文脉里的“流动课堂”：百名女盟员寻迹溯源践悟初心",
+        "杭州市文旅局 · 10 条文化旅游精品线路"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "组合路线",
+        "运河"
+      ]
+    },
+    {
+      "id": "HZ-R04",
+      "city": "杭州",
+      "place": "孤山 → 乘船游三潭印月",
+      "area": "西湖",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "180 分钟",
+      "brief": "选可登岛的班次，停航则改湖岸步行",
+      "fact": "市文旅西湖路线包含孤山游览与游船",
+      "advice": "选可登岛的班次，停航则改湖岸步行",
+      "check": "核对各站开放、交通及实际步行时间，组合路线不与单点重复计时。",
+      "sources": [
+        "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf#page=1"
+      ],
+      "titles": [
+        "杭州市文旅局 · 10 条文化旅游精品线路"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "组合路线",
+        "西湖"
+      ]
+    },
+    {
+      "id": "DL-P01",
+      "city": "大理",
+      "place": "大理古城",
+      "area": "古城",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "150 分钟",
+      "brief": "集合时指定城门，不承诺随时有演出",
+      "fact": "古城资料介绍街市、小吃及白族文化展示",
+      "advice": "集合时指定城门，不承诺随时有演出",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://mz.yn.gov.cn/html/2026/difangdongtai_1026/4065835.html"
+      ],
+      "titles": [
+        "大理州大理市以文旅融合绘就民族团结新画卷"
+      ],
+      "summary_only": [
+        true
+      ],
+      "tags": [
+        "景点与街区",
+        "古城"
+      ]
+    },
+    {
+      "id": "DL-P02",
+      "city": "大理",
+      "place": "崇圣寺三塔文化旅游区",
+      "area": "古城周边",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "120 分钟",
+      "brief": "先确认讲解场次与入园时间",
+      "fact": "景区有三塔建筑及相关文化讲解",
+      "advice": "先确认讲解场次与入园时间",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://mz.yn.gov.cn/html/2026/difangdongtai_1026/4065835.html"
+      ],
+      "titles": [
+        "大理州大理市以文旅融合绘就民族团结新画卷"
+      ],
+      "summary_only": [
+        true
+      ],
+      "tags": [
+        "景点与街区",
+        "古城周边"
+      ]
+    },
+    {
+      "id": "DL-P03",
+      "city": "大理",
+      "place": "凤阳邑村",
+      "area": "太和",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "90 分钟",
+      "brief": "以村巷步行为主",
+      "fact": "2013年入选第二批中国传统村落名录",
+      "advice": "以村巷步行为主",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://nync.yn.gov.cn/html/2024/xxqwxs_0614/1412476.html"
+      ],
+      "titles": [
+        "大理凤阳邑村：保护传统村落，探索乡村振兴新模式"
+      ],
+      "summary_only": [
+        true
+      ],
+      "tags": [
+        "景点与街区",
+        "太和"
+      ]
+    },
+    {
+      "id": "DL-P04",
+      "city": "大理",
+      "place": "喜洲古镇",
+      "area": "喜洲",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "150 分钟",
+      "brief": "看建筑和街市，田野景观随季节变化",
+      "fact": "喜洲有白族民居，核心区域的喜洲村是传统村落",
+      "advice": "看建筑和街市，田野景观随季节变化",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://www.yn.news.cn/20251029/97047d5fd22f47edab7a59f1bff86f3f/c.html",
+        "https://paper.people.com.cn/rmrbhwb/html/2017-04/29/content_1770524.htm"
+      ],
+      "titles": [
+        "看见古村丨云南喜洲村：去有风的地方 感受古村新韵",
+        "人民日报海外版-人民网"
+      ],
+      "summary_only": [
+        true,
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "喜洲"
+      ]
+    },
+    {
+      "id": "DL-P05",
+      "city": "大理",
+      "place": "周城村",
+      "area": "喜洲",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "120 分钟",
+      "brief": "体验前确认工坊和成品领取时间",
+      "fact": "喜洲镇周城以白族扎染闻名",
+      "advice": "体验前确认工坊和成品领取时间",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://mzzj.yn.gov.cn/html/2021/difangdongtai_0330/39127.html"
+      ],
+      "titles": [
+        "大理市喜洲镇周城扎染铺出乡村致富路"
+      ],
+      "summary_only": [
+        true
+      ],
+      "tags": [
+        "景点与街区",
+        "喜洲"
+      ]
+    },
+    {
+      "id": "DL-P06",
+      "city": "大理",
+      "place": "古生村",
+      "area": "湾桥",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "75 分钟",
+      "brief": "稻田非全年可见，按村落游览",
+      "fact": "古生村靠近洱海生态廊道，曾有彩色稻田景观",
+      "advice": "稻田非全年可见，按村落游览",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://nync.yn.gov.cn/html/2022/zhoushilianbo-new_0902/390211.html?cid=3016"
+      ],
+      "titles": [
+        "大理州湾桥镇古生村：彩色稻田扮靓乡村"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "湾桥"
+      ]
+    },
+    {
+      "id": "DL-P07",
+      "city": "大理",
+      "place": "洱海生态廊道",
+      "area": "海西",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "120 分钟",
+      "brief": "只排一段，先定租还车点和天气备选",
+      "fact": "云南省体育局记录了廊道骑行活动",
+      "advice": "只排一段，先定租还车点和天气备选",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://tyj.yn.gov.cn/tyzx/zsty/202505/t20250514_3418495.html",
+        "https://nync.yn.gov.cn/html/2022/zhoushilianbo-new_0902/390211.html?cid=3016"
+      ],
+      "titles": [
+        "“有一种叫云南的生活·百马行动”走进大理",
+        "大理州湾桥镇古生村：彩色稻田扮靓乡村"
+      ],
+      "summary_only": [
+        true,
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "海西"
+      ]
+    },
+    {
+      "id": "DL-P08",
+      "city": "大理",
+      "place": "磻溪村S湾",
+      "area": "海西",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "40 分钟",
+      "brief": "与廊道骑行重合时只加停留时间",
+      "fact": "列入大理拍摄地推荐线路",
+      "advice": "与廊道骑行重合时只加停留时间",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://yn.people.com.cn/BIG5/n2/2025/0630/c378439-41275681.html"
+      ],
+      "titles": [
+        "在大理 見証影視與文旅的“雙向奔赴”"
+      ],
+      "summary_only": [
+        true
+      ],
+      "tags": [
+        "景点与街区",
+        "海西"
+      ]
+    },
+    {
+      "id": "DL-P09",
+      "city": "大理",
+      "place": "天龙八部影视城",
+      "area": "苍山脚下",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "100 分钟",
+      "brief": "先确认开放和表演时间",
+      "fact": "列入大理影视拍摄主题线路",
+      "advice": "先确认开放和表演时间",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://yn.people.com.cn/BIG5/n2/2025/0630/c378439-41275681.html"
+      ],
+      "titles": [
+        "在大理 見証影視與文旅的“雙向奔赴”"
+      ],
+      "summary_only": [
+        true
+      ],
+      "tags": [
+        "景点与街区",
+        "苍山脚下"
+      ]
+    },
+    {
+      "id": "DL-P10",
+      "city": "大理",
+      "place": "沙溪古镇·寺登村",
+      "area": "剑川县",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "180 分钟",
+      "brief": "跨县旅行单列，时长不含跨县往返",
+      "fact": "寺登村位于剑川县沙溪镇，曾是茶马古道驿站",
+      "advice": "跨县旅行单列，时长不含跨县往返",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://nync.yn.gov.cn/html/2018/chanyejingzhunfupin_0826/362796.html",
+        "https://yn.people.com.cn/BIG5/n2/2025/0630/c378439-41275681.html"
+      ],
+      "titles": [
+        "剑川沙溪寺登村“旅游+”实现茶马古道贫困山村共同富裕",
+        "在大理 見証影視與文旅的“雙向奔赴”"
+      ],
+      "summary_only": [
+        true,
+        true
+      ],
+      "tags": [
+        "景点与街区",
+        "剑川县"
+      ]
+    },
+    {
+      "id": "DL-P11",
+      "city": "大理",
+      "place": "巍山古城",
+      "area": "巍山县",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "180 分钟",
+      "brief": "单独安排巍山方向，另算往返交通",
+      "fact": "大理非遗美食线路的古城节点之一",
+      "advice": "单独安排巍山方向，另算往返交通",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://yn.people.com.cn/n2/2026/0216/c378439-41504408.html"
+      ],
+      "titles": [
+        "云南一条非遗美食旅游线路获全国推荐"
+      ],
+      "summary_only": [
+        true
+      ],
+      "tags": [
+        "景点与街区",
+        "巍山县"
+      ]
+    },
+    {
+      "id": "DL-P12",
+      "city": "大理",
+      "place": "大理床单厂艺术区",
+      "area": "大理市",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "75 分钟",
+      "brief": "先查开放店铺及市集日期",
+      "fact": "由原国营床单厂改造，聚集文创品牌和手工艺者",
+      "advice": "先查开放店铺及市集日期",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://mz.yn.gov.cn/html/2026/difangdongtai_0928/4065526.html"
+      ],
+      "titles": [
+        "大理多地入选CUMTA2026年度文旅融媒共创成果"
+      ],
+      "summary_only": [
+        true
+      ],
+      "tags": [
+        "景点与街区",
+        "大理市"
+      ]
+    },
+    {
+      "id": "DL-F01",
+      "city": "大理",
+      "place": "烤乳扇",
+      "area": "菜品",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "15 分钟",
+      "brief": "先核实乳制品接受度",
+      "fact": "乳扇是白族乳制品，烤乳扇制作入选非遗旅游线路",
+      "advice": "先核实乳制品接受度",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://yn.people.com.cn/n2/2026/0216/c378439-41504408.html",
+        "https://paper.people.com.cn/rmrbhwb/html/2017-04/29/content_1770524.htm"
+      ],
+      "titles": [
+        "云南一条非遗美食旅游线路获全国推荐",
+        "人民日报海外版-人民网"
+      ],
+      "summary_only": [
+        true,
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "菜品"
+      ]
+    },
+    {
+      "id": "DL-F02",
+      "city": "大理",
+      "place": "喜洲粑粑",
+      "area": "菜品",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "20 分钟",
+      "brief": "在喜洲街巷顺路选购",
+      "fact": "以面粉制作，分甜咸口味",
+      "advice": "在喜洲街巷顺路选购",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://yn.people.com.cn/n2/2026/0216/c378439-41504408.html",
+        "https://culture.people.com.cn/n1/2019/1208/c1013-31495111.html"
+      ],
+      "titles": [
+        "云南一条非遗美食旅游线路获全国推荐",
+        "喜洲古镇的味道--文化--人民网"
+      ],
+      "summary_only": [
+        true,
+        true
+      ],
+      "tags": [
+        "特色餐饮",
+        "菜品"
+      ]
+    },
+    {
+      "id": "DL-F03",
+      "city": "大理",
+      "place": "大理酸辣鱼",
+      "area": "菜品",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "60 分钟",
+      "brief": "多人正餐，先问鱼种、计价和辣度",
+      "fact": "制作技艺列入大理非遗美食旅游线路",
+      "advice": "多人正餐，先问鱼种、计价和辣度",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://yn.people.com.cn/n2/2026/0216/c378439-41504408.html"
+      ],
+      "titles": [
+        "云南一条非遗美食旅游线路获全国推荐"
+      ],
+      "summary_only": [
+        true
+      ],
+      "tags": [
+        "特色餐饮",
+        "菜品"
+      ]
+    },
+    {
+      "id": "DL-F04",
+      "city": "大理",
+      "place": "白族三道茶",
+      "area": "体验",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "50 分钟",
+      "brief": "先确认是否为完整茶俗展示",
+      "fact": "白族三道茶是线路中介绍的传统茶俗",
+      "advice": "先确认是否为完整茶俗展示",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://mz.yn.gov.cn/html/2026/mzwh_0401/4063210.html",
+        "https://yn.people.com.cn/n2/2026/0216/c378439-41504408.html"
+      ],
+      "titles": [
+        "白族三道茶——民俗传承 场景创新",
+        "云南一条非遗美食旅游线路获全国推荐"
+      ],
+      "summary_only": [
+        true,
+        true
+      ],
+      "tags": [
+        "特色餐饮",
+        "体验"
+      ]
+    },
+    {
+      "id": "DL-F05",
+      "city": "大理",
+      "place": "巍山蜜饯",
+      "area": "菜品",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "15 分钟",
+      "brief": "仅在顺路时选购",
+      "fact": "巍山蜜饯制作技艺被纳入非遗美食线路",
+      "advice": "仅在顺路时选购",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://yn.people.com.cn/n2/2026/0216/c378439-41504408.html"
+      ],
+      "titles": [
+        "云南一条非遗美食旅游线路获全国推荐"
+      ],
+      "summary_only": [
+        true
+      ],
+      "tags": [
+        "特色餐饮",
+        "菜品"
+      ]
+    },
+    {
+      "id": "DL-R01",
+      "city": "大理",
+      "place": "大理古城 → 喜洲古镇",
+      "area": "古城与喜洲",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "420 分钟",
+      "brief": "把喜洲粑粑并入午餐，确认返程车",
+      "fact": "取自非遗美食路线前两站",
+      "advice": "把喜洲粑粑并入午餐，确认返程车",
+      "check": "核对各站开放、交通及实际步行时间，组合路线不与单点重复计时。",
+      "sources": [
+        "https://yn.people.com.cn/n2/2026/0216/c378439-41504408.html"
+      ],
+      "titles": [
+        "云南一条非遗美食旅游线路获全国推荐"
+      ],
+      "summary_only": [
+        true
+      ],
+      "tags": [
+        "组合路线",
+        "古城与喜洲"
+      ]
+    },
+    {
+      "id": "DL-R02",
+      "city": "大理",
+      "place": "喜洲古镇 → 周城扎染",
+      "area": "喜洲",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "330 分钟",
+      "brief": "按工坊预约时段调整先后",
+      "fact": "周城属于喜洲镇，资料介绍当地扎染产业",
+      "advice": "按工坊预约时段调整先后",
+      "check": "核对各站开放、交通及实际步行时间，组合路线不与单点重复计时。",
+      "sources": [
+        "https://mzzj.yn.gov.cn/html/2021/difangdongtai_0330/39127.html",
+        "https://www.yn.news.cn/20251029/97047d5fd22f47edab7a59f1bff86f3f/c.html"
+      ],
+      "titles": [
+        "大理市喜洲镇周城扎染铺出乡村致富路",
+        "看见古村丨云南喜洲村：去有风的地方 感受古村新韵"
+      ],
+      "summary_only": [
+        true,
+        true
+      ],
+      "tags": [
+        "组合路线",
+        "喜洲"
+      ]
+    },
+    {
+      "id": "DL-R03",
+      "city": "大理",
+      "place": "古生村 → 洱海生态廊道短骑",
+      "area": "湾桥",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "150 分钟",
+      "brief": "先确认可骑路段，租车不便改散步",
+      "fact": "村旁有生态廊道，廊道有骑行活动记录",
+      "advice": "先确认可骑路段，租车不便改散步",
+      "check": "核对各站开放、交通及实际步行时间，组合路线不与单点重复计时。",
+      "sources": [
+        "https://nync.yn.gov.cn/html/2022/zhoushilianbo-new_0902/390211.html?cid=3016",
+        "https://tyj.yn.gov.cn/tyzx/zsty/202505/t20250514_3418495.html"
+      ],
+      "titles": [
+        "大理州湾桥镇古生村：彩色稻田扮靓乡村",
+        "“有一种叫云南的生活·百马行动”走进大理"
+      ],
+      "summary_only": [
+        false,
+        true
+      ],
+      "tags": [
+        "组合路线",
+        "湾桥"
+      ]
+    },
+    {
+      "id": "DL-R04",
+      "city": "大理",
+      "place": "大理古城 → 崇圣寺三塔",
+      "area": "古城周边",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "330 分钟",
+      "brief": "为编辑组合，先看景区入园截止再定顺序",
+      "fact": "云南省资料分别介绍两地的传统文化与建筑",
+      "advice": "为编辑组合，先看景区入园截止再定顺序",
+      "check": "核对各站开放、交通及实际步行时间，组合路线不与单点重复计时。",
+      "sources": [
+        "https://mz.yn.gov.cn/html/2026/difangdongtai_1026/4065835.html"
+      ],
+      "titles": [
+        "大理州大理市以文旅融合绘就民族团结新画卷"
+      ],
+      "summary_only": [
+        true
+      ],
+      "tags": [
+        "组合路线",
+        "古城周边"
+      ]
+    },
+    {
+      "id": "XM-P01",
+      "city": "厦门",
+      "place": "鼓浪屿旅游区",
+      "area": "鼓浪屿",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "300 分钟",
+      "brief": "以票面为准，按公司指引提前1小时到码头，岛上分景点不重复计时",
+      "fact": "白天东渡可往三丘田或内厝澳，第一码头与嵩屿可往内厝澳。晚间游客按轮渡公司指南从轮渡码头出发",
+      "advice": "以票面为准，按公司指引提前1小时到码头，岛上分景点不重复计时",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=34913",
+        "https://m.xmferry.com/wx/hbjgd/index.htm"
+      ],
+      "titles": [
+        "文化和旅游部数据服务栏目",
+        "厦门轮渡有限公司"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "鼓浪屿"
+      ]
+    },
+    {
+      "id": "XM-P02",
+      "city": "厦门",
+      "place": "日光岩",
+      "area": "鼓浪屿",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "60 分钟",
+      "brief": "体力有限或天气不佳可缩短登高段",
+      "fact": "日光岩是岛上可眺望鼓浪屿景观的地点",
+      "advice": "体力有限或天气不佳可缩短登高段",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=34913",
+        "https://fj.people.com.cn/n2/2021/1229/c181466-35072833.html"
+      ],
+      "titles": [
+        "文化和旅游部数据服务栏目",
+        "这就是厦门"
+      ],
+      "summary_only": [
+        false,
+        true
+      ],
+      "tags": [
+        "景点与街区",
+        "鼓浪屿"
+      ]
+    },
+    {
+      "id": "XM-P03",
+      "city": "厦门",
+      "place": "菽庄花园",
+      "area": "鼓浪屿",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "90 分钟",
+      "brief": "含钢琴馆停留，不重复累计",
+      "fact": "园内设鼓浪屿钢琴博物馆",
+      "advice": "含钢琴馆停留，不重复累计",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=34913",
+        "https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202402/t20240227_6405869.htm"
+      ],
+      "titles": [
+        "文化和旅游部数据服务栏目",
+        "春节档厦门游，因文艺而“热辣滚烫”"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "鼓浪屿"
+      ]
+    },
+    {
+      "id": "XM-P04",
+      "city": "厦门",
+      "place": "鼓浪屿钢琴博物馆",
+      "area": "鼓浪屿",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "40 分钟",
+      "brief": "先核当前展厅开放与入园票种",
+      "fact": "馆内展示百余架钢琴，位于菽庄花园内",
+      "advice": "先核当前展厅开放与入园票种",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202402/t20240227_6405869.htm"
+      ],
+      "titles": [
+        "春节档厦门游，因文艺而“热辣滚烫”"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "鼓浪屿",
+        "文博"
+      ]
+    },
+    {
+      "id": "XM-P05",
+      "city": "厦门",
+      "place": "中山路骑楼街区",
+      "area": "思明",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "90 分钟",
+      "brief": "搭船前核清码头，白天勿默认从附近轮渡码头出发",
+      "fact": "中山路骑楼底层有连廊，与鹭江道交会处可望鼓浪屿",
+      "advice": "搭船前核清码头，白天勿默认从附近轮渡码头出发",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202508/t20250808_6989119.htm"
+      ],
+      "titles": [
+        "厦门中山路：万国商埠的黄金记忆"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "思明"
+      ]
+    },
+    {
+      "id": "XM-P06",
+      "city": "厦门",
+      "place": "沙坡尾",
+      "area": "思明",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "90 分钟",
+      "brief": "以看渔港街巷为主",
+      "fact": "沙坡尾地处思明旧城，承载厦门港早期历史",
+      "advice": "以看渔港街巷为主",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://jtyst.fj.gov.cn/fjgh/ghzxxxgk/ghzxywdt/202609/t20260904_7209495.html"
+      ],
+      "titles": [
+        "海洋文化看福建丨沙坡尾：一湾玉沙坡，半部厦门港——福建省港航事业发展中心"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "思明"
+      ]
+    },
+    {
+      "id": "XM-P07",
+      "city": "厦门",
+      "place": "厦门大学思明校区",
+      "area": "思明",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "120 分钟",
+      "brief": "先查当期开放政策，无预约改走校外",
+      "fact": "校方指南指定厦门大学访客预约系统微信公众号，须选择日期、时段和同行人",
+      "advice": "先查当期开放政策，无预约改走校外",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://baowei.xmu.edu.cn/info/1003/1005.htm"
+      ],
+      "titles": [
+        "厦门大学思明校区预约参观管理指南-厦门大学保卫部(处)"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "思明"
+      ]
+    },
+    {
+      "id": "XM-P08",
+      "city": "厦门",
+      "place": "厦门市园林植物园",
+      "area": "思明",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "180 分钟",
+      "brief": "按兴趣选园区，预留园内移动时间",
+      "fact": "园方保育植物超过一万种",
+      "advice": "按兴趣选园区，预留园内移动时间",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202503/t20250313_6778452.htm"
+      ],
+      "titles": [
+        "解锁福建首个“万种园”背后的生态密码"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "思明"
+      ]
+    },
+    {
+      "id": "XM-P09",
+      "city": "厦门",
+      "place": "胡里山炮台",
+      "area": "思明",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "90 分钟",
+      "brief": "历史参观单独留时，演示场次另查",
+      "fact": "省政府文保名录列址为思明区曾厝垵路2号",
+      "advice": "历史参观单独留时，演示场次另查",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://www.fj.gov.cn/yy/wxym/zfgbwxts/201605/t20160503_1183826.htm"
+      ],
+      "titles": [
+        "福建省人民政府关于公布全国重点文物保护单位（第四至七批）保护范围的通知"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "思明"
+      ]
+    },
+    {
+      "id": "XM-P10",
+      "city": "厦门",
+      "place": "厦大白城海滨",
+      "area": "思明",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "50 分钟",
+      "brief": "只排岸上散步，天气不佳取消",
+      "fact": "厦大白城列入厦门亲海空间介绍",
+      "advice": "只排岸上散步，天气不佳取消",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/hyjj/202602/t20260228_7102779.htm"
+      ],
+      "titles": [
+        "“点海成金”的生态跃迁"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "思明"
+      ]
+    },
+    {
+      "id": "XM-P11",
+      "city": "厦门",
+      "place": "集美龙舟池",
+      "area": "集美",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "60 分钟",
+      "brief": "日常安排看建筑和水景，赛事另核",
+      "fact": "陈嘉庚筹建龙舟池，池畔有七座亭子",
+      "advice": "日常安排看建筑和水景，赛事另核",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202406/t20240614_6466236.htm"
+      ],
+      "titles": [
+        "海上赛龙舟，竞渡越千年"
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "集美"
+      ]
+    },
+    {
+      "id": "XM-P12",
+      "city": "厦门",
+      "place": "厦门园博苑",
+      "area": "集美",
+      "category": "景点与街区",
+      "kind": "place",
+      "duration_estimate": "120 分钟",
+      "brief": "可选短距离散步，不强求跑完全程",
+      "fact": "园区利用杏林湾周边空间设置健身跑道",
+      "advice": "可选短距离散步，不强求跑完全程",
+      "check": "按出行日核实开放范围、预约及到达方式。",
+      "sources": [
+        "https://tyj.fj.gov.cn/zwgk/xwzx/sxdt/202409/t20240902_6509754.htm"
+      ],
+      "titles": [
+        "快来打卡！厦门这条健身跑道正式投用啦 "
+      ],
+      "summary_only": [
+        false
+      ],
+      "tags": [
+        "景点与街区",
+        "集美"
+      ]
+    },
+    {
+      "id": "XM-F01",
+      "city": "厦门",
+      "place": "黄则和·花生汤",
+      "area": "品牌",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "20 分钟",
+      "brief": "选具体门店，确认花生过敏情况",
+      "fact": "中山路文化报道提到黄则和花生汤",
+      "advice": "选具体门店，确认花生过敏情况",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202508/t20250808_6989119.htm",
+        "https://fj.people.com.cn/n2/2024/0122/c181466-40722573.html"
+      ],
+      "titles": [
+        "厦门中山路：万国商埠的黄金记忆",
+        "标准领航美食发展 厦门餐饮行业标准化工作揭开“新篇章”"
+      ],
+      "summary_only": [
+        false,
+        true
+      ],
+      "tags": [
+        "特色餐饮",
+        "品牌"
+      ]
+    },
+    {
+      "id": "XM-F02",
+      "city": "厦门",
+      "place": "沙茶面",
+      "area": "菜品",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "35 分钟",
+      "brief": "先问汤底和自选配料",
+      "fact": "厦门特色面食，以沙茶汤底为特点",
+      "advice": "先问汤底和自选配料",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://fj.people.com.cn/n2/2024/0122/c181466-40722573.html",
+        "https://wb.fj.gov.cn/English/momentsinfujian/202311/t20231106_6290837.htm"
+      ],
+      "titles": [
+        "标准领航美食发展 厦门餐饮行业标准化工作揭开“新篇章”",
+        "A Taste of Fujian: Uncover the Ingenuity of Its "
+      ],
+      "summary_only": [
+        true,
+        false
+      ],
+      "tags": [
+        "特色餐饮",
+        "菜品"
+      ]
+    },
+    {
+      "id": "XM-F03",
+      "city": "厦门",
+      "place": "薄饼",
+      "area": "菜品",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "20 分钟",
+      "brief": "适合少量尝鲜，先核馅料",
+      "fact": "厦门薄饼制作技艺被列入省级非遗相关名录",
+      "advice": "适合少量尝鲜，先核馅料",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://fj.people.com.cn/n2/2024/0122/c181466-40722573.html"
+      ],
+      "titles": [
+        "标准领航美食发展 厦门餐饮行业标准化工作揭开“新篇章”"
+      ],
+      "summary_only": [
+        true
+      ],
+      "tags": [
+        "特色餐饮",
+        "菜品"
+      ]
+    },
+    {
+      "id": "XM-F04",
+      "city": "厦门",
+      "place": "海蛎煎",
+      "area": "菜品",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "30 分钟",
+      "brief": "按海鲜偏好筛选",
+      "fact": "厦门地方饮食报道列为特色小吃",
+      "advice": "按海鲜偏好筛选",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://fj.people.com.cn/n2/2024/0122/c181466-40722573.html"
+      ],
+      "titles": [
+        "标准领航美食发展 厦门餐饮行业标准化工作揭开“新篇章”"
+      ],
+      "summary_only": [
+        true
+      ],
+      "tags": [
+        "特色餐饮",
+        "菜品"
+      ]
+    },
+    {
+      "id": "XM-F05",
+      "city": "厦门",
+      "place": "土笋冻",
+      "area": "菜品",
+      "category": "特色餐饮",
+      "kind": "food_hint",
+      "duration_estimate": "15 分钟",
+      "brief": "先了解食材再决定是否尝试",
+      "fact": "鼓浪屿饮食介绍提到利用滩涂物产制作土笋冻",
+      "advice": "先了解食材再决定是否尝试",
+      "check": "仅供选餐。确认具体门店、地址、营业状态和在售菜品后再导航。",
+      "sources": [
+        "https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202508/t20250808_6989119.htm",
+        "https://fj.people.com.cn/n2/2024/0122/c181466-40722573.html"
+      ],
+      "titles": [
+        "厦门中山路：万国商埠的黄金记忆",
+        "标准领航美食发展 厦门餐饮行业标准化工作揭开“新篇章”"
+      ],
+      "summary_only": [
+        false,
+        true
+      ],
+      "tags": [
+        "特色餐饮",
+        "菜品"
+      ]
+    },
+    {
+      "id": "XM-R01",
+      "city": "厦门",
+      "place": "东渡 → 三丘田 → 日光岩 → 菽庄花园",
+      "area": "鼓浪屿",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "420 分钟",
+      "brief": "含候船预算，先核往返船班与天气，岛内顺序可调",
+      "fact": "东渡有至三丘田航线，两处景点都在岛上",
+      "advice": "含候船预算，先核往返船班与天气，岛内顺序可调",
+      "check": "核对各站开放、交通及实际步行时间，组合路线不与单点重复计时。",
+      "sources": [
+        "https://m.xmferry.com/wx/hbjgd/index.htm",
+        "https://m.xmferry.com/wx/hbjgd/index.htm",
+        "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=34913",
+        "https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202402/t20240227_6405869.htm"
+      ],
+      "titles": [
+        "厦门轮渡有限公司",
+        "厦门轮渡有限公司",
+        "文化和旅游部数据服务栏目",
+        "春节档厦门游，因文艺而“热辣滚烫”"
+      ],
+      "summary_only": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "tags": [
+        "组合路线",
+        "鼓浪屿"
+      ]
+    },
+    {
+      "id": "XM-R02",
+      "city": "厦门",
+      "place": "中山路 → 鹭江道 → 轮渡码头",
+      "area": "思明",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "100 分钟",
+      "brief": "散步路线不含乘船。晚间如登岛另留安检时间",
+      "fact": "轮渡码头靠近中山路，位于鹭江道15号",
+      "advice": "散步路线不含乘船。晚间如登岛另留安检时间",
+      "check": "核对各站开放、交通及实际步行时间，组合路线不与单点重复计时。",
+      "sources": [
+        "https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202508/t20250808_6989119.htm",
+        "https://m.xmferry.com/wx/hbjgd/index.htm"
+      ],
+      "titles": [
+        "厦门中山路：万国商埠的黄金记忆",
+        "厦门轮渡有限公司"
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "组合路线",
+        "思明"
+      ]
+    },
+    {
+      "id": "XM-R03",
+      "city": "厦门",
+      "place": "厦大思明校区 → 白城海滨 → 胡里山炮台",
+      "area": "思明",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "300 分钟",
+      "brief": "先确认校门出入规则，未约到删校内段",
+      "fact": "分别依据校方指南、滨海资料和文保名录组合",
+      "advice": "先确认校门出入规则，未约到删校内段",
+      "check": "核对各站开放、交通及实际步行时间，组合路线不与单点重复计时。",
+      "sources": [
+        "https://baowei.xmu.edu.cn/info/1003/1005.htm",
+        "https://fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/hyjj/202602/t20260228_7102779.htm",
+        "https://www.fj.gov.cn/yy/wxym/zfgbwxts/201605/t20160503_1183826.htm"
+      ],
+      "titles": [
+        "厦门大学思明校区预约参观管理指南-厦门大学保卫部(处)",
+        "“点海成金”的生态跃迁",
+        "福建省人民政府关于公布全国重点文物保护单位（第四至七批）保护范围的通知"
+      ],
+      "summary_only": [
+        false,
+        false,
+        false
+      ],
+      "tags": [
+        "组合路线",
+        "思明"
+      ]
+    },
+    {
+      "id": "XM-R04",
+      "city": "厦门",
+      "place": "集美龙舟池 → 厦门园博苑",
+      "area": "集美",
+      "category": "组合路线",
+      "kind": "route",
+      "duration_estimate": "270 分钟",
+      "brief": "按两处独立地点查交通，不默认可全程步行",
+      "fact": "结合龙舟文化与杏林湾园林资料",
+      "advice": "按两处独立地点查交通，不默认可全程步行",
+      "check": "核对各站开放、交通及实际步行时间，组合路线不与单点重复计时。",
+      "sources": [
+        "https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202406/t20240614_6466236.htm",
+        "https://tyj.fj.gov.cn/zwgk/xwzx/sxdt/202409/t20240902_6509754.htm"
+      ],
+      "titles": [
+        "海上赛龙舟，竞渡越千年",
+        "快来打卡！厦门这条健身跑道正式投用啦 "
+      ],
+      "summary_only": [
+        false,
+        false
+      ],
+      "tags": [
+        "组合路线",
+        "集美"
+      ]
+    }
+  ]
+}

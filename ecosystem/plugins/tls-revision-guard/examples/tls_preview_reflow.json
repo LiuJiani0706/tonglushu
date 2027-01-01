@@ -1,0 +1,485 @@
+[
+  {
+    "case": "故宫新预约，保持固定晚餐，末段交通未知",
+    "inputs": {
+      "date": "2027-03-20",
+      "events": [
+        {
+          "id": "palace",
+          "time": "10:00",
+          "locked": true,
+          "stay": 180
+        },
+        {
+          "id": "hill",
+          "time": "12:30",
+          "locked": false,
+          "stay": 45,
+          "from_previous": 4
+        },
+        {
+          "id": "park",
+          "time": "13:30",
+          "locked": false,
+          "stay": 60,
+          "from_previous": 14
+        },
+        {
+          "id": "dinner",
+          "time": "18:00",
+          "locked": true
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "needs_data",
+        "changes": [
+          {
+            "id": "hill",
+            "before": "12:30",
+            "after": "13:04"
+          },
+          {
+            "id": "park",
+            "before": "13:30",
+            "after": "14:03"
+          }
+        ],
+        "stop_reason": "locked_unverified",
+        "stopped_at": "dinner",
+        "published": false
+      }
+    }
+  },
+  {
+    "case": "补全晚餐路程",
+    "inputs": {
+      "date": "2027-03-20",
+      "events": [
+        {
+          "id": "palace",
+          "time": "10:00",
+          "locked": true,
+          "stay": 180
+        },
+        {
+          "id": "hill",
+          "time": "12:30",
+          "locked": false,
+          "stay": 45,
+          "from_previous": 4
+        },
+        {
+          "id": "park",
+          "time": "13:30",
+          "locked": false,
+          "stay": 60,
+          "from_previous": 14
+        },
+        {
+          "id": "dinner",
+          "time": "18:00",
+          "locked": true,
+          "from_previous": 30
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "review",
+        "changes": [
+          {
+            "id": "hill",
+            "before": "12:30",
+            "after": "13:04"
+          },
+          {
+            "id": "park",
+            "before": "13:30",
+            "after": "14:03"
+          }
+        ],
+        "stop_reason": "locked"
+      }
+    }
+  },
+  {
+    "case": "不触及已有空档之后的站点",
+    "inputs": {
+      "date": "2027-03-20",
+      "events": [
+        {
+          "id": "palace",
+          "time": "10:00",
+          "locked": true,
+          "stay": 180
+        },
+        {
+          "id": "hill",
+          "time": "13:30",
+          "locked": false,
+          "stay": 45,
+          "from_previous": 4
+        },
+        {
+          "id": "park",
+          "time": "13:30",
+          "locked": false,
+          "stay": 60,
+          "from_previous": 14
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "unchanged",
+        "stop_reason": "slack"
+      }
+    }
+  },
+  {
+    "case": "顺延后正好衔接",
+    "inputs": {
+      "date": "2027-03-20",
+      "events": [
+        {
+          "id": "palace",
+          "time": "10:00",
+          "locked": true,
+          "stay": 180
+        },
+        {
+          "id": "hill",
+          "time": "12:30",
+          "locked": false,
+          "stay": 45,
+          "from_previous": 4
+        },
+        {
+          "id": "park",
+          "time": "14:03",
+          "locked": false,
+          "stay": 60,
+          "from_previous": 14
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "review",
+        "changes": [
+          {
+            "id": "hill",
+            "before": "12:30",
+            "after": "13:04"
+          }
+        ],
+        "stop_reason": "slack"
+      }
+    }
+  },
+  {
+    "case": "没有后续固定点",
+    "inputs": {
+      "date": "2027-03-20",
+      "events": [
+        {
+          "id": "palace",
+          "time": "10:00",
+          "locked": true,
+          "stay": 180
+        },
+        {
+          "id": "hill",
+          "time": "12:30",
+          "locked": false,
+          "stay": 45,
+          "from_previous": 4
+        },
+        {
+          "id": "park",
+          "time": "13:30",
+          "locked": false,
+          "stay": 60,
+          "from_previous": 14
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "review",
+        "changes": [
+          {
+            "id": "hill",
+            "before": "12:30",
+            "after": "13:04"
+          },
+          {
+            "id": "park",
+            "before": "13:30",
+            "after": "14:03"
+          }
+        ],
+        "stop_reason": "end"
+      }
+    }
+  },
+  {
+    "case": "已订来不及则撤回所有建议",
+    "inputs": {
+      "date": "2027-03-20",
+      "events": [
+        {
+          "id": "palace",
+          "time": "10:00",
+          "locked": true,
+          "stay": 180
+        },
+        {
+          "id": "hill",
+          "time": "12:30",
+          "locked": false,
+          "stay": 45,
+          "from_previous": 4
+        },
+        {
+          "id": "park",
+          "time": "13:30",
+          "locked": true,
+          "stay": 60,
+          "from_previous": 14
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "blocked",
+        "changes": [],
+        "shortfall": 33,
+        "stop_reason": "locked_conflict"
+      }
+    }
+  },
+  {
+    "case": "不跨午夜",
+    "inputs": {
+      "date": "2027-03-20",
+      "events": [
+        {
+          "id": "palace",
+          "time": "10:00",
+          "locked": true,
+          "stay": 180
+        },
+        {
+          "id": "hill",
+          "time": "12:30",
+          "locked": false,
+          "stay": 45,
+          "from_previous": 4
+        },
+        {
+          "id": "park",
+          "time": "13:30",
+          "locked": false,
+          "stay": 60,
+          "from_previous": 800
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "blocked",
+        "changes": [],
+        "stop_reason": "next_day"
+      }
+    }
+  },
+  {
+    "case": "下站时刻未定",
+    "inputs": {
+      "date": "2027-03-20",
+      "events": [
+        {
+          "id": "palace",
+          "time": "10:00",
+          "locked": true,
+          "stay": 180
+        },
+        {
+          "id": "next",
+          "locked": false
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "needs_data",
+        "stop_reason": "missing_clock"
+      }
+    }
+  },
+  {
+    "case": "未知停留时长",
+    "inputs": {
+      "date": "2027-03-20",
+      "events": [
+        {
+          "id": "start",
+          "locked": false,
+          "time": "09:30"
+        },
+        {
+          "id": "hill",
+          "time": "12:30",
+          "locked": false,
+          "stay": 45,
+          "from_previous": 4
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "needs_data",
+        "stop_reason": "missing_duration"
+      }
+    }
+  },
+  {
+    "case": "未知交通不当作零",
+    "inputs": {
+      "date": "2027-03-20",
+      "events": [
+        {
+          "id": "palace",
+          "time": "10:00",
+          "locked": true,
+          "stay": 180
+        },
+        {
+          "id": "next",
+          "locked": false,
+          "time": "12:30"
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "needs_data",
+        "stop_reason": "missing_duration"
+      }
+    }
+  },
+  {
+    "case": "缺少起点时刻",
+    "inputs": {
+      "date": "2027-03-20",
+      "events": [
+        {
+          "id": "anchor",
+          "locked": true
+        },
+        {
+          "id": "hill",
+          "time": "12:30",
+          "locked": false,
+          "stay": 45,
+          "from_previous": 4
+        }
+      ]
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "零分钟交通",
+    "inputs": {
+      "date": "2027-03-20",
+      "events": [
+        {
+          "id": "palace",
+          "time": "10:00",
+          "locked": true,
+          "stay": 180
+        },
+        {
+          "id": "hill",
+          "time": "12:30",
+          "locked": false,
+          "stay": 45,
+          "from_previous": 0
+        }
+      ]
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "重号站点",
+    "inputs": {
+      "date": "2027-03-20",
+      "events": [
+        {
+          "id": "palace",
+          "time": "10:00",
+          "locked": true,
+          "stay": 180
+        },
+        {
+          "id": "hill",
+          "time": "12:30",
+          "locked": false,
+          "stay": 45,
+          "from_previous": 4
+        },
+        {
+          "id": "hill",
+          "time": "12:30",
+          "locked": false,
+          "stay": 45,
+          "from_previous": 4
+        }
+      ]
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "无效日历日",
+    "inputs": {
+      "date": "2027-04-31",
+      "events": [
+        {
+          "id": "palace",
+          "time": "10:00",
+          "locked": true,
+          "stay": 180
+        },
+        {
+          "id": "hill",
+          "time": "12:30",
+          "locked": false,
+          "stay": 45,
+          "from_previous": 4
+        }
+      ]
+    },
+    "expect": {
+      "success": false
+    }
+  }
+]

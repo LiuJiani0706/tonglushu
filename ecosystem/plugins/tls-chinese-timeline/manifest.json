@@ -1,0 +1,64 @@
+{
+  "version": "1.0.0",
+  "package_type": "plugin",
+  "id": "tls-chinese-timeline",
+  "name": "中文日程指令核对",
+  "description": "在给定日程内区分日期、时段和钟点，核对“第二站”等指代，拒绝含糊的改动，保留未指定时刻。",
+  "display_name": {
+    "zh": "中文日程指令核对",
+    "en": "Chinese timeline parser"
+  },
+  "display_description": {
+    "zh": "在给定日程内区分日期、时段和钟点，核对“第二站”等指代，拒绝含糊的改动，保留未指定时刻。",
+    "en": "Resolve Chinese time requests against a supplied schedule and flag ambiguity."
+  },
+  "category": "Life",
+  "source": "local",
+  "avatar": "",
+  "default_init_input": {
+    "zh": "第二天下午三点半去景山公园",
+    "en": "Parse a half-hour time"
+  },
+  "quick_inputs": [
+    {
+      "zh": "第二天下午三点半去景山公园",
+      "en": "Parse a half-hour time"
+    },
+    {
+      "zh": "请取消第二站",
+      "en": "Resolve the second stop"
+    },
+    {
+      "zh": "把午茶提前30分钟",
+      "en": "Move tea 30 minutes earlier"
+    }
+  ],
+  "tags": [
+    {
+      "zh": "中文",
+      "en": "Chinese"
+    },
+    {
+      "zh": "时间",
+      "en": "Time"
+    },
+    {
+      "zh": "歧义",
+      "en": "Ambiguity"
+    }
+  ],
+  "tools": [
+    {
+      "file": "tools/tls_parse_timeline_tool.py",
+      "display_name": {
+        "zh": "中文时间与目标解析",
+        "en": "Chinese schedule references"
+      },
+      "display_description": {
+        "zh": "把明确的中文日期、时段、钟点绑定到具名事项。调整时按原时间线校验所选站点，遇到歧义请用户澄清。",
+        "en": "Resolve named events, date expressions, ordinals and exact times."
+      },
+      "class": "TlsParseTimelineTool"
+    }
+  ]
+}

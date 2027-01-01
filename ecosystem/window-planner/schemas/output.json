@@ -1,0 +1,25 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "type":"object","additionalProperties":false,
+  "required":["item_id","status","decision","proposed","published","checks","changes","locked_items","questions"],
+  "properties":{
+    "item_id":{"type":"string"},
+    "status":{"enum":["approved","rejected","pending","expired","infeasible","unknown","invalid_choice"]},
+    "decision":{"enum":["accept","reject","unanswered"]},
+    "proposed":{"type":["string","null"]},"published":{"const":false},
+    "checks":{"type":"array","minItems":1,"maxItems":3,"items":{
+      "type":"object","required":["at","hard","soft","unknown","window"],"additionalProperties":false,
+      "properties":{"at":{"type":"string"},"hard":{"$ref":"#/$defs/strings"},"soft":{"$ref":"#/$defs/strings"},
+        "unknown":{"$ref":"#/$defs/strings"},"window":{"type":["object","null"]}}}},
+    "changes":{"type":"array","maxItems":1,"items":{"type":"object","additionalProperties":false,
+      "required":["item_id","before","after"],"properties":{"item_id":{"type":"string"},"before":{"type":"string"},"after":{"type":"string"}}}},
+    "locked_items":{"type":"array","items":{"type":"object","required":["id","start","end"]}},
+    "questions":{"$ref":"#/$defs/strings"}
+  },
+  "$defs":{"strings":{"type":"array","items":{"type":"string"}}},
+  "allOf":[
+    {"if":{"properties":{"status":{"const":"approved"}}},"then":{"properties":{"decision":{"const":"accept"},"proposed":{"type":"string"}}}},
+    {"if":{"properties":{"status":{"const":"rejected"}}},"then":{"properties":{"decision":{"const":"reject"}}}},
+    {"if":{"properties":{"status":{"not":{"enum":["approved","rejected"]}}}},"then":{"properties":{"decision":{"const":"unanswered"}}}}
+  ]
+}

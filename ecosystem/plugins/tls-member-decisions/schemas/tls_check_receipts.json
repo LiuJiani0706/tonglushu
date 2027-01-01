@@ -1,0 +1,165 @@
+{
+  "type": "object",
+  "description": "单版草稿的确认记录",
+  "properties": {
+    "draft": {
+      "type": "string",
+      "description": "草稿编号",
+      "minLength": 1,
+      "maxLength": 48,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$"
+    },
+    "run": {
+      "type": "string",
+      "description": "生成批次",
+      "minLength": 1,
+      "maxLength": 48,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$"
+    },
+    "version": {
+      "type": "integer",
+      "description": "计划版本",
+      "minimum": 0,
+      "maximum": 1000000000
+    },
+    "stale": {
+      "type": "boolean",
+      "description": "该轮草稿是否已失效"
+    },
+    "issued": {
+      "type": "string",
+      "description": "发出时间",
+      "minLength": 1,
+      "maxLength": 25,
+      "pattern": "^\\d{4}-\\d\\d-\\d\\dT(?:[01]\\d|2[0-3]):[0-5]\\d(?::00)?(?:Z|[+-](?:(?:0\\d|1[0-3]):[0-5]\\d|14:00))$"
+    },
+    "expires": {
+      "type": "string",
+      "description": "共同截止时刻，不含该分钟",
+      "minLength": 1,
+      "maxLength": 25,
+      "pattern": "^\\d{4}-\\d\\d-\\d\\dT(?:[01]\\d|2[0-3]):[0-5]\\d(?::00)?(?:Z|[+-](?:(?:0\\d|1[0-3]):[0-5]\\d|14:00))$"
+    },
+    "as_of": {
+      "type": "string",
+      "description": "本次统计时刻",
+      "minLength": 1,
+      "maxLength": 25,
+      "pattern": "^\\d{4}-\\d\\d-\\d\\dT(?:[01]\\d|2[0-3]):[0-5]\\d(?::00)?(?:Z|[+-](?:(?:0\\d|1[0-3]):[0-5]\\d|14:00))$"
+    },
+    "questions": {
+      "type": "array",
+      "description": "本轮应答清单",
+      "minItems": 1,
+      "maxItems": 80,
+      "items": {
+        "type": "object",
+        "description": "一人一个问题",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "问题编号",
+            "minLength": 1,
+            "maxLength": 48,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$"
+          },
+          "member": {
+            "type": "string",
+            "description": "指定成员",
+            "minLength": 1,
+            "maxLength": 48,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$"
+          }
+        },
+        "required": [
+          "id",
+          "member"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "receipts": {
+      "type": "array",
+      "description": "完整回复列表，按接收顺序",
+      "minItems": 0,
+      "maxItems": 160,
+      "items": {
+        "type": "object",
+        "description": "经宿主核验过身份的回复",
+        "properties": {
+          "draft": {
+            "type": "string",
+            "description": "草稿编号",
+            "minLength": 1,
+            "maxLength": 48,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$"
+          },
+          "run": {
+            "type": "string",
+            "description": "生成批次",
+            "minLength": 1,
+            "maxLength": 48,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$"
+          },
+          "version": {
+            "type": "integer",
+            "description": "计划版本",
+            "minimum": 0,
+            "maximum": 1000000000
+          },
+          "question": {
+            "type": "string",
+            "description": "问题编号",
+            "minLength": 1,
+            "maxLength": 48,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$"
+          },
+          "actor": {
+            "type": "string",
+            "description": "实际回复成员",
+            "minLength": 1,
+            "maxLength": 48,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,47}$"
+          },
+          "at": {
+            "type": "string",
+            "description": "回复时刻",
+            "minLength": 1,
+            "maxLength": 25,
+            "pattern": "^\\d{4}-\\d\\d-\\d\\dT(?:[01]\\d|2[0-3]):[0-5]\\d(?::00)?(?:Z|[+-](?:(?:0\\d|1[0-3]):[0-5]\\d|14:00))$"
+          },
+          "decision": {
+            "type": "string",
+            "description": "选择",
+            "enum": [
+              "accept",
+              "reject"
+            ]
+          }
+        },
+        "required": [
+          "draft",
+          "run",
+          "version",
+          "question",
+          "actor",
+          "at",
+          "decision"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "draft",
+    "run",
+    "version",
+    "stale",
+    "issued",
+    "expires",
+    "as_of",
+    "questions",
+    "receipts"
+  ],
+  "additionalProperties": false
+}

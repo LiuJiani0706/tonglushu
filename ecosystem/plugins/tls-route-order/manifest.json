@@ -1,0 +1,64 @@
+{
+  "version": "1.0.0",
+  "package_type": "plugin",
+  "id": "tls-route-order",
+  "name": "多站路线排序",
+  "description": "用自备路程表比较单日站点顺序，保留指定首末站、固定站位和步行偏好。缺失的方向单独列出。",
+  "display_name": {
+    "zh": "多站路线排序",
+    "en": "Directed route planner"
+  },
+  "display_description": {
+    "zh": "用自备路程表比较单日站点顺序，保留指定首末站、固定站位和步行偏好。缺失的方向单独列出。",
+    "en": "Order a day of stops using supplied distances and travel times."
+  },
+  "category": "Life",
+  "source": "local",
+  "avatar": "",
+  "default_init_input": {
+    "zh": "这三站怎么走更近？",
+    "en": "Minimize the distance between three stops"
+  },
+  "quick_inputs": [
+    {
+      "zh": "这三站怎么走更近？",
+      "en": "Minimize the distance between three stops"
+    },
+    {
+      "zh": "第二站不能动，比较其余路线",
+      "en": "Keep stop two fixed"
+    },
+    {
+      "zh": "同行人想少走路，请比较方案",
+      "en": "Compare low-walking options"
+    }
+  ],
+  "tags": [
+    {
+      "zh": "路线",
+      "en": "Routing"
+    },
+    {
+      "zh": "排序",
+      "en": "Ordering"
+    },
+    {
+      "zh": "交通",
+      "en": "Travel"
+    }
+  ],
+  "tools": [
+    {
+      "file": "tools/tls_order_stops_tool.py",
+      "display_name": {
+        "zh": "有向站间排序",
+        "en": "Directed stop ordering"
+      },
+      "display_description": {
+        "zh": "输入单日 2 至 7 站与有方向的路程表，按给定位置限制和出行方式比较距离或耗时。资料不全时标明已比较的范围。",
+        "en": "Rank known routes under fixed positions using a directed edge list."
+      },
+      "class": "TlsOrderStopsTool"
+    }
+  ]
+}

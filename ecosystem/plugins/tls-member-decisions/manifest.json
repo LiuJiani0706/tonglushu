@@ -1,0 +1,64 @@
+{
+  "version": "1.0.0",
+  "package_type": "plugin",
+  "id": "tls-member-decisions",
+  "name": "多人草稿独立确认核查",
+  "description": "逐人核对指定草稿的回复，识别替他人作答、重复答复、过期和跨版本回复，区分仍待确认和已明确拒绝。",
+  "display_name": {
+    "zh": "多人草稿独立确认核查",
+    "en": "Member decision audit"
+  },
+  "display_description": {
+    "zh": "逐人核对指定草稿的回复，识别替他人作答、重复答复、过期和跨版本回复，区分仍待确认和已明确拒绝。",
+    "en": "Audit per-person decisions for one draft and identify missing or invalid receipts."
+  },
+  "category": "Engineering",
+  "source": "local",
+  "avatar": "",
+  "default_init_input": {
+    "zh": "这版计划还差谁回复？",
+    "en": "Find pending decisions"
+  },
+  "quick_inputs": [
+    {
+      "zh": "这版计划还差谁回复？",
+      "en": "Find pending decisions"
+    },
+    {
+      "zh": "是否有人用了旧版回复？",
+      "en": "Look for stale receipts"
+    },
+    {
+      "zh": "截止时谁还没回复？",
+      "en": "Find expired requests"
+    }
+  ],
+  "tags": [
+    {
+      "zh": "协作",
+      "en": "Collaboration"
+    },
+    {
+      "zh": "确认",
+      "en": "Approval"
+    },
+    {
+      "zh": "版本",
+      "en": "Version"
+    }
+  ],
+  "tools": [
+    {
+      "file": "tools/tls_check_receipts_tool.py",
+      "display_name": {
+        "zh": "多人确认状态复核",
+        "en": "Independent reply review"
+      },
+      "display_description": {
+        "zh": "核对每人一次的答复记录，按问题、成员、草稿、批次、版本和截止时间检查，列出未回复者和异常记录。",
+        "en": "Check draft-specific decisions against expected participants and time bounds."
+      },
+      "class": "TlsCheckReceiptsTool"
+    }
+  ]
+}

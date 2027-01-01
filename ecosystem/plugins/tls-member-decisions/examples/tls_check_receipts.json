@@ -1,0 +1,1061 @@
+[
+  {
+    "case": "另一人尚未答复",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-19T16:00+08:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "B"
+        }
+      ],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "waiting",
+        "groups": {
+          "accept": [
+            "A"
+          ],
+          "waiting": [
+            "B"
+          ]
+        },
+        "published": false
+      }
+    }
+  },
+  {
+    "case": "全员同意仍须另行发布",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-19T16:00+08:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "B"
+        }
+      ],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q2",
+          "actor": "B",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        },
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "all_accepted",
+        "groups": {
+          "accept": [
+            "A",
+            "B"
+          ]
+        },
+        "published": false
+      }
+    }
+  },
+  {
+    "case": "一人拒绝",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-19T16:00+08:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "B"
+        }
+      ],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        },
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q2",
+          "actor": "B",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "reject"
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "rejected",
+        "groups": {
+          "reject": [
+            "B"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "case": "无人回复",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-19T16:00+08:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "B"
+        }
+      ],
+      "receipts": []
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "waiting",
+        "groups": {
+          "waiting": [
+            "A",
+            "B"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "case": "截止时未答复",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-20T12:00+08:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "B"
+        }
+      ],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "expired",
+        "groups": {
+          "expired": [
+            "B"
+          ],
+          "accept": [
+            "A"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "case": "已按时答复的继续保留",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-20T12:00+08:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "B"
+        }
+      ],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        },
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q2",
+          "actor": "B",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "all_accepted"
+      }
+    }
+  },
+  {
+    "case": "草稿作废后所有回复失效",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": true,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-19T16:00+08:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "B"
+        }
+      ],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        },
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q2",
+          "actor": "B",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "stale",
+        "groups": {
+          "accept": []
+        }
+      }
+    }
+  },
+  {
+    "case": "重复答复全部隔离",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-19T16:00+08:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "B"
+        }
+      ],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        },
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q2",
+          "actor": "B",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        },
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q2",
+          "actor": "B",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "invalid",
+        "groups": {
+          "accept": [
+            "A"
+          ],
+          "waiting": [
+            "B"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "case": "在截止瞬间回复",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-20T12:00+08:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "B"
+        }
+      ],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        },
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q2",
+          "actor": "B",
+          "at": "2027-03-20T12:00+08:00",
+          "decision": "accept"
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "invalid",
+        "groups": {
+          "expired": [
+            "B"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "case": "跨时区与发出同时",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-19T16:00+08:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "B"
+        }
+      ],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        },
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q2",
+          "actor": "B",
+          "at": "2027-03-19T04:00Z",
+          "decision": "accept"
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "all_accepted"
+      }
+    }
+  },
+  {
+    "case": "代替他人",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-19T16:00+08:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "B"
+        }
+      ],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        },
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q2",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "invalid",
+        "errors": [
+          {
+            "index": 1,
+            "reason": "wrong_member"
+          }
+        ],
+        "published": false
+      }
+    }
+  },
+  {
+    "case": "旧版",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-19T16:00+08:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "B"
+        }
+      ],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        },
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 1,
+          "question": "q2",
+          "actor": "B",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "invalid",
+        "errors": [
+          {
+            "index": 1,
+            "reason": "wrong_revision"
+          }
+        ],
+        "published": false
+      }
+    }
+  },
+  {
+    "case": "跨草稿",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-19T16:00+08:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "B"
+        }
+      ],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        },
+        {
+          "draft": "draft1",
+          "run": "run2",
+          "version": 2,
+          "question": "q2",
+          "actor": "B",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "invalid",
+        "errors": [
+          {
+            "index": 1,
+            "reason": "wrong_revision"
+          }
+        ],
+        "published": false
+      }
+    }
+  },
+  {
+    "case": "跨轮次",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-19T16:00+08:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "B"
+        }
+      ],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        },
+        {
+          "draft": "draft2",
+          "run": "run1",
+          "version": 2,
+          "question": "q2",
+          "actor": "B",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "invalid",
+        "errors": [
+          {
+            "index": 1,
+            "reason": "wrong_revision"
+          }
+        ],
+        "published": false
+      }
+    }
+  },
+  {
+    "case": "未知问题",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-19T16:00+08:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "B"
+        }
+      ],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        },
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "unknown",
+          "actor": "B",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "invalid",
+        "errors": [
+          {
+            "index": 1,
+            "reason": "unknown_question"
+          }
+        ],
+        "published": false
+      }
+    }
+  },
+  {
+    "case": "未来的回复",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-19T16:00+08:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "B"
+        }
+      ],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        },
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q2",
+          "actor": "B",
+          "at": "2027-03-19T17:00+08:00",
+          "decision": "accept"
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "invalid",
+        "errors": [
+          {
+            "index": 1,
+            "reason": "invalid_time"
+          }
+        ],
+        "published": false
+      }
+    }
+  },
+  {
+    "case": "早于发出",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-19T16:00+08:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "B"
+        }
+      ],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        },
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q2",
+          "actor": "B",
+          "at": "2027-03-19T01:00Z",
+          "decision": "accept"
+        }
+      ]
+    },
+    "expect": {
+      "success": true,
+      "result": {
+        "status": "invalid",
+        "errors": [
+          {
+            "index": 1,
+            "reason": "invalid_time"
+          }
+        ],
+        "published": false
+      }
+    }
+  },
+  {
+    "case": "空清单",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-19T16:00+08:00",
+      "questions": [],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        }
+      ]
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "同一成员两次",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-19T16:00+08:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "A"
+        }
+      ],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        }
+      ]
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "无时区",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-19T19:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "B"
+        }
+      ],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        }
+      ]
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "关闭早于发出",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-19T12:00+08:00",
+      "as_of": "2027-03-19T16:00+08:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "B"
+        }
+      ],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "accept"
+        }
+      ]
+    },
+    "expect": {
+      "success": false
+    }
+  },
+  {
+    "case": "无效选项",
+    "inputs": {
+      "draft": "draft2",
+      "run": "run2",
+      "version": 2,
+      "stale": false,
+      "issued": "2027-03-19T12:00+08:00",
+      "expires": "2027-03-20T12:00+08:00",
+      "as_of": "2027-03-19T16:00+08:00",
+      "questions": [
+        {
+          "id": "q1",
+          "member": "A"
+        },
+        {
+          "id": "q2",
+          "member": "B"
+        }
+      ],
+      "receipts": [
+        {
+          "draft": "draft2",
+          "run": "run2",
+          "version": 2,
+          "question": "q1",
+          "actor": "A",
+          "at": "2027-03-19T13:30+08:00",
+          "decision": "maybe"
+        }
+      ]
+    },
+    "expect": {
+      "success": false
+    }
+  }
+]
