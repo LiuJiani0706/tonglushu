@@ -22,7 +22,7 @@
 
 - **规划与审核**　openJiuwen Workflow 编排任务，JiuwenSwarm 协调规划员与审核员。模型提出候选地点或修改意图，服务端核对约束、成员权限和草稿版本。
 - **动态调整**　组织者先登记已核实的预约变化。系统按停留时长和路程估算调整同日相邻站点，保留已锁定的安排。系统不代订、改签或退票。
-- **路线依据**　北京、上海、成都、杭州、大理、厦门共 77 个可排地点。步行和驾车路线采用离线快照，缺失路段保留待核提示。开放时间、票务和路况需另行确认。
+- **路线依据**　北京、上海、成都、杭州、大理、厦门共 126 条资料，其中 77 个地点可排入行程。步行和驾车路线采用离线快照，缺失路段保留待核提示。开放时间、票务和路况需另行确认。
 
 ## 在线版与仓库版本
 
@@ -32,7 +32,7 @@
 | 行程存储 | 腾讯云 CloudBase PostgreSQL | 每次启动新建临时 SQLite 库 |
 | 入口 | 两个引导示例与自由创建 | 本机 H5，按指南手动复现场景 |
 
-[参赛验收快照](https://github.com/LiuJiani0706/tonglushu/tree/af98c7f632225de8648166e9d7657da91b0afee2)保留了本机版本。在线版另有示例入口、云端配置和适配代码。仓库中的本机测试记录不代表线上并发能力或真人使用效果。
+[参赛验收快照](https://github.com/LiuJiani0706/tonglushu/tree/af98c7f632225de8648166e9d7657da91b0afee2)保留了本机版本。[线上部署源码与构建指南](online/README.md)包含示例入口、数据库脚本和云端适配代码。查看[线上功能核验记录](docs/online-verification.md)。仓库中的本机测试记录不代表线上并发能力或真人使用效果。
 
 ## 本机复现
 
@@ -48,7 +48,7 @@
 | `tests/`、`scripts/` | 规则测试、真实服务和浏览器联调、构建与启动脚本 |
 | `docs/jiuwenswarm/` | 本机完整依赖锁和平台说明。运行本版使用 full-macos-arm64.lock。 |
 | `ecosystem/` | 五个插件、多人偏好技能和时间核查 Swarm Skill 的源码与验证样例 |
-| `cloudbase/` | 保留的历史部署构建文件和数据库迁移。完整线上部署另行维护。 |
+| `cloudbase/` | 保留的历史部署构建文件和数据库迁移。当前线上版使用 online/。 |
 
 [系统架构](docs/architecture.md) · [技术方案](docs/technical_solution.md) · [验证记录](docs/verification.md) · [生态贡献说明](ecosystem/ecosystem_report.md) · [第三方说明](THIRD_PARTY.md)
 

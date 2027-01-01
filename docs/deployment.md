@@ -1,6 +1,6 @@
 # 同路书本机部署与评委体验指南
 
-可直接[在线体验](https://tonglushu-review-live-lialab-d6gxgtcsud40c9392.webapps.tcloudbase.com/)。以下步骤用于复现本机验收版，从项目仓库根目录执行。浏览器和服务端在同一台电脑运行，模型只访问本机 Ollama。安装依赖和首次获取模型需要网络。演示无需注册同路书账号、购买 API 调用额度或配置微信。
+可直接[在线体验](https://tonglushu-review-live-lialab-d6gxgtcsud40c9392.webapps.tcloudbase.com/)。自行部署可参考[云端构建指南](../online/README.md)。以下步骤用于复现本机验收版，从项目仓库根目录执行。浏览器和服务端在同一台电脑运行，模型只访问本机 Ollama。安装依赖和首次获取模型需要网络。演示无需注册同路书账号、购买 API 调用额度或配置微信。
 
 ## 1. 准备环境
 

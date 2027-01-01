@@ -1,0 +1,195 @@
+--- a/backend/app.py
++++ b/backend/app.py
+@@ -57,6 +57,12 @@
+ 
+ 
+ app = FastAPI(title="同路书", lifespan=lifespan)
++@app.middleware("http")
++async def private_responses(request, call_next):
++    response = await call_next(request)
++    response.headers["Cache-Control"] = "no-store"
++    return response
++
+ allowed_origins = [
+     s.strip() for s in os.getenv("TLS_ALLOWED_ORIGINS", "").split(",") if s.strip()
+ ]
+@@ -104,7 +110,7 @@
+     catalogs = {city: beijing_catalog.info(city) for city in beijing_catalog.city_catalog.CITIES}
+     return {
+         "ok": True,
+-        "real_configured": bool(os.getenv("MODEL_API_KEY")),
++        "real_configured": all(os.getenv(k) for k in ("MODEL_API_KEY","MODEL_BASE_URL","MODEL_NAME")),
+         "engine": "openJiuwen Workflow",
+         "ocr": ocr_engine(),
+         "public_lookup": os.getenv("TLS_PUBLIC_LOOKUP") == "1",
+@@ -1028,6 +1034,6 @@
+ if os.getenv("TLS_API_ONLY") != "1":
+     app.mount(
+         "/",
+-        StaticFiles(directory=Path(__file__).resolve().parents[1] / "web", html=True),
++        StaticFiles(directory=Path(__file__).resolve().parents[2] / "public", html=True),
+         name="web",
+     )
+--- a/backend/cloud_store.py
++++ b/backend/cloud_store.py
+@@ -11,6 +11,7 @@
+ import httpx
+ 
+ _lock = RLock()
++_client = None
+ 
+ 
+ class StoreUnavailable(Exception):
+@@ -44,7 +45,7 @@
+         if trip_id not in self.loaded:
+             rows = self.request(
+                 "GET",
+-                "tonglushu_trips",
++                "tls_review_trips",
+                 params={
+                     "id": "eq." + str(trip_id),
+                     "select": "id,body,storage_version",
+@@ -60,7 +61,7 @@
+         while True:
+             rows = self.request(
+                 "GET",
+-                "tonglushu_trips",
++                "tls_review_trips",
+                 params={
+                     "select": "id,body,storage_version",
+                     "order": "id.asc",
+@@ -95,7 +96,7 @@
+             if self.loaded[trip_id] is None or self.loaded[trip_id]["body"] != body
+         ]
+         if changes:
+-            self.request("POST", "rpc/tonglushu_commit", json={"changes": changes})
++            self.request("POST", "rpc/tls_review_commit", json={"changes": changes})
+ 
+ 
+ @contextmanager
+@@ -105,11 +106,15 @@
+     if not env_id or not api_key:
+         raise StoreUnavailable("缺少云端数据服务配置")
+     # One Python worker; PG versions additionally guard stale writes.
+-    with _lock, httpx.Client(
+-        base_url=f"https://{env_id}.api.tcloudbasegateway.com/v1/rdb/rest/",
+-        headers={"Authorization": f"Bearer {api_key}"},
+-        timeout=20,
+-    ) as client:
+-        tx = CloudTransaction(client)
++    global _client
++    with _lock:
++        if _client is None:
++            _client = httpx.Client(
++                base_url=f"https://{env_id}.api.tcloudbasegateway.com/v1/rdb/rest/",
++                headers={"Authorization": f"Bearer {api_key}"},
++                timeout=20,
++                transport=None if os.getenv("TLS_LOCAL_PROXY")=="1" else httpx.HTTPTransport(retries=1),
++            )
++        tx = CloudTransaction(_client)
+         yield tx
+         tx.commit()
+--- a/backend/workflow.py
++++ b/backend/workflow.py
+@@ -47,7 +47,7 @@
+             timeout=45,
+             max_retries=0,
+         ),
+-        ModelRequestConfig(model=os.getenv("MODEL_NAME", "")),
++        ModelRequestConfig(model=os.getenv("TLS_IMAGE_MODEL",os.environ["MODEL_NAME"]) if image else os.environ["MODEL_NAME"]),
+     )
+     content = [{"type": "text", "text": json.dumps(payload, ensure_ascii=False)}]
+     if image:
+--- a/web/app.js
++++ b/web/app.js
+@@ -26,8 +26,8 @@
+         })[c],
+     );
+ let identity =
+-    localStorage.tls_identity || (localStorage.tls_identity = randomId()),
+-  tid = localStorage.tls_trip,
++    sessionStorage.judge_role || localStorage.tls_identity || (localStorage.tls_identity = randomId()),
++  tid = sessionStorage.judge_tid || localStorage.tls_trip,
+   trip = null,
+   tab = "行程",
+   view = "published",
+@@ -225,7 +225,7 @@
+ const moreTabs = ["准备清单", "共同账目", "地点分布", "版本记录"];
+ function header() {
+   if (!trip)
+-    return `<header class="top"><button class="brand" data-action="home" aria-label="我的旅行"><img src="/assets/book-mark.svg" width="38" alt="">同路书</button>${graphic(6)}</header>`;
++    return `<header class="top"><button class="brand" data-action="home" aria-label="我的旅行"><img src="./assets/book-mark.svg" width="38" alt="">同路书</button>${graphic(6)}</header>`;
+   const back =
+     tab === "行程"
+       ? btn(icon("back") + "我的旅行", "home", "link")
+@@ -455,13 +455,13 @@
+   homeLoadId++;
+   if (tid !== id) trip = null;
+   tid = id;
+-  localStorage.tls_trip = id;
++  if(sessionStorage.judge_role) sessionStorage.judge_tid=id; else localStorage.tls_trip=id;
+   tab = "行程";
+   view = "published";
+   selectedDay = "auto";
+   await sync(true);
+   if (tid !== id || !trip) return;
+-  if (!trip.published && trip.draft) view = "draft";
++  if (trip.draft && (!trip.published || sessionStorage.judge_tid===tid)) view = "draft";
+   const days = (trip?.published || trip?.draft)?.items.map((i) => i.day) || [];
+   const today = trip?.start
+     ? Math.floor(
+@@ -477,6 +477,7 @@
+   if (
+     trip &&
+     !trip.demo &&
++    sessionStorage.judge_tid !== tid &&
+     !trip.published &&
+     !me().preferences &&
+     !localStorage.getItem(`tls-prefs-skipped:${identity}:${tid}`)
+@@ -744,7 +745,7 @@
+   const controls=dialog.querySelector("form").elements;
+   const hint=()=>{
+     const fixed=rows.find(i=>i.id===controls.target_item_id.value)?.status==="已预订";
+-    const preset="按新预约顺延后面的行程";
++    const preset="按新预约重排后续行程";
+     if(fixed&&!controls.text.value) controls.text.value=preset;
+     if(!fixed&&controls.text.value===preset) controls.text.value="";
+     dialog.querySelector("[data-hint]").textContent=fixed?"预约本身不能改动，只核对后续衔接。":"可写推迟半小时、改到下午三点或这站不去了。想多睡一会儿且没写时间时，建议 10:30 出发。";
+@@ -2425,7 +2426,7 @@
+   if (a === "invite") {
+     modal(
+       "邀请同行的朋友",
+-      `<div class="invite-summary">${graphic(7)}<strong>${E(trip.name)}</strong><p>${E(trip.destination)} · ${trip.start ? E(trip.start) + " 至 " + E(trip.end) : "日期一起商量"}</p></div><p>把链接发给朋友。他们在自己的手机或浏览器里加入，只需填写自己的偏好。</p>${field("邀请链接", "url", location.origin + "/?invite=" + trip.invite)}<button type="button" class="primary copy-invite" ${trip.invite_active ? "" : "disabled"}>复制邀请链接</button><p class="invite-copy-status" role="status">${trip.invite_active ? "复制后，发到你们的聊天里就好。" : "邀请已撤销，需重新启用并保存后才能加入。"}</p><details class="invite-settings"><summary>管理邀请</summary><label><input type="checkbox" name="active" ${trip.invite_active ? "checked" : ""}>允许通过链接加入</label><p class="muted">撤销不移除已有成员。设置需要保存后生效。</p></details>`,
++      `<div class="invite-summary">${graphic(7)}<strong>${E(trip.name)}</strong><p>${E(trip.destination)} · ${trip.start ? E(trip.start) + " 至 " + E(trip.end) : "日期一起商量"}</p></div><p>把链接发给朋友。他们在自己的手机或浏览器里加入，只需填写自己的偏好。</p>${field("邀请链接", "url", new URL("./trip.html",location.href).href + "?invite=" + trip.invite)}<button type="button" class="primary copy-invite" ${trip.invite_active ? "" : "disabled"}>复制邀请链接</button><p class="invite-copy-status" role="status">${trip.invite_active ? "复制后，发到你们的聊天里就好。" : "邀请已撤销，需重新启用并保存后才能加入。"}</p><details class="invite-settings"><summary>管理邀请</summary><label><input type="checkbox" name="active" ${trip.invite_active ? "checked" : ""}>允许通过链接加入</label><p class="muted">撤销不移除已有成员。设置需要保存后生效。</p></details>`,
+       async (f) => {
+         await act("invite", { active: f.has("active") });
+         render();
+--- a/web/style.css
++++ b/web/style.css
+@@ -259,7 +259,7 @@
+ .art {
+   width: 100%;
+   aspect-ratio: 1.5;
+-  background: white url("/assets/art.jpg") no-repeat;
++  background: white url("./assets/art.jpg") no-repeat;
+   background-size: 400% 400%;
+   mix-blend-mode: multiply;
+ }
+@@ -277,7 +277,7 @@
+   transform: translate(-50%, -50%);
+   width: 102%;
+   aspect-ratio: 1;
+-  background: url("/assets/places.jpg") no-repeat;
++  background: url("./assets/places.jpg") no-repeat;
+   background-size: 300% 300%;
+ }
+ .hero,
+@@ -1220,7 +1220,7 @@
+   color: var(--ink);
+ }
+ .avatar {
+-  background-image: url("/assets/friends.jpg");
++  background-image: url("./assets/friends.jpg");
+   background-size: 300% 300%;
+ }
+ .paper[data-section="更多"] .heading,

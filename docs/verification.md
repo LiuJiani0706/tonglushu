@@ -1,4 +1,6 @@
-# 运行核验与复现线索
+# 本机运行核验与复现线索
+
+[线上版单独核验记录](online-verification.md)
 
 2027 年 1 月 1 日，本机 Apple 芯片 Mac、Python 3.12.14、Chrome、Ollama 本地 Qwen3 4B。测试使用虚构资料和自动浏览器操作。以下记录区分规则测试与真实模型执行。
 
